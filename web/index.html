@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reliquary · Cinder case</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="26" height="26" fill="none"><path d="M16 2.5 29.5 16 16 29.5 2.5 16 16 2.5Z" stroke="currentColor" stroke-width="1.4"/><path d="M16 8.5 23.5 16 16 23.5 8.5 16 16 8.5Z" stroke="currentColor" stroke-width="1.2" opacity=".65"/><path d="M16 12.6 19.4 16 16 19.4 12.6 16 16 12.6Z" fill="currentColor"/></svg>
+        </span>
+        <span class="brand-word">RELIQUARY</span>
+        <span class="brand-sub">format archaeology</span>
+      </div>
+      <div class="top-meta">
+        <span class="top-case" id="topCase">CASE 001 · CINDER</span>
+        <span class="live-pill"><i></i> DECODED</span>
+      </div>
+    </header>
+
+    <div class="shell">
+      <aside class="sidebar">
+        <div class="side-head">
+          <div class="kicker">CORPUS</div>
+          <div class="side-count" id="sideCount">118 files</div>
+          <div class="side-note">No docs. No source.<br>Only what the program left behind.</div>
+        </div>
+        <div class="file-list" id="fileList"></div>
+        <div class="side-foot">
+          <div class="side-foot-row"><span>CODEC</span><code id="codecHash">········</code></div>
+          <div class="side-foot-row"><span>ORACLE</span><span id="oracleLabel">original app</span></div>
+        </div>
+      </aside>
+
+      <main class="work">
+        <section class="hero">
+          <div>
+            <div class="kicker amber">DEAD APP CASE · <span id="heroCase">CINDER</span></div>
+            <h1 id="heroTitle">The save format nobody documented.</h1>
+            <p class="hero-sub" id="heroSub">A swarm read the whole corpus once. Now edit a file the original app has never seen.</p>
+          </div>
+          <div class="chips" id="heroChips"></div>
+        </section>
+
+        <section class="board">
+          <article class="panel bytes-panel">
+            <header class="panel-head">
+              <div>
+                <div class="kicker">BYTE VIEW</div>
+                <div class="panel-title" id="byteTitle">train/000.cind</div>
+              </div>
+              <div class="byte-legend">
+                <span class="legend-dot"></span> changed byte
+                <span class="byte-stats" id="byteStats"></span>
+              </div>
+            </header>
+            <div class="hex-wrap" id="hexWrap">
+              <div class="hex" id="hexView" aria-label="Hex dump"></div>
+            </div>
+          </article>
+
+          <article class="panel inspect-panel">
+            <header class="panel-head">
+              <div>
+                <div class="kicker amber">RECOVERED FORMAT</div>
+                <div class="panel-title" id="formatTitle">reading format…</div>
+              </div>
+              <div class="actions">
+                <button class="btn ghost" id="resetBtn" title="Restore every field to the original file">Reset</button>
+                <button class="btn primary" id="downloadBtn" title="Download the rebuilt file">Download .cind</button>
+              </div>
+            </header>
+
+            <div class="inspect-body" id="inspectBody">
+              <div class="empty" id="inspectEmpty">Loading the recovered schema…</div>
+              <div class="fields" id="fieldsForm"></div>
+            </div>
+
+            <section class="oracle" id="oracleDock" aria-live="polite">
+              <div class="oracle-top">
+                <div class="kicker">ORIGINAL APP</div>
+                <div class="oracle-badge" id="oracleBadge">CHECKING</div>
+              </div>
+              <div class="oracle-main" id="oracleMain">Waiting for a file…</div>
+              <details class="oracle-raw">
+                <summary>raw oracle readout</summary>
+                <pre id="oracleRaw"></pre>
+              </details>
+            </section>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>

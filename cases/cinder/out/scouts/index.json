@@ -1,0 +1,116 @@
+{
+  "case": "cinder",
+  "packSha256": "9da22fa858d68edf3bb8e45d166fffa53e6c8f6091b0af690ae65093d10f88ce",
+  "packChars": 3490489,
+  "packEstTokens": 1745245,
+  "corpusTrainFiles": 110,
+  "startedAt": "2026-12-17T22:25:37.197Z",
+  "finishedAt": "2026-12-17T22:25:37.266Z",
+  "scouts": [
+    {
+      "scout": "container",
+      "title": "Container Scout",
+      "cached": true,
+      "elapsedMs": 233721,
+      "usage": {
+        "prompt_tokens": 1776886,
+        "completion_tokens": 20632,
+        "total_tokens": 1797518,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 15775
+        }
+      },
+      "usageTotalTokens": 1797518,
+      "findings": 18,
+      "fields": 18,
+      "summary": "CIND is a little-endian chunked container with a fixed 28-byte header followed by sequential tag/length/payload chunks and no footer. Observed tags are META, STAT, INVT, QEST, SKIL and MAPS."
+    },
+    {
+      "scout": "differential",
+      "title": "Differential Scout",
+      "cached": null,
+      "elapsedMs": 221236,
+      "usage": {
+        "prompt_tokens": 1776963,
+        "completion_tokens": 16361,
+        "total_tokens": 1793324,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 12611
+        }
+      },
+      "usageTotalTokens": 1793324,
+      "findings": 10,
+      "fields": 15,
+      "summary": "CIND is a 28-byte-header container of length-prefixed ASCII-tagged chunks. The proved payload layouts are META (42 bytes), STAT (6 u16), INVT (u16 count + 8-byte entries), QEST (u16 count + 6-byte entries), SKIL (u8 count + 3-byte entries), and MAPS (u16 width, u16 height, width*height u8 cells)."
+    },
+    {
+      "scout": "semantic",
+      "title": "Semantic Scout",
+      "cached": null,
+      "elapsedMs": 247001,
+      "usage": {
+        "prompt_tokens": 1776867,
+        "completion_tokens": 19174,
+        "total_tokens": 1796041,
+        "prompt_tokens_details": {
+          "cached_tokens": 1776768
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 14339
+        }
+      },
+      "usageTotalTokens": 1796041,
+      "findings": 13,
+      "fields": 18,
+      "summary": "CIND is a little-endian chunk container. A 28-byte header carries magic 'CIND', version 3, flags, three opaque/check fields, a zero word and the chunk-area byte length. Chunks are TAG+u32 length+payload: META (fixed 16-byte name, 12-byte class, 14-byte trailer), STAT (six u16), INVT (u16 count + 8-byte records), QEST (u16 count + 6-byte records), SKIL (u8 count + 3-byte records), and MAPS (u16 width, u16 height, width*height u8 tile codes 0..9)."
+    },
+    {
+      "scout": "codec",
+      "title": "Codec Scout",
+      "cached": null,
+      "elapsedMs": 238970,
+      "usage": {
+        "prompt_tokens": 1776881,
+        "completion_tokens": 22869,
+        "total_tokens": 1799750,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 18192
+        }
+      },
+      "usageTotalTokens": 1799750,
+      "findings": 14,
+      "fields": 18,
+      "summary": "CIND is a little-endian, header-plus-chunk container. The 28-byte header is followed by contiguous tagged chunks; META, STAT, INVT, QEST, optional SKIL, and MAPS are observed in a fixed order, with MAPS last and extending to EOF. MAPS is a width-by-height byte tile array; the other variable chunks use small count-and-stride arrays."
+    },
+    {
+      "scout": "redteam",
+      "title": "Red-team Scout",
+      "cached": null,
+      "elapsedMs": 390095,
+      "usage": {
+        "prompt_tokens": 1776901,
+        "completion_tokens": 33323,
+        "total_tokens": 1810224,
+        "prompt_tokens_details": {
+          "cached_tokens": 384
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 26537
+        }
+      },
+      "usageTotalTokens": 1810224,
+      "findings": 18,
+      "fields": 23,
+      "summary": "CIND is a little-endian, chunked container: a 28-byte file header followed by META, STAT, INVT, QEST, optional SKIL, and a terminal MAPS chunk whose payload is a width-by-height tile grid. The corpus is deliberately varied: zero-count arrays, an optional SKIL chunk with odd length, fixed-width strings that exactly fill their fields, and maps ranging from roughly 43x43 to 104x104. The highest-risk unknowns are the opaque 32-bit header words, the 14-byte META tail, and the internal layouts of INVT/QEST/SKIL entries."
+    }
+  ]
+}

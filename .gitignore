@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+
+# Runtime scratch, logs and raw model output. Receipts, reports, attempts and
+# verification artifacts are kept.
+**/out/tmp/
+cases/*/out/*.log
+cases/*/out/scouts/*.raw.txt
+cases/*/out/runs/*.raw.txt
+cases/*/out/foreman.raw.txt
+cases/*/out/repair-*.raw.txt

@@ -1,0 +1,183 @@
+{
+  "format_name": "CIND character save container",
+  "summary": "CIND is a little-endian chunked character save container. A 28-byte header carries magic, version, flags, sequence id, timestamp, reserved word, body length and a header digest. The body contains META (name, class, and a 14-byte stat trailer), STAT (six u16 values), INVT (count plus 8-byte entries), QEST (count plus 6-byte entries), optional SKIL (u8 count plus 3-byte entries), and terminal MAPS (width, height, width*height tile bytes).",
+  "format_notes": "All multi-byte integers are little-endian. The file header is 28 bytes: 0 u8[4] magic CIND; 4 u16 version (observed 3); 6 u16 flags; 8 u32 sequence/id; 12 u32 timestamp; 16 u32 reserved (zero observed); 20 u32 body_length = file_size - 28; 24 u32 header digest/checksum. Chunks start at 28 and run to EOF with no footer. Each chunk is 4 ASCII tag bytes, a u32 payload length, then exactly that many payload bytes, with no padding. Observed order is META, STAT, INVT, QEST, optional SKIL, MAPS; MAPS is terminal. META payload is fixed 42 bytes: 0..15 fixed 16-byte NUL-padded name; 16..27 fixed 12-byte NUL-padded class/title; 28 u16 level; 30 u32 experience; 34 u32 gold; 38 u16 trailer0; 40 u16 trailer1. STAT payload is an even number of u16 values, six in the corpus. INVT payload is u16 count followed by count 8-byte entries, each four u16 fields. QEST payload is u16 count followed by count 6-byte entries: u16 id, u8 state, u16 value, u8 flags. SKIL is optional: u8 count followed by count 3-byte entries: u16 skill_id, u8 level. MAPS payload is u16 width, u16 height, then width*height u8 tiles. Counts, chunk lengths and body_length are recomputed on build. The header digest at offset 24 is matched against standard candidates (CRC32, Adler-32, FNV-1a over body, header+body, zeroed-checksum header+body, and concatenated chunk payloads); when a candidate matches, build recomputes it, otherwise the observed digest is preserved as opaque.",
+  "fields": [
+    {
+      "description": "Format version, observed as 3.",
+      "editable": true,
+      "path": "header.version",
+      "type": "u16"
+    },
+    {
+      "description": "Header bitfield; observed values 0, 1, 2, 3, 4, 8, 9, 12.",
+      "editable": true,
+      "path": "header.flags",
+      "type": "u16"
+    },
+    {
+      "description": "Monotonic per-file sequence or id word.",
+      "editable": true,
+      "path": "header.sequence_id",
+      "type": "u32"
+    },
+    {
+      "description": "Per-file Unix-time-like timestamp word.",
+      "editable": true,
+      "path": "header.timestamp",
+      "type": "u32"
+    },
+    {
+      "description": "Reserved header word, zero in the corpus.",
+      "editable": true,
+      "path": "header.reserved",
+      "type": "u32"
+    },
+    {
+      "description": "Name of the checksum candidate that matched the stored header digest, or opaque.",
+      "editable": false,
+      "path": "header.checksum_algorithm",
+      "type": "string"
+    },
+    {
+      "description": "Stored header digest; build recomputes it when checksum_algorithm is known.",
+      "editable": false,
+      "path": "header.checksum_raw",
+      "type": "u32"
+    },
+    {
+      "description": "Observed chunk order; controls serialization order and optional chunks.",
+      "editable": true,
+      "path": "chunk_order[]",
+      "type": "string"
+    },
+    {
+      "description": "Fixed 16-byte NUL-padded character name.",
+      "editable": true,
+      "path": "meta.name",
+      "type": "string"
+    },
+    {
+      "description": "Fixed 12-byte NUL-padded class or title string.",
+      "editable": true,
+      "path": "meta.character_class",
+      "type": "string"
+    },
+    {
+      "description": "First META trailer u16, probably level.",
+      "editable": true,
+      "path": "meta.level",
+      "type": "u16"
+    },
+    {
+      "description": "Second META trailer field, a u32 counter.",
+      "editable": true,
+      "path": "meta.experience",
+      "type": "u32"
+    },
+    {
+      "description": "Third META trailer field, a u32 currency-like counter.",
+      "editable": true,
+      "path": "meta.gold",
+      "type": "u32"
+    },
+    {
+      "description": "META trailer u16 at payload offset 38.",
+      "editable": true,
+      "path": "meta.trailer_u16_0",
+      "type": "u16"
+    },
+    {
+      "description": "META trailer u16 at payload offset 40.",
+      "editable": true,
+      "path": "meta.trailer_u16_1",
+      "type": "u16"
+    },
+    {
+      "description": "Six little-endian u16 STAT values in the corpus.",
+      "editable": true,
+      "path": "stats.values[]",
+      "type": "u16"
+    },
+    {
+      "description": "Inventory item id, first u16 of an 8-byte INVT entry.",
+      "editable": true,
+      "path": "inventory[].item_id",
+      "type": "u16"
+    },
+    {
+      "description": "Inventory quantity, second u16 of an INVT entry.",
+      "editable": true,
+      "path": "inventory[].qty",
+      "type": "u16"
+    },
+    {
+      "description": "Third u16 of an INVT entry.",
+      "editable": true,
+      "path": "inventory[].durability",
+      "type": "u16"
+    },
+    {
+      "description": "Fourth u16 of an INVT entry.",
+      "editable": true,
+      "path": "inventory[].value",
+      "type": "u16"
+    },
+    {
+      "description": "Quest id, u16 of a 6-byte QEST entry.",
+      "editable": true,
+      "path": "quests[].id",
+      "type": "u16"
+    },
+    {
+      "description": "Quest state byte.",
+      "editable": true,
+      "path": "quests[].state",
+      "type": "u8"
+    },
+    {
+      "description": "Quest value or progress u16.",
+      "editable": true,
+      "path": "quests[].value",
+      "type": "u16"
+    },
+    {
+      "description": "Quest flags byte.",
+      "editable": true,
+      "path": "quests[].flags",
+      "type": "u8"
+    },
+    {
+      "description": "Skill id, u16 of a 3-byte SKIL entry.",
+      "editable": true,
+      "path": "skills[].skill_id",
+      "type": "u16"
+    },
+    {
+      "description": "Skill level byte.",
+      "editable": true,
+      "path": "skills[].level",
+      "type": "u8"
+    },
+    {
+      "description": "Map width in tiles.",
+      "editable": true,
+      "path": "map.width",
+      "type": "u16"
+    },
+    {
+      "description": "Map height in tiles.",
+      "editable": true,
+      "path": "map.height",
+      "type": "u16"
+    },
+    {
+      "description": "Row-major tile bytes as base64.",
+      "editable": true,
+      "path": "map.tiles",
+      "type": "base64"
+    }
+  ],
+  "self_check": "Magic is CIND; header is 28 bytes; body_length equals file size minus 28. Chunk framing is tag plus u32 length plus payload with no padding. META is 42 bytes with fixed-width strings and a 2+4+4+2+2 trailer split. STAT, INVT, QEST, SKIL and MAPS payload sizes are checked against their counts and strides. MAPS payload is 4 + width*height bytes. All multi-byte values are little-endian. Build recomputes chunk lengths, array counts and body_length. Header checksum algorithm is detected from candidate standard hashes; if no candidate matches, the header digest is preserved. Chunk order and unknown chunks are preserved through chunk_order and unknown_chunks.",
+  "codecSha256": "34f0c842186d6c34b85e93f1ccd81cf7625c4c1f4ed607c7f278041cce1ac183"
+}

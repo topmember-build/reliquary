@@ -1,0 +1,5 @@
+{
+  "diagnosis": "The META trailer was mis-mapped. The previous codec treated trailer offset 2 as experience and offset 6 as gold. In fact, the editable oracle reads gold from trailer offset 2. When the probe edited gold to 777777, build wrote that value into the experience slot at offset 6, while the original gold at offset 2 (165 in train/000.cind) was left unchanged. The corrected mapping is: u16 level at offset 0, u32 gold at offset 2, u32 experience at offset 6, followed by two u16 trailer fields at offsets 10 and 12.",
+  "changes": "Swapped the META trailer mappings for gold and experience in both parseMeta and buildMeta. Gold is the u32 at trailer offset 2 (payload offset 30), and experience is the u32 at trailer offset 6 (payload offset 34). Updated the schema entries to match the corrected layout.",
+  "codecSha256": "5a497992cac293ecac69cce72f99ef1833d1444e9590eba478c22d7348fee65a"
+}

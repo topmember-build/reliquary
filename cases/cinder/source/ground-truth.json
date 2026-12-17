@@ -1,0 +1,10243 @@
+{
+ "train": {
+  "train/000.cind": {
+   "name": "Zephyr",
+   "class": "Runecaster",
+   "level": 47,
+   "gold": 165,
+   "flags": [],
+   "inventory": [],
+   "quests": [
+    {
+     "quest_id": 59,
+     "state": 1,
+     "progress": 76,
+     "flags": 4
+    },
+    {
+     "quest_id": 118,
+     "state": 0,
+     "progress": 76,
+     "flags": 0
+    },
+    {
+     "quest_id": 81,
+     "state": 3,
+     "progress": 63,
+     "flags": 4
+    },
+    {
+     "quest_id": 174,
+     "state": 2,
+     "progress": 9,
+     "flags": 1
+    },
+    {
+     "quest_id": 58,
+     "state": 2,
+     "progress": 69,
+     "flags": 9
+    },
+    {
+     "quest_id": 334,
+     "state": 3,
+     "progress": 37,
+     "flags": 0
+    }
+   ],
+   "skills": [
+    {
+     "skill_id": 11,
+     "rank": 6
+    },
+    {
+     "skill_id": 20,
+     "rank": 8
+    }
+   ],
+   "map": {
+    "width": 101,
+    "height": 90
+   }
+  },
+  "train/001.cind": {
+   "name": "Wren Stormhand",
+   "class": "Alchemist",
+   "level": 30,
+   "gold": 18732,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 4,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 848
+    },
+    {
+     "item_id": 65,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 423
+    },
+    {
+     "item_id": 41,
+     "qty": 2,
+     "quality": 1,
+     "rune": 0,
+     "durability": 401
+    },
+    {
+     "item_id": 175,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 618
+    },
+    {
+     "item_id": 129,
+     "qty": 2,
+     "quality": 1,
+     "rune": 0,
+     "durability": 852
+    },
+    {
+     "item_id": 236,
+     "qty": 2,
+     "quality": 0,
+     "rune": 12,
+     "durability": 311
+    },
+    {
+     "item_id": 226,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 237
+    },
+    {
+     "item_id": 17,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 584
+    },
+    {
+     "item_id": 66,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 648
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 60,
+     "state": 1,
+     "progress": 82,
+     "flags": 2
+    }
+   ],
+   "skills": [],
+   "map": {
+    "width": 73,
+    "height": 93
+   }
+  },
+  "train/002.cind": {
+   "name": "Liora the Bold",
+   "class": "Cartographer",
+   "level": 15,
+   "gold": 55606,
+   "flags": [
+    "permadeath"
+   ],
+   "inventory": [],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 87,
+    "height": 72
+   }
+  },
+  "train/003.cind": {
+   "name": "Cinder Ashborn",
+   "class": "Duelist",
+   "level": 51,
+   "gold": 853,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 4,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 483
+    },
+    {
+     "item_id": 199,
+     "qty": 1,
+     "quality": 2,
+     "rune": 12,
+     "durability": 517
+    },
+    {
+     "item_id": 32,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 969
+    },
+    {
+     "item_id": 9,
+     "qty": 1,
+     "quality": 2,
+     "rune": 2,
+     "durability": 111
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 380,
+     "state": 2,
+     "progress": 100,
+     "flags": 0
+    }
+   ],
+   "skills": [
+    {
+     "skill_id": 8,
+     "rank": 3
+    },
+    {
+     "skill_id": 65,
+     "rank": 1
+    },
+    {
+     "skill_id": 8,
+     "rank": 8
+    },
+    {
+     "skill_id": 48,
+     "rank": 0
+    },
+    {
+     "skill_id": 49,
+     "rank": 4
+    },
+    {
+     "skill_id": 24,
+     "rank": 4
+    }
+   ],
+   "map": {
+    "width": 86,
+    "height": 79
+   }
+  },
+  "train/004.cind": {
+   "name": "Quill Stormhand",
+   "class": "Tinker",
+   "level": 48,
+   "gold": 0,
+   "flags": [
+    "permadeath"
+   ],
+   "inventory": [
+    {
+     "item_id": 101,
+     "qty": 2,
+     "quality": 2,
+     "rune": 0,
+     "durability": 804
+    },
+    {
+     "item_id": 33,
+     "qty": 13,
+     "quality": 3,
+     "rune": 1,
+     "durability": 48
+    },
+    {
+     "item_id": 172,
+     "qty": 6,
+     "quality": 0,
+     "rune": 11,
+     "durability": 160
+    },
+    {
+     "item_id": 50,
+     "qty": 1,
+     "quality": 2,
+     "rune": 4,
+     "durability": 466
+    },
+    {
+     "item_id": 89,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 256
+    },
+    {
+     "item_id": 70,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 459
+    },
+    {
+     "item_id": 92,
+     "qty": 4,
+     "quality": 3,
+     "rune": 0,
+     "durability": 659
+    },
+    {
+     "item_id": 172,
+     "qty": 25,
+     "quality": 0,
+     "rune": 0,
+     "durability": 490
+    },
+    {
+     "item_id": 126,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 588
+    },
+    {
+     "item_id": 131,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 585
+    },
+    {
+     "item_id": 30,
+     "qty": 2,
+     "quality": 1,
+     "rune": 0,
+     "durability": 950
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 72,
+    "height": 71
+   }
+  },
+  "train/005.cind": {
+   "name": "Briar ",
+   "class": "Shade",
+   "level": 49,
+   "gold": 28198,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 31,
+     "qty": 2,
+     "quality": 1,
+     "rune": 0,
+     "durability": 409
+    },
+    {
+     "item_id": 213,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 471
+    },
+    {
+     "item_id": 81,
+     "qty": 1,
+     "quality": 1,
+     "rune": 9,
+     "durability": 860
+    },
+    {
+     "item_id": 116,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 996
+    },
+    {
+     "item_id": 164,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 93
+    },
+    {
+     "item_id": 74,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 211
+    },
+    {
+     "item_id": 208,
+     "qty": 35,
+     "quality": 1,
+     "rune": 0,
+     "durability": 514
+    },
+    {
+     "item_id": 152,
+     "qty": 5,
+     "quality": 0,
+     "rune": 12,
+     "durability": 458
+    },
+    {
+     "item_id": 223,
+     "qty": 38,
+     "quality": 1,
+     "rune": 0,
+     "durability": 40
+    },
+    {
+     "item_id": 69,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 27
+    },
+    {
+     "item_id": 174,
+     "qty": 31,
+     "quality": 1,
+     "rune": 0,
+     "durability": 838
+    },
+    {
+     "item_id": 26,
+     "qty": 25,
+     "quality": 2,
+     "rune": 0,
+     "durability": 812
+    },
+    {
+     "item_id": 214,
+     "qty": 1,
+     "quality": 2,
+     "rune": 3,
+     "durability": 795
+    },
+    {
+     "item_id": 30,
+     "qty": 1,
+     "quality": 3,
+     "rune": 8,
+     "durability": 956
+    },
+    {
+     "item_id": 67,
+     "qty": 19,
+     "quality": 3,
+     "rune": 0,
+     "durability": 278
+    },
+    {
+     "item_id": 68,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 794
+    },
+    {
+     "item_id": 176,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 974
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 95,
+    "height": 98
+   }
+  },
+  "train/006.cind": {
+   "name": "Nyx",
+   "class": "Lorekeeper",
+   "level": 50,
+   "gold": 12507,
+   "flags": [],
+   "inventory": [],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 78,
+    "height": 62
+   }
+  },
+  "train/007.cind": {
+   "name": "Galen",
+   "class": "Lorekeeper",
+   "level": 53,
+   "gold": 0,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 22,
+     "qty": 1,
+     "quality": 4,
+     "rune": 3,
+     "durability": 885
+    },
+    {
+     "item_id": 201,
+     "qty": 2,
+     "quality": 0,
+     "rune": 8,
+     "durability": 498
+    },
+    {
+     "item_id": 217,
+     "qty": 29,
+     "quality": 0,
+     "rune": 0,
+     "durability": 958
+    },
+    {
+     "item_id": 72,
+     "qty": 1,
+     "quality": 3,
+     "rune": 3,
+     "durability": 110
+    },
+    {
+     "item_id": 47,
+     "qty": 2,
+     "quality": 3,
+     "rune": 4,
+     "durability": 931
+    },
+    {
+     "item_id": 47,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 762
+    },
+    {
+     "item_id": 180,
+     "qty": 1,
+     "quality": 2,
+     "rune": 6,
+     "durability": 528
+    },
+    {
+     "item_id": 218,
+     "qty": 2,
+     "quality": 1,
+     "rune": 0,
+     "durability": 255
+    },
+    {
+     "item_id": 157,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 399
+    },
+    {
+     "item_id": 16,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 326
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 121,
+     "state": 3,
+     "progress": 80,
+     "flags": 1
+    }
+   ],
+   "skills": [
+    {
+     "skill_id": 59,
+     "rank": 10
+    }
+   ],
+   "map": {
+    "width": 67,
+    "height": 56
+   }
+  },
+  "train/008.cind": {
+   "name": "Perrin of the Vale",
+   "class": "Runecaster",
+   "level": 31,
+   "gold": 36510,
+   "flags": [
+    "modded"
+   ],
+   "inventory": [],
+   "quests": [],
+   "skills": [
+    {
+     "skill_id": 34,
+     "rank": 12
+    },
+    {
+     "skill_id": 67,
+     "rank": 8
+    }
+   ],
+   "map": {
+    "width": 91,
+    "height": 56
+   }
+  },
+  "train/009.cind": {
+   "name": "Elowen Ashborn",
+   "class": "Sentinel",
+   "level": 40,
+   "gold": 53929,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 37,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 369
+    },
+    {
+     "item_id": 5,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 776
+    },
+    {
+     "item_id": 112,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 647
+    },
+    {
+     "item_id": 190,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 31
+    },
+    {
+     "item_id": 11,
+     "qty": 1,
+     "quality": 4,
+     "rune": 11,
+     "durability": 802
+    },
+    {
+     "item_id": 121,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 170
+    },
+    {
+     "item_id": 17,
+     "qty": 16,
+     "quality": 4,
+     "rune": 0,
+     "durability": 897
+    },
+    {
+     "item_id": 43,
+     "qty": 8,
+     "quality": 1,
+     "rune": 0,
+     "durability": 609
+    },
+    {
+     "item_id": 165,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 566
+    },
+    {
+     "item_id": 18,
+     "qty": 28,
+     "quality": 1,
+     "rune": 0,
+     "durability": 271
+    },
+    {
+     "item_id": 8,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 524
+    },
+    {
+     "item_id": 125,
+     "qty": 11,
+     "quality": 2,
+     "rune": 0,
+     "durability": 423
+    },
+    {
+     "item_id": 17,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 952
+    },
+    {
+     "item_id": 105,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 77
+    },
+    {
+     "item_id": 207,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 138
+    },
+    {
+     "item_id": 172,
+     "qty": 2,
+     "quality": 4,
+     "rune": 1,
+     "durability": 739
+    },
+    {
+     "item_id": 183,
+     "qty": 34,
+     "quality": 1,
+     "rune": 0,
+     "durability": 146
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 56,
+    "height": 79
+   }
+  },
+  "train/010.cind": {
+   "name": "Ember the Younger",
+   "class": "Ranger",
+   "level": 19,
+   "gold": 0,
+   "flags": [
+    "modded"
+   ],
+   "inventory": [
+    {
+     "item_id": 224,
+     "qty": 2,
+     "quality": 1,
+     "rune": 4,
+     "durability": 922
+    },
+    {
+     "item_id": 68,
+     "qty": 1,
+     "quality": 4,
+     "rune": 11,
+     "durability": 520
+    },
+    {
+     "item_id": 205,
+     "qty": 1,
+     "quality": 3,
+     "rune": 11,
+     "durability": 125
+    },
+    {
+     "item_id": 176,
+     "qty": 39,
+     "quality": 4,
+     "rune": 0,
+     "durability": 273
+    },
+    {
+     "item_id": 83,
+     "qty": 8,
+     "quality": 1,
+     "rune": 3,
+     "durability": 795
+    },
+    {
+     "item_id": 182,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 42
+    },
+    {
+     "item_id": 93,
+     "qty": 25,
+     "quality": 4,
+     "rune": 0,
+     "durability": 595
+    },
+    {
+     "item_id": 32,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 434
+    },
+    {
+     "item_id": 19,
+     "qty": 12,
+     "quality": 4,
+     "rune": 5,
+     "durability": 417
+    },
+    {
+     "item_id": 220,
+     "qty": 2,
+     "quality": 3,
+     "rune": 6,
+     "durability": 133
+    },
+    {
+     "item_id": 209,
+     "qty": 1,
+     "quality": 0,
+     "rune": 7,
+     "durability": 461
+    },
+    {
+     "item_id": 236,
+     "qty": 1,
+     "quality": 4,
+     "rune": 4,
+     "durability": 614
+    },
+    {
+     "item_id": 109,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 69
+    },
+    {
+     "item_id": 20,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 137
+    },
+    {
+     "item_id": 199,
+     "qty": 2,
+     "quality": 1,
+     "rune": 10,
+     "durability": 676
+    },
+    {
+     "item_id": 75,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 252
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 294,
+     "state": 3,
+     "progress": 16,
+     "flags": 1
+    },
+    {
+     "quest_id": 235,
+     "state": 0,
+     "progress": 38,
+     "flags": 2
+    },
+    {
+     "quest_id": 137,
+     "state": 1,
+     "progress": 86,
+     "flags": 0
+    },
+    {
+     "quest_id": 27,
+     "state": 2,
+     "progress": 44,
+     "flags": 1
+    },
+    {
+     "quest_id": 84,
+     "state": 3,
+     "progress": 91,
+     "flags": 2
+    },
+    {
+     "quest_id": 340,
+     "state": 1,
+     "progress": 39,
+     "flags": 2
+    },
+    {
+     "quest_id": 13,
+     "state": 2,
+     "progress": 0,
+     "flags": 2
+    },
+    {
+     "quest_id": 209,
+     "state": 2,
+     "progress": 57,
+     "flags": 2
+    }
+   ],
+   "skills": [],
+   "map": {
+    "width": 67,
+    "height": 77
+   }
+  },
+  "train/011.cind": {
+   "name": "Quill the Younger",
+   "class": "Shade",
+   "level": 20,
+   "gold": 0,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 174,
+     "qty": 2,
+     "quality": 4,
+     "rune": 0,
+     "durability": 25
+    },
+    {
+     "item_id": 217,
+     "qty": 10,
+     "quality": 2,
+     "rune": 0,
+     "durability": 574
+    },
+    {
+     "item_id": 133,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 215
+    },
+    {
+     "item_id": 146,
+     "qty": 4,
+     "quality": 2,
+     "rune": 3,
+     "durability": 190
+    },
+    {
+     "item_id": 91,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 766
+    },
+    {
+     "item_id": 67,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 110
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 71,
+    "height": 56
+   }
+  },
+  "train/012.cind": {
+   "name": "Corin",
+   "class": "Alchemist",
+   "level": 16,
+   "gold": 0,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 128,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 739
+    },
+    {
+     "item_id": 61,
+     "qty": 2,
+     "quality": 3,
+     "rune": 6,
+     "durability": 6
+    },
+    {
+     "item_id": 186,
+     "qty": 1,
+     "quality": 2,
+     "rune": 9,
+     "durability": 780
+    },
+    {
+     "item_id": 34,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 721
+    },
+    {
+     "item_id": 28,
+     "qty": 11,
+     "quality": 0,
+     "rune": 0,
+     "durability": 175
+    },
+    {
+     "item_id": 229,
+     "qty": 1,
+     "quality": 3,
+     "rune": 8,
+     "durability": 936
+    },
+    {
+     "item_id": 106,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 741
+    },
+    {
+     "item_id": 192,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 108
+    },
+    {
+     "item_id": 165,
+     "qty": 17,
+     "quality": 4,
+     "rune": 0,
+     "durability": 194
+    },
+    {
+     "item_id": 188,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 368
+    },
+    {
+     "item_id": 92,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 168
+    },
+    {
+     "item_id": 5,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 24
+    },
+    {
+     "item_id": 79,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 435
+    },
+    {
+     "item_id": 48,
+     "qty": 31,
+     "quality": 0,
+     "rune": 0,
+     "durability": 990
+    },
+    {
+     "item_id": 69,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 456
+    },
+    {
+     "item_id": 216,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 848
+    },
+    {
+     "item_id": 114,
+     "qty": 5,
+     "quality": 2,
+     "rune": 0,
+     "durability": 946
+    },
+    {
+     "item_id": 142,
+     "qty": 2,
+     "quality": 0,
+     "rune": 12,
+     "durability": 733
+    },
+    {
+     "item_id": 53,
+     "qty": 2,
+     "quality": 3,
+     "rune": 11,
+     "durability": 505
+    },
+    {
+     "item_id": 85,
+     "qty": 24,
+     "quality": 2,
+     "rune": 0,
+     "durability": 561
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 243,
+     "state": 3,
+     "progress": 4,
+     "flags": 14
+    },
+    {
+     "quest_id": 83,
+     "state": 1,
+     "progress": 10,
+     "flags": 0
+    },
+    {
+     "quest_id": 244,
+     "state": 0,
+     "progress": 17,
+     "flags": 4
+    },
+    {
+     "quest_id": 222,
+     "state": 1,
+     "progress": 91,
+     "flags": 2
+    },
+    {
+     "quest_id": 12,
+     "state": 3,
+     "progress": 27,
+     "flags": 1
+    }
+   ],
+   "skills": [],
+   "map": {
+    "width": 103,
+    "height": 83
+   }
+  },
+  "train/013.cind": {
+   "name": "Vesper",
+   "class": "Sentinel",
+   "level": 3,
+   "gold": 56653,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 74,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 431
+    },
+    {
+     "item_id": 165,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 701
+    },
+    {
+     "item_id": 183,
+     "qty": 21,
+     "quality": 0,
+     "rune": 0,
+     "durability": 893
+    },
+    {
+     "item_id": 176,
+     "qty": 2,
+     "quality": 2,
+     "rune": 6,
+     "durability": 201
+    },
+    {
+     "item_id": 224,
+     "qty": 1,
+     "quality": 4,
+     "rune": 4,
+     "durability": 437
+    },
+    {
+     "item_id": 70,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 732
+    },
+    {
+     "item_id": 106,
+     "qty": 9,
+     "quality": 2,
+     "rune": 0,
+     "durability": 880
+    },
+    {
+     "item_id": 65,
+     "qty": 14,
+     "quality": 3,
+     "rune": 0,
+     "durability": 516
+    },
+    {
+     "item_id": 79,
+     "qty": 16,
+     "quality": 3,
+     "rune": 0,
+     "durability": 988
+    },
+    {
+     "item_id": 17,
+     "qty": 1,
+     "quality": 3,
+     "rune": 6,
+     "durability": 111
+    },
+    {
+     "item_id": 33,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 526
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 150,
+     "state": 1,
+     "progress": 27,
+     "flags": 4
+    },
+    {
+     "quest_id": 306,
+     "state": 0,
+     "progress": 69,
+     "flags": 1
+    },
+    {
+     "quest_id": 358,
+     "state": 1,
+     "progress": 1,
+     "flags": 0
+    },
+    {
+     "quest_id": 37,
+     "state": 2,
+     "progress": 60,
+     "flags": 4
+    },
+    {
+     "quest_id": 51,
+     "state": 1,
+     "progress": 5,
+     "flags": 4
+    },
+    {
+     "quest_id": 186,
+     "state": 3,
+     "progress": 63,
+     "flags": 1
+    },
+    {
+     "quest_id": 27,
+     "state": 1,
+     "progress": 48,
+     "flags": 9
+    }
+   ],
+   "skills": [
+    {
+     "skill_id": 31,
+     "rank": 5
+    },
+    {
+     "skill_id": 50,
+     "rank": 9
+    },
+    {
+     "skill_id": 3,
+     "rank": 10
+    },
+    {
+     "skill_id": 33,
+     "rank": 2
+    }
+   ],
+   "map": {
+    "width": 92,
+    "height": 103
+   }
+  },
+  "train/014.cind": {
+   "name": "Kael ",
+   "class": "Tinker",
+   "level": 54,
+   "gold": 1613,
+   "flags": [
+    "hardcore"
+   ],
+   "inventory": [
+    {
+     "item_id": 10,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 463
+    },
+    {
+     "item_id": 86,
+     "qty": 35,
+     "quality": 3,
+     "rune": 0,
+     "durability": 934
+    },
+    {
+     "item_id": 88,
+     "qty": 2,
+     "quality": 1,
+     "rune": 11,
+     "durability": 916
+    },
+    {
+     "item_id": 48,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 26
+    },
+    {
+     "item_id": 153,
+     "qty": 1,
+     "quality": 0,
+     "rune": 11,
+     "durability": 754
+    },
+    {
+     "item_id": 50,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 878
+    },
+    {
+     "item_id": 44,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 690
+    },
+    {
+     "item_id": 236,
+     "qty": 15,
+     "quality": 4,
+     "rune": 0,
+     "durability": 888
+    },
+    {
+     "item_id": 136,
+     "qty": 2,
+     "quality": 2,
+     "rune": 7,
+     "durability": 721
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 28,
+     "state": 2,
+     "progress": 73,
+     "flags": 1
+    },
+    {
+     "quest_id": 249,
+     "state": 2,
+     "progress": 12,
+     "flags": 2
+    },
+    {
+     "quest_id": 143,
+     "state": 0,
+     "progress": 44,
+     "flags": 2
+    },
+    {
+     "quest_id": 334,
+     "state": 2,
+     "progress": 37,
+     "flags": 2
+    }
+   ],
+   "skills": [
+    {
+     "skill_id": 67,
+     "rank": 1
+    },
+    {
+     "skill_id": 34,
+     "rank": 12
+    },
+    {
+     "skill_id": 68,
+     "rank": 12
+    },
+    {
+     "skill_id": 23,
+     "rank": 5
+    },
+    {
+     "skill_id": 45,
+     "rank": 4
+    },
+    {
+     "skill_id": 62,
+     "rank": 1
+    }
+   ],
+   "map": {
+    "width": 84,
+    "height": 91
+   }
+  },
+  "train/015.cind": {
+   "name": "Hesper of the Vale",
+   "class": "Cartographer",
+   "level": 54,
+   "gold": 82793,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 4,
+     "qty": 1,
+     "quality": 1,
+     "rune": 3,
+     "durability": 215
+    },
+    {
+     "item_id": 87,
+     "qty": 12,
+     "quality": 3,
+     "rune": 0,
+     "durability": 347
+    },
+    {
+     "item_id": 47,
+     "qty": 2,
+     "quality": 4,
+     "rune": 1,
+     "durability": 59
+    },
+    {
+     "item_id": 182,
+     "qty": 4,
+     "quality": 1,
+     "rune": 0,
+     "durability": 610
+    },
+    {
+     "item_id": 135,
+     "qty": 23,
+     "quality": 1,
+     "rune": 0,
+     "durability": 802
+    },
+    {
+     "item_id": 182,
+     "qty": 34,
+     "quality": 2,
+     "rune": 6,
+     "durability": 678
+    },
+    {
+     "item_id": 35,
+     "qty": 30,
+     "quality": 3,
+     "rune": 0,
+     "durability": 6
+    },
+    {
+     "item_id": 112,
+     "qty": 6,
+     "quality": 3,
+     "rune": 0,
+     "durability": 946
+    },
+    {
+     "item_id": 40,
+     "qty": 2,
+     "quality": 4,
+     "rune": 0,
+     "durability": 819
+    },
+    {
+     "item_id": 211,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 766
+    },
+    {
+     "item_id": 233,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 997
+    },
+    {
+     "item_id": 190,
+     "qty": 2,
+     "quality": 4,
+     "rune": 0,
+     "durability": 687
+    },
+    {
+     "item_id": 177,
+     "qty": 2,
+     "quality": 2,
+     "rune": 6,
+     "durability": 137
+    },
+    {
+     "item_id": 108,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 488
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 217,
+     "state": 3,
+     "progress": 59,
+     "flags": 14
+    },
+    {
+     "quest_id": 77,
+     "state": 3,
+     "progress": 96,
+     "flags": 4
+    },
+    {
+     "quest_id": 317,
+     "state": 3,
+     "progress": 35,
+     "flags": 11
+    },
+    {
+     "quest_id": 76,
+     "state": 1,
+     "progress": 96,
+     "flags": 4
+    },
+    {
+     "quest_id": 240,
+     "state": 2,
+     "progress": 51,
+     "flags": 2
+    },
+    {
+     "quest_id": 273,
+     "state": 2,
+     "progress": 15,
+     "flags": 0
+    }
+   ],
+   "skills": [
+    {
+     "skill_id": 12,
+     "rank": 12
+    },
+    {
+     "skill_id": 27,
+     "rank": 8
+    },
+    {
+     "skill_id": 45,
+     "rank": 9
+    }
+   ],
+   "map": {
+    "width": 65,
+    "height": 77
+   }
+  },
+  "train/016.cind": {
+   "name": "Vesper of the Vale",
+   "class": "Witch",
+   "level": 54,
+   "gold": 0,
+   "flags": [
+    "hardcore",
+    "modded"
+   ],
+   "inventory": [
+    {
+     "item_id": 157,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 969
+    },
+    {
+     "item_id": 92,
+     "qty": 1,
+     "quality": 0,
+     "rune": 9,
+     "durability": 451
+    },
+    {
+     "item_id": 5,
+     "qty": 22,
+     "quality": 4,
+     "rune": 0,
+     "durability": 972
+    },
+    {
+     "item_id": 79,
+     "qty": 3,
+     "quality": 3,
+     "rune": 0,
+     "durability": 90
+    },
+    {
+     "item_id": 67,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 73
+    },
+    {
+     "item_id": 75,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 983
+    },
+    {
+     "item_id": 91,
+     "qty": 1,
+     "quality": 4,
+     "rune": 2,
+     "durability": 307
+    },
+    {
+     "item_id": 213,
+     "qty": 7,
+     "quality": 4,
+     "rune": 0,
+     "durability": 78
+    },
+    {
+     "item_id": 99,
+     "qty": 1,
+     "quality": 1,
+     "rune": 6,
+     "durability": 124
+    },
+    {
+     "item_id": 116,
+     "qty": 1,
+     "quality": 0,
+     "rune": 8,
+     "durability": 864
+    },
+    {
+     "item_id": 128,
+     "qty": 26,
+     "quality": 0,
+     "rune": 2,
+     "durability": 605
+    },
+    {
+     "item_id": 169,
+     "qty": 1,
+     "quality": 0,
+     "rune": 1,
+     "durability": 105
+    },
+    {
+     "item_id": 38,
+     "qty": 1,
+     "quality": 4,
+     "rune": 4,
+     "durability": 99
+    },
+    {
+     "item_id": 43,
+     "qty": 28,
+     "quality": 4,
+     "rune": 0,
+     "durability": 486
+    },
+    {
+     "item_id": 11,
+     "qty": 19,
+     "quality": 1,
+     "rune": 0,
+     "durability": 516
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 72,
+    "height": 75
+   }
+  },
+  "train/017.cind": {
+   "name": "Vesper Hollowmark",
+   "class": "Warden",
+   "level": 23,
+   "gold": 20853,
+   "flags": [],
+   "inventory": [],
+   "quests": [
+    {
+     "quest_id": 86,
+     "state": 0,
+     "progress": 94,
+     "flags": 2
+    },
+    {
+     "quest_id": 118,
+     "state": 2,
+     "progress": 54,
+     "flags": 1
+    },
+    {
+     "quest_id": 74,
+     "state": 3,
+     "progress": 79,
+     "flags": 1
+    },
+    {
+     "quest_id": 269,
+     "state": 1,
+     "progress": 71,
+     "flags": 2
+    },
+    {
+     "quest_id": 36,
+     "state": 2,
+     "progress": 86,
+     "flags": 1
+    },
+    {
+     "quest_id": 38,
+     "state": 1,
+     "progress": 34,
+     "flags": 1
+    },
+    {
+     "quest_id": 306,
+     "state": 1,
+     "progress": 35,
+     "flags": 0
+    },
+    {
+     "quest_id": 7,
+     "state": 0,
+     "progress": 32,
+     "flags": 0
+    },
+    {
+     "quest_id": 325,
+     "state": 2,
+     "progress": 54,
+     "flags": 2
+    }
+   ],
+   "skills": [
+    {
+     "skill_id": 7,
+     "rank": 1
+    },
+    {
+     "skill_id": 28,
+     "rank": 5
+    }
+   ],
+   "map": {
+    "width": 100,
+    "height": 61
+   }
+  },
+  "train/018.cind": {
+   "name": "Corin",
+   "class": "Warden",
+   "level": 35,
+   "gold": 0,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 90,
+     "qty": 2,
+     "quality": 2,
+     "rune": 10,
+     "durability": 623
+    },
+    {
+     "item_id": 110,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 764
+    },
+    {
+     "item_id": 103,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 288
+    },
+    {
+     "item_id": 34,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 786
+    },
+    {
+     "item_id": 173,
+     "qty": 2,
+     "quality": 2,
+     "rune": 0,
+     "durability": 274
+    },
+    {
+     "item_id": 4,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 422
+    },
+    {
+     "item_id": 155,
+     "qty": 2,
+     "quality": 1,
+     "rune": 0,
+     "durability": 873
+    },
+    {
+     "item_id": 170,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 531
+    },
+    {
+     "item_id": 110,
+     "qty": 1,
+     "quality": 2,
+     "rune": 4,
+     "durability": 811
+    },
+    {
+     "item_id": 154,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 363
+    },
+    {
+     "item_id": 103,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 549
+    },
+    {
+     "item_id": 104,
+     "qty": 10,
+     "quality": 3,
+     "rune": 12,
+     "durability": 207
+    },
+    {
+     "item_id": 52,
+     "qty": 1,
+     "quality": 3,
+     "rune": 1,
+     "durability": 779
+    },
+    {
+     "item_id": 27,
+     "qty": 1,
+     "quality": 4,
+     "rune": 12,
+     "durability": 925
+    },
+    {
+     "item_id": 118,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 166
+    },
+    {
+     "item_id": 169,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 809
+    },
+    {
+     "item_id": 19,
+     "qty": 2,
+     "quality": 1,
+     "rune": 0,
+     "durability": 135
+    },
+    {
+     "item_id": 163,
+     "qty": 9,
+     "quality": 4,
+     "rune": 0,
+     "durability": 518
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 104,
+    "height": 77
+   }
+  },
+  "train/019.cind": {
+   "name": "Hesper",
+   "class": "Cartographer",
+   "level": 20,
+   "gold": 863,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 25,
+     "qty": 1,
+     "quality": 1,
+     "rune": 11,
+     "durability": 678
+    },
+    {
+     "item_id": 74,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 595
+    },
+    {
+     "item_id": 110,
+     "qty": 23,
+     "quality": 0,
+     "rune": 0,
+     "durability": 859
+    },
+    {
+     "item_id": 226,
+     "qty": 1,
+     "quality": 1,
+     "rune": 1,
+     "durability": 892
+    },
+    {
+     "item_id": 5,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 314
+    },
+    {
+     "item_id": 209,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 777
+    },
+    {
+     "item_id": 43,
+     "qty": 4,
+     "quality": 2,
+     "rune": 0,
+     "durability": 93
+    },
+    {
+     "item_id": 111,
+     "qty": 1,
+     "quality": 0,
+     "rune": 11,
+     "durability": 320
+    },
+    {
+     "item_id": 30,
+     "qty": 2,
+     "quality": 4,
+     "rune": 0,
+     "durability": 431
+    },
+    {
+     "item_id": 157,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 273
+    },
+    {
+     "item_id": 185,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 416
+    },
+    {
+     "item_id": 164,
+     "qty": 2,
+     "quality": 0,
+     "rune": 7,
+     "durability": 143
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 93,
+     "state": 2,
+     "progress": 59,
+     "flags": 1
+    },
+    {
+     "quest_id": 84,
+     "state": 3,
+     "progress": 42,
+     "flags": 1
+    },
+    {
+     "quest_id": 25,
+     "state": 2,
+     "progress": 79,
+     "flags": 2
+    },
+    {
+     "quest_id": 205,
+     "state": 2,
+     "progress": 43,
+     "flags": 0
+    },
+    {
+     "quest_id": 5,
+     "state": 0,
+     "progress": 61,
+     "flags": 1
+    },
+    {
+     "quest_id": 250,
+     "state": 0,
+     "progress": 26,
+     "flags": 0
+    },
+    {
+     "quest_id": 365,
+     "state": 3,
+     "progress": 71,
+     "flags": 2
+    },
+    {
+     "quest_id": 127,
+     "state": 3,
+     "progress": 100,
+     "flags": 2
+    }
+   ],
+   "skills": [
+    {
+     "skill_id": 76,
+     "rank": 4
+    },
+    {
+     "skill_id": 11,
+     "rank": 4
+    },
+    {
+     "skill_id": 44,
+     "rank": 11
+    }
+   ],
+   "map": {
+    "width": 70,
+    "height": 81
+   }
+  },
+  "train/020.cind": {
+   "name": "Jora the Bold",
+   "class": "Warden",
+   "level": 8,
+   "gold": 257,
+   "flags": [
+    "permadeath"
+   ],
+   "inventory": [],
+   "quests": [],
+   "skills": [
+    {
+     "skill_id": 56,
+     "rank": 11
+    }
+   ],
+   "map": {
+    "width": 72,
+    "height": 62
+   }
+  },
+  "train/021.cind": {
+   "name": "Ulric Ashborn",
+   "class": "Tinker",
+   "level": 28,
+   "gold": 23265,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 82,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 159
+    },
+    {
+     "item_id": 98,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 846
+    },
+    {
+     "item_id": 78,
+     "qty": 1,
+     "quality": 2,
+     "rune": 3,
+     "durability": 395
+    },
+    {
+     "item_id": 176,
+     "qty": 1,
+     "quality": 2,
+     "rune": 7,
+     "durability": 821
+    },
+    {
+     "item_id": 38,
+     "qty": 1,
+     "quality": 1,
+     "rune": 12,
+     "durability": 613
+    },
+    {
+     "item_id": 58,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 262
+    },
+    {
+     "item_id": 238,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 490
+    },
+    {
+     "item_id": 126,
+     "qty": 1,
+     "quality": 0,
+     "rune": 5,
+     "durability": 421
+    },
+    {
+     "item_id": 22,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 946
+    },
+    {
+     "item_id": 30,
+     "qty": 1,
+     "quality": 1,
+     "rune": 11,
+     "durability": 202
+    },
+    {
+     "item_id": 4,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 523
+    },
+    {
+     "item_id": 4,
+     "qty": 2,
+     "quality": 1,
+     "rune": 11,
+     "durability": 157
+    },
+    {
+     "item_id": 89,
+     "qty": 20,
+     "quality": 1,
+     "rune": 4,
+     "durability": 501
+    },
+    {
+     "item_id": 166,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 476
+    },
+    {
+     "item_id": 225,
+     "qty": 2,
+     "quality": 4,
+     "rune": 0,
+     "durability": 293
+    },
+    {
+     "item_id": 70,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 158
+    }
+   ],
+   "quests": [],
+   "skills": [
+    {
+     "skill_id": 2,
+     "rank": 4
+    },
+    {
+     "skill_id": 34,
+     "rank": 10
+    },
+    {
+     "skill_id": 34,
+     "rank": 6
+    },
+    {
+     "skill_id": 21,
+     "rank": 0
+    },
+    {
+     "skill_id": 47,
+     "rank": 7
+    },
+    {
+     "skill_id": 79,
+     "rank": 1
+    }
+   ],
+   "map": {
+    "width": 57,
+    "height": 71
+   }
+  },
+  "train/022.cind": {
+   "name": "Rook the Bold",
+   "class": "Monk",
+   "level": 50,
+   "gold": 826,
+   "flags": [],
+   "inventory": [],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 100,
+    "height": 63
+   }
+  },
+  "train/023.cind": {
+   "name": "Orin the Grey",
+   "class": "Duelist",
+   "level": 31,
+   "gold": 0,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 128,
+     "qty": 1,
+     "quality": 4,
+     "rune": 2,
+     "durability": 139
+    },
+    {
+     "item_id": 193,
+     "qty": 2,
+     "quality": 0,
+     "rune": 5,
+     "durability": 904
+    },
+    {
+     "item_id": 90,
+     "qty": 2,
+     "quality": 1,
+     "rune": 11,
+     "durability": 802
+    },
+    {
+     "item_id": 2,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 321
+    },
+    {
+     "item_id": 50,
+     "qty": 11,
+     "quality": 4,
+     "rune": 4,
+     "durability": 542
+    },
+    {
+     "item_id": 217,
+     "qty": 7,
+     "quality": 2,
+     "rune": 0,
+     "durability": 752
+    },
+    {
+     "item_id": 213,
+     "qty": 1,
+     "quality": 0,
+     "rune": 1,
+     "durability": 445
+    },
+    {
+     "item_id": 198,
+     "qty": 2,
+     "quality": 4,
+     "rune": 4,
+     "durability": 106
+    },
+    {
+     "item_id": 179,
+     "qty": 2,
+     "quality": 2,
+     "rune": 0,
+     "durability": 853
+    },
+    {
+     "item_id": 227,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 970
+    },
+    {
+     "item_id": 177,
+     "qty": 1,
+     "quality": 3,
+     "rune": 11,
+     "durability": 523
+    },
+    {
+     "item_id": 128,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 468
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 345,
+     "state": 2,
+     "progress": 13,
+     "flags": 0
+    }
+   ],
+   "skills": [],
+   "map": {
+    "width": 96,
+    "height": 76
+   }
+  },
+  "train/024.cind": {
+   "name": "Hesper the Quiet",
+   "class": "Cartographer",
+   "level": 59,
+   "gold": 0,
+   "flags": [],
+   "inventory": [],
+   "quests": [
+    {
+     "quest_id": 100,
+     "state": 0,
+     "progress": 36,
+     "flags": 1
+    },
+    {
+     "quest_id": 208,
+     "state": 3,
+     "progress": 45,
+     "flags": 1
+    },
+    {
+     "quest_id": 250,
+     "state": 0,
+     "progress": 13,
+     "flags": 4
+    },
+    {
+     "quest_id": 173,
+     "state": 2,
+     "progress": 19,
+     "flags": 0
+    },
+    {
+     "quest_id": 159,
+     "state": 3,
+     "progress": 31,
+     "flags": 4
+    },
+    {
+     "quest_id": 96,
+     "state": 0,
+     "progress": 5,
+     "flags": 0
+    },
+    {
+     "quest_id": 278,
+     "state": 0,
+     "progress": 69,
+     "flags": 0
+    },
+    {
+     "quest_id": 53,
+     "state": 2,
+     "progress": 51,
+     "flags": 1
+    }
+   ],
+   "skills": [],
+   "map": {
+    "width": 102,
+    "height": 97
+   }
+  },
+  "train/025.cind": {
+   "name": "Nyx",
+   "class": "Witch",
+   "level": 48,
+   "gold": 0,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 136,
+     "qty": 1,
+     "quality": 1,
+     "rune": 11,
+     "durability": 869
+    },
+    {
+     "item_id": 189,
+     "qty": 30,
+     "quality": 4,
+     "rune": 0,
+     "durability": 446
+    },
+    {
+     "item_id": 41,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 259
+    },
+    {
+     "item_id": 178,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 132
+    },
+    {
+     "item_id": 148,
+     "qty": 2,
+     "quality": 1,
+     "rune": 3,
+     "durability": 495
+    },
+    {
+     "item_id": 201,
+     "qty": 19,
+     "quality": 3,
+     "rune": 0,
+     "durability": 142
+    },
+    {
+     "item_id": 184,
+     "qty": 33,
+     "quality": 3,
+     "rune": 8,
+     "durability": 431
+    },
+    {
+     "item_id": 73,
+     "qty": 11,
+     "quality": 3,
+     "rune": 0,
+     "durability": 917
+    },
+    {
+     "item_id": 238,
+     "qty": 25,
+     "quality": 3,
+     "rune": 12,
+     "durability": 9
+    },
+    {
+     "item_id": 199,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 779
+    },
+    {
+     "item_id": 210,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 896
+    },
+    {
+     "item_id": 126,
+     "qty": 11,
+     "quality": 2,
+     "rune": 3,
+     "durability": 539
+    },
+    {
+     "item_id": 39,
+     "qty": 1,
+     "quality": 0,
+     "rune": 4,
+     "durability": 140
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 295,
+     "state": 3,
+     "progress": 61,
+     "flags": 1
+    },
+    {
+     "quest_id": 205,
+     "state": 2,
+     "progress": 56,
+     "flags": 2
+    },
+    {
+     "quest_id": 224,
+     "state": 0,
+     "progress": 39,
+     "flags": 4
+    },
+    {
+     "quest_id": 286,
+     "state": 3,
+     "progress": 65,
+     "flags": 0
+    },
+    {
+     "quest_id": 100,
+     "state": 3,
+     "progress": 2,
+     "flags": 0
+    },
+    {
+     "quest_id": 330,
+     "state": 0,
+     "progress": 32,
+     "flags": 1
+    },
+    {
+     "quest_id": 39,
+     "state": 2,
+     "progress": 9,
+     "flags": 0
+    },
+    {
+     "quest_id": 228,
+     "state": 3,
+     "progress": 74,
+     "flags": 0
+    }
+   ],
+   "skills": [],
+   "map": {
+    "width": 75,
+    "height": 81
+   }
+  },
+  "train/026.cind": {
+   "name": "Orin Duskwalker",
+   "class": "Ranger",
+   "level": 26,
+   "gold": 13176,
+   "flags": [
+    "ironman"
+   ],
+   "inventory": [
+    {
+     "item_id": 57,
+     "qty": 2,
+     "quality": 1,
+     "rune": 0,
+     "durability": 517
+    },
+    {
+     "item_id": 114,
+     "qty": 1,
+     "quality": 3,
+     "rune": 5,
+     "durability": 501
+    },
+    {
+     "item_id": 207,
+     "qty": 2,
+     "quality": 1,
+     "rune": 0,
+     "durability": 144
+    },
+    {
+     "item_id": 35,
+     "qty": 2,
+     "quality": 2,
+     "rune": 8,
+     "durability": 64
+    },
+    {
+     "item_id": 226,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 620
+    },
+    {
+     "item_id": 150,
+     "qty": 2,
+     "quality": 2,
+     "rune": 7,
+     "durability": 958
+    },
+    {
+     "item_id": 223,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 985
+    },
+    {
+     "item_id": 23,
+     "qty": 2,
+     "quality": 2,
+     "rune": 0,
+     "durability": 262
+    },
+    {
+     "item_id": 117,
+     "qty": 2,
+     "quality": 3,
+     "rune": 12,
+     "durability": 247
+    },
+    {
+     "item_id": 43,
+     "qty": 13,
+     "quality": 4,
+     "rune": 0,
+     "durability": 742
+    },
+    {
+     "item_id": 70,
+     "qty": 1,
+     "quality": 4,
+     "rune": 2,
+     "durability": 78
+    },
+    {
+     "item_id": 162,
+     "qty": 17,
+     "quality": 0,
+     "rune": 2,
+     "durability": 241
+    },
+    {
+     "item_id": 119,
+     "qty": 2,
+     "quality": 3,
+     "rune": 5,
+     "durability": 802
+    },
+    {
+     "item_id": 2,
+     "qty": 1,
+     "quality": 2,
+     "rune": 5,
+     "durability": 557
+    },
+    {
+     "item_id": 164,
+     "qty": 29,
+     "quality": 0,
+     "rune": 0,
+     "durability": 114
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 213,
+     "state": 2,
+     "progress": 81,
+     "flags": 0
+    },
+    {
+     "quest_id": 229,
+     "state": 2,
+     "progress": 43,
+     "flags": 2
+    },
+    {
+     "quest_id": 348,
+     "state": 2,
+     "progress": 61,
+     "flags": 8
+    }
+   ],
+   "skills": [],
+   "map": {
+    "width": 56,
+    "height": 89
+   }
+  },
+  "train/027.cind": {
+   "name": "Xander Hollowmark",
+   "class": "Witch",
+   "level": 29,
+   "gold": 0,
+   "flags": [],
+   "inventory": [],
+   "quests": [
+    {
+     "quest_id": 249,
+     "state": 2,
+     "progress": 90,
+     "flags": 0
+    },
+    {
+     "quest_id": 145,
+     "state": 0,
+     "progress": 33,
+     "flags": 5
+    },
+    {
+     "quest_id": 140,
+     "state": 3,
+     "progress": 61,
+     "flags": 11
+    },
+    {
+     "quest_id": 64,
+     "state": 2,
+     "progress": 41,
+     "flags": 0
+    },
+    {
+     "quest_id": 346,
+     "state": 2,
+     "progress": 79,
+     "flags": 0
+    },
+    {
+     "quest_id": 149,
+     "state": 3,
+     "progress": 2,
+     "flags": 0
+    },
+    {
+     "quest_id": 140,
+     "state": 2,
+     "progress": 87,
+     "flags": 0
+    },
+    {
+     "quest_id": 132,
+     "state": 2,
+     "progress": 30,
+     "flags": 0
+    },
+    {
+     "quest_id": 305,
+     "state": 0,
+     "progress": 4,
+     "flags": 4
+    }
+   ],
+   "skills": [],
+   "map": {
+    "width": 63,
+    "height": 65
+   }
+  },
+  "train/028.cind": {
+   "name": "Ulric the Younger",
+   "class": "Shade",
+   "level": 19,
+   "gold": 108,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 66,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 573
+    },
+    {
+     "item_id": 60,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 65
+    },
+    {
+     "item_id": 214,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 799
+    },
+    {
+     "item_id": 110,
+     "qty": 1,
+     "quality": 4,
+     "rune": 6,
+     "durability": 635
+    },
+    {
+     "item_id": 104,
+     "qty": 1,
+     "quality": 1,
+     "rune": 9,
+     "durability": 265
+    },
+    {
+     "item_id": 87,
+     "qty": 2,
+     "quality": 0,
+     "rune": 9,
+     "durability": 285
+    },
+    {
+     "item_id": 83,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 308
+    },
+    {
+     "item_id": 194,
+     "qty": 1,
+     "quality": 1,
+     "rune": 11,
+     "durability": 359
+    },
+    {
+     "item_id": 198,
+     "qty": 35,
+     "quality": 4,
+     "rune": 0,
+     "durability": 333
+    },
+    {
+     "item_id": 23,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 501
+    },
+    {
+     "item_id": 216,
+     "qty": 1,
+     "quality": 3,
+     "rune": 7,
+     "durability": 229
+    },
+    {
+     "item_id": 14,
+     "qty": 1,
+     "quality": 2,
+     "rune": 7,
+     "durability": 905
+    },
+    {
+     "item_id": 105,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 115
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 119,
+     "state": 0,
+     "progress": 46,
+     "flags": 0
+    },
+    {
+     "quest_id": 145,
+     "state": 3,
+     "progress": 67,
+     "flags": 0
+    },
+    {
+     "quest_id": 191,
+     "state": 3,
+     "progress": 46,
+     "flags": 4
+    },
+    {
+     "quest_id": 31,
+     "state": 3,
+     "progress": 24,
+     "flags": 1
+    },
+    {
+     "quest_id": 294,
+     "state": 1,
+     "progress": 1,
+     "flags": 4
+    },
+    {
+     "quest_id": 151,
+     "state": 1,
+     "progress": 21,
+     "flags": 1
+    }
+   ],
+   "skills": [],
+   "map": {
+    "width": 91,
+    "height": 102
+   }
+  },
+  "train/029.cind": {
+   "name": "Rook",
+   "class": "Monk",
+   "level": 22,
+   "gold": 0,
+   "flags": [],
+   "inventory": [],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 96,
+    "height": 90
+   }
+  },
+  "train/030.cind": {
+   "name": "Briar",
+   "class": "Tinker",
+   "level": 12,
+   "gold": 97,
+   "flags": [
+    "ironman"
+   ],
+   "inventory": [],
+   "quests": [],
+   "skills": [
+    {
+     "skill_id": 11,
+     "rank": 1
+    },
+    {
+     "skill_id": 3,
+     "rank": 11
+    },
+    {
+     "skill_id": 38,
+     "rank": 11
+    }
+   ],
+   "map": {
+    "width": 64,
+    "height": 64
+   }
+  },
+  "train/031.cind": {
+   "name": "Elowen the Elder",
+   "class": "Duelist",
+   "level": 7,
+   "gold": 88978,
+   "flags": [
+    "modded"
+   ],
+   "inventory": [],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 87,
+    "height": 76
+   }
+  },
+  "train/032.cind": {
+   "name": "Dax ",
+   "class": "Alchemist",
+   "level": 53,
+   "gold": 74502,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 196,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 937
+    },
+    {
+     "item_id": 1,
+     "qty": 4,
+     "quality": 2,
+     "rune": 0,
+     "durability": 973
+    },
+    {
+     "item_id": 157,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 757
+    },
+    {
+     "item_id": 95,
+     "qty": 2,
+     "quality": 1,
+     "rune": 0,
+     "durability": 479
+    },
+    {
+     "item_id": 174,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 56
+    },
+    {
+     "item_id": 109,
+     "qty": 15,
+     "quality": 0,
+     "rune": 0,
+     "durability": 519
+    },
+    {
+     "item_id": 168,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 765
+    },
+    {
+     "item_id": 231,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 809
+    },
+    {
+     "item_id": 176,
+     "qty": 1,
+     "quality": 4,
+     "rune": 7,
+     "durability": 818
+    },
+    {
+     "item_id": 123,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 106
+    },
+    {
+     "item_id": 105,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 826
+    },
+    {
+     "item_id": 14,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 46
+    },
+    {
+     "item_id": 183,
+     "qty": 2,
+     "quality": 4,
+     "rune": 0,
+     "durability": 492
+    },
+    {
+     "item_id": 239,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 316
+    },
+    {
+     "item_id": 76,
+     "qty": 13,
+     "quality": 1,
+     "rune": 0,
+     "durability": 6
+    },
+    {
+     "item_id": 120,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 44
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 57,
+    "height": 62
+   }
+  },
+  "train/033.cind": {
+   "name": "Liora Stormhand",
+   "class": "Duelist",
+   "level": 32,
+   "gold": 0,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 17,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 885
+    },
+    {
+     "item_id": 214,
+     "qty": 31,
+     "quality": 2,
+     "rune": 0,
+     "durability": 569
+    },
+    {
+     "item_id": 74,
+     "qty": 1,
+     "quality": 1,
+     "rune": 4,
+     "durability": 200
+    },
+    {
+     "item_id": 181,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 568
+    },
+    {
+     "item_id": 26,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 660
+    },
+    {
+     "item_id": 26,
+     "qty": 28,
+     "quality": 1,
+     "rune": 0,
+     "durability": 175
+    },
+    {
+     "item_id": 94,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 210
+    },
+    {
+     "item_id": 184,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 26
+    },
+    {
+     "item_id": 208,
+     "qty": 16,
+     "quality": 0,
+     "rune": 0,
+     "durability": 537
+    },
+    {
+     "item_id": 142,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 42
+    },
+    {
+     "item_id": 46,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 2
+    },
+    {
+     "item_id": 108,
+     "qty": 2,
+     "quality": 2,
+     "rune": 0,
+     "durability": 215
+    }
+   ],
+   "quests": [],
+   "skills": [
+    {
+     "skill_id": 62,
+     "rank": 11
+    },
+    {
+     "skill_id": 54,
+     "rank": 12
+    },
+    {
+     "skill_id": 72,
+     "rank": 3
+    },
+    {
+     "skill_id": 21,
+     "rank": 9
+    }
+   ],
+   "map": {
+    "width": 75,
+    "height": 72
+   }
+  },
+  "train/034.cind": {
+   "name": "Quill",
+   "class": "Alchemist",
+   "level": 56,
+   "gold": 0,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 38,
+     "qty": 2,
+     "quality": 4,
+     "rune": 5,
+     "durability": 541
+    },
+    {
+     "item_id": 239,
+     "qty": 2,
+     "quality": 2,
+     "rune": 0,
+     "durability": 221
+    },
+    {
+     "item_id": 15,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 493
+    },
+    {
+     "item_id": 30,
+     "qty": 1,
+     "quality": 1,
+     "rune": 2,
+     "durability": 781
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 58,
+    "height": 72
+   }
+  },
+  "train/035.cind": {
+   "name": "Elowen ",
+   "class": "Witch",
+   "level": 24,
+   "gold": 50654,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 184,
+     "qty": 2,
+     "quality": 2,
+     "rune": 0,
+     "durability": 698
+    },
+    {
+     "item_id": 86,
+     "qty": 2,
+     "quality": 2,
+     "rune": 0,
+     "durability": 610
+    },
+    {
+     "item_id": 140,
+     "qty": 1,
+     "quality": 2,
+     "rune": 4,
+     "durability": 399
+    },
+    {
+     "item_id": 126,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 651
+    },
+    {
+     "item_id": 190,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 907
+    },
+    {
+     "item_id": 58,
+     "qty": 39,
+     "quality": 3,
+     "rune": 0,
+     "durability": 387
+    },
+    {
+     "item_id": 206,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 152
+    },
+    {
+     "item_id": 42,
+     "qty": 2,
+     "quality": 2,
+     "rune": 10,
+     "durability": 376
+    },
+    {
+     "item_id": 32,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 377
+    },
+    {
+     "item_id": 158,
+     "qty": 1,
+     "quality": 2,
+     "rune": 7,
+     "durability": 795
+    },
+    {
+     "item_id": 76,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 182
+    },
+    {
+     "item_id": 111,
+     "qty": 1,
+     "quality": 1,
+     "rune": 11,
+     "durability": 925
+    },
+    {
+     "item_id": 179,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 549
+    },
+    {
+     "item_id": 155,
+     "qty": 36,
+     "quality": 0,
+     "rune": 0,
+     "durability": 492
+    },
+    {
+     "item_id": 233,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 579
+    }
+   ],
+   "quests": [],
+   "skills": [
+    {
+     "skill_id": 39,
+     "rank": 7
+    },
+    {
+     "skill_id": 28,
+     "rank": 3
+    },
+    {
+     "skill_id": 56,
+     "rank": 8
+    }
+   ],
+   "map": {
+    "width": 87,
+    "height": 79
+   }
+  },
+  "train/036.cind": {
+   "name": "Dax ",
+   "class": "Monk",
+   "level": 55,
+   "gold": 69227,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 226,
+     "qty": 1,
+     "quality": 0,
+     "rune": 12,
+     "durability": 89
+    },
+    {
+     "item_id": 236,
+     "qty": 2,
+     "quality": 4,
+     "rune": 8,
+     "durability": 690
+    },
+    {
+     "item_id": 26,
+     "qty": 2,
+     "quality": 2,
+     "rune": 2,
+     "durability": 511
+    },
+    {
+     "item_id": 197,
+     "qty": 8,
+     "quality": 2,
+     "rune": 5,
+     "durability": 269
+    },
+    {
+     "item_id": 53,
+     "qty": 2,
+     "quality": 1,
+     "rune": 2,
+     "durability": 586
+    },
+    {
+     "item_id": 235,
+     "qty": 12,
+     "quality": 2,
+     "rune": 0,
+     "durability": 944
+    },
+    {
+     "item_id": 187,
+     "qty": 1,
+     "quality": 1,
+     "rune": 1,
+     "durability": 128
+    },
+    {
+     "item_id": 231,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 525
+    },
+    {
+     "item_id": 76,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 101
+    },
+    {
+     "item_id": 200,
+     "qty": 2,
+     "quality": 4,
+     "rune": 0,
+     "durability": 144
+    },
+    {
+     "item_id": 140,
+     "qty": 1,
+     "quality": 4,
+     "rune": 3,
+     "durability": 725
+    },
+    {
+     "item_id": 120,
+     "qty": 2,
+     "quality": 1,
+     "rune": 0,
+     "durability": 946
+    },
+    {
+     "item_id": 4,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 630
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 344,
+     "state": 2,
+     "progress": 25,
+     "flags": 0
+    },
+    {
+     "quest_id": 375,
+     "state": 3,
+     "progress": 45,
+     "flags": 4
+    },
+    {
+     "quest_id": 97,
+     "state": 0,
+     "progress": 35,
+     "flags": 1
+    },
+    {
+     "quest_id": 318,
+     "state": 2,
+     "progress": 93,
+     "flags": 4
+    },
+    {
+     "quest_id": 260,
+     "state": 0,
+     "progress": 18,
+     "flags": 0
+    },
+    {
+     "quest_id": 308,
+     "state": 3,
+     "progress": 52,
+     "flags": 2
+    },
+    {
+     "quest_id": 94,
+     "state": 1,
+     "progress": 82,
+     "flags": 0
+    },
+    {
+     "quest_id": 213,
+     "state": 1,
+     "progress": 67,
+     "flags": 1
+    },
+    {
+     "quest_id": 109,
+     "state": 1,
+     "progress": 80,
+     "flags": 2
+    },
+    {
+     "quest_id": 284,
+     "state": 2,
+     "progress": 14,
+     "flags": 1
+    }
+   ],
+   "skills": [],
+   "map": {
+    "width": 98,
+    "height": 80
+   }
+  },
+  "train/037.cind": {
+   "name": "Fenn Hollowmark",
+   "class": "Ranger",
+   "level": 56,
+   "gold": 0,
+   "flags": [
+    "permadeath"
+   ],
+   "inventory": [],
+   "quests": [
+    {
+     "quest_id": 125,
+     "state": 0,
+     "progress": 48,
+     "flags": 4
+    },
+    {
+     "quest_id": 232,
+     "state": 1,
+     "progress": 77,
+     "flags": 4
+    },
+    {
+     "quest_id": 104,
+     "state": 0,
+     "progress": 100,
+     "flags": 1
+    }
+   ],
+   "skills": [],
+   "map": {
+    "width": 65,
+    "height": 72
+   }
+  },
+  "train/038.cind": {
+   "name": "Ember ",
+   "class": "Lorekeeper",
+   "level": 40,
+   "gold": 0,
+   "flags": [
+    "hardcore",
+    "modded"
+   ],
+   "inventory": [
+    {
+     "item_id": 163,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 746
+    },
+    {
+     "item_id": 238,
+     "qty": 39,
+     "quality": 2,
+     "rune": 0,
+     "durability": 37
+    },
+    {
+     "item_id": 156,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 55
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 95,
+    "height": 62
+   }
+  },
+  "train/039.cind": {
+   "name": "Tamsin",
+   "class": "Witch",
+   "level": 55,
+   "gold": 80628,
+   "flags": [
+    "hardcore"
+   ],
+   "inventory": [
+    {
+     "item_id": 88,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 467
+    },
+    {
+     "item_id": 205,
+     "qty": 33,
+     "quality": 2,
+     "rune": 0,
+     "durability": 609
+    },
+    {
+     "item_id": 40,
+     "qty": 10,
+     "quality": 3,
+     "rune": 0,
+     "durability": 696
+    },
+    {
+     "item_id": 189,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 116
+    },
+    {
+     "item_id": 180,
+     "qty": 24,
+     "quality": 3,
+     "rune": 0,
+     "durability": 383
+    },
+    {
+     "item_id": 238,
+     "qty": 1,
+     "quality": 1,
+     "rune": 6,
+     "durability": 418
+    },
+    {
+     "item_id": 234,
+     "qty": 38,
+     "quality": 1,
+     "rune": 0,
+     "durability": 628
+    },
+    {
+     "item_id": 45,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 13
+    },
+    {
+     "item_id": 44,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 751
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 237,
+     "state": 3,
+     "progress": 20,
+     "flags": 0
+    },
+    {
+     "quest_id": 306,
+     "state": 0,
+     "progress": 32,
+     "flags": 0
+    },
+    {
+     "quest_id": 328,
+     "state": 3,
+     "progress": 74,
+     "flags": 0
+    },
+    {
+     "quest_id": 26,
+     "state": 3,
+     "progress": 92,
+     "flags": 6
+    },
+    {
+     "quest_id": 201,
+     "state": 2,
+     "progress": 15,
+     "flags": 1
+    },
+    {
+     "quest_id": 99,
+     "state": 0,
+     "progress": 5,
+     "flags": 4
+    }
+   ],
+   "skills": [],
+   "map": {
+    "width": 74,
+    "height": 102
+   }
+  },
+  "train/040.cind": {
+   "name": "Kael of the Vale",
+   "class": "Monk",
+   "level": 38,
+   "gold": 65457,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 218,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 970
+    },
+    {
+     "item_id": 110,
+     "qty": 1,
+     "quality": 3,
+     "rune": 4,
+     "durability": 905
+    },
+    {
+     "item_id": 158,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 126
+    },
+    {
+     "item_id": 131,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 18
+    },
+    {
+     "item_id": 20,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 479
+    },
+    {
+     "item_id": 103,
+     "qty": 9,
+     "quality": 1,
+     "rune": 0,
+     "durability": 151
+    },
+    {
+     "item_id": 141,
+     "qty": 1,
+     "quality": 1,
+     "rune": 2,
+     "durability": 580
+    },
+    {
+     "item_id": 179,
+     "qty": 2,
+     "quality": 0,
+     "rune": 2,
+     "durability": 196
+    },
+    {
+     "item_id": 104,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 597
+    },
+    {
+     "item_id": 38,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 375
+    },
+    {
+     "item_id": 111,
+     "qty": 18,
+     "quality": 0,
+     "rune": 0,
+     "durability": 651
+    },
+    {
+     "item_id": 115,
+     "qty": 1,
+     "quality": 3,
+     "rune": 2,
+     "durability": 187
+    },
+    {
+     "item_id": 17,
+     "qty": 40,
+     "quality": 3,
+     "rune": 0,
+     "durability": 292
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 226,
+     "state": 2,
+     "progress": 24,
+     "flags": 6
+    }
+   ],
+   "skills": [],
+   "map": {
+    "width": 89,
+    "height": 64
+   }
+  },
+  "train/041.cind": {
+   "name": "Ember",
+   "class": "Monk",
+   "level": 47,
+   "gold": 0,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 30,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 847
+    },
+    {
+     "item_id": 227,
+     "qty": 1,
+     "quality": 4,
+     "rune": 9,
+     "durability": 504
+    },
+    {
+     "item_id": 187,
+     "qty": 1,
+     "quality": 1,
+     "rune": 4,
+     "durability": 653
+    },
+    {
+     "item_id": 74,
+     "qty": 30,
+     "quality": 2,
+     "rune": 10,
+     "durability": 46
+    },
+    {
+     "item_id": 205,
+     "qty": 13,
+     "quality": 0,
+     "rune": 0,
+     "durability": 852
+    },
+    {
+     "item_id": 189,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 192
+    },
+    {
+     "item_id": 67,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 656
+    },
+    {
+     "item_id": 71,
+     "qty": 1,
+     "quality": 2,
+     "rune": 11,
+     "durability": 165
+    },
+    {
+     "item_id": 156,
+     "qty": 1,
+     "quality": 1,
+     "rune": 9,
+     "durability": 656
+    },
+    {
+     "item_id": 134,
+     "qty": 1,
+     "quality": 3,
+     "rune": 11,
+     "durability": 104
+    },
+    {
+     "item_id": 192,
+     "qty": 2,
+     "quality": 4,
+     "rune": 5,
+     "durability": 590
+    },
+    {
+     "item_id": 203,
+     "qty": 11,
+     "quality": 1,
+     "rune": 11,
+     "durability": 133
+    },
+    {
+     "item_id": 134,
+     "qty": 15,
+     "quality": 4,
+     "rune": 0,
+     "durability": 653
+    },
+    {
+     "item_id": 145,
+     "qty": 1,
+     "quality": 3,
+     "rune": 10,
+     "durability": 757
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 100,
+    "height": 93
+   }
+  },
+  "train/042.cind": {
+   "name": "Nyx Ashborn",
+   "class": "Sentinel",
+   "level": 44,
+   "gold": 646,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 155,
+     "qty": 2,
+     "quality": 2,
+     "rune": 0,
+     "durability": 853
+    },
+    {
+     "item_id": 179,
+     "qty": 17,
+     "quality": 4,
+     "rune": 12,
+     "durability": 143
+    },
+    {
+     "item_id": 15,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 102
+    },
+    {
+     "item_id": 113,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 571
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 83,
+    "height": 84
+   }
+  },
+  "train/043.cind": {
+   "name": "Corin Ashborn",
+   "class": "Warden",
+   "level": 14,
+   "gold": 0,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 11,
+     "qty": 2,
+     "quality": 2,
+     "rune": 0,
+     "durability": 432
+    },
+    {
+     "item_id": 217,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 13
+    },
+    {
+     "item_id": 167,
+     "qty": 1,
+     "quality": 4,
+     "rune": 4,
+     "durability": 393
+    },
+    {
+     "item_id": 7,
+     "qty": 2,
+     "quality": 1,
+     "rune": 0,
+     "durability": 728
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 330,
+     "state": 1,
+     "progress": 33,
+     "flags": 0
+    },
+    {
+     "quest_id": 286,
+     "state": 3,
+     "progress": 0,
+     "flags": 6
+    }
+   ],
+   "skills": [],
+   "map": {
+    "width": 89,
+    "height": 56
+   }
+  },
+  "train/044.cind": {
+   "name": "Ember the Elder",
+   "class": "Cartographer",
+   "level": 23,
+   "gold": 545,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 190,
+     "qty": 6,
+     "quality": 4,
+     "rune": 3,
+     "durability": 216
+    },
+    {
+     "item_id": 176,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 758
+    },
+    {
+     "item_id": 13,
+     "qty": 1,
+     "quality": 2,
+     "rune": 8,
+     "durability": 541
+    },
+    {
+     "item_id": 71,
+     "qty": 2,
+     "quality": 1,
+     "rune": 0,
+     "durability": 982
+    },
+    {
+     "item_id": 67,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 170
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 258,
+     "state": 1,
+     "progress": 46,
+     "flags": 1
+    },
+    {
+     "quest_id": 327,
+     "state": 3,
+     "progress": 2,
+     "flags": 1
+    },
+    {
+     "quest_id": 113,
+     "state": 2,
+     "progress": 82,
+     "flags": 1
+    },
+    {
+     "quest_id": 197,
+     "state": 1,
+     "progress": 12,
+     "flags": 1
+    },
+    {
+     "quest_id": 334,
+     "state": 3,
+     "progress": 9,
+     "flags": 4
+    },
+    {
+     "quest_id": 142,
+     "state": 0,
+     "progress": 43,
+     "flags": 0
+    },
+    {
+     "quest_id": 96,
+     "state": 1,
+     "progress": 33,
+     "flags": 0
+    },
+    {
+     "quest_id": 151,
+     "state": 1,
+     "progress": 0,
+     "flags": 9
+    },
+    {
+     "quest_id": 232,
+     "state": 0,
+     "progress": 18,
+     "flags": 0
+    }
+   ],
+   "skills": [],
+   "map": {
+    "width": 93,
+    "height": 87
+   }
+  },
+  "train/045.cind": {
+   "name": "Ember ",
+   "class": "Duelist",
+   "level": 43,
+   "gold": 606,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 147,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 143
+    },
+    {
+     "item_id": 219,
+     "qty": 1,
+     "quality": 1,
+     "rune": 12,
+     "durability": 840
+    },
+    {
+     "item_id": 192,
+     "qty": 30,
+     "quality": 1,
+     "rune": 10,
+     "durability": 921
+    },
+    {
+     "item_id": 82,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 420
+    },
+    {
+     "item_id": 212,
+     "qty": 1,
+     "quality": 1,
+     "rune": 7,
+     "durability": 255
+    },
+    {
+     "item_id": 226,
+     "qty": 1,
+     "quality": 4,
+     "rune": 9,
+     "durability": 997
+    },
+    {
+     "item_id": 149,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 28
+    },
+    {
+     "item_id": 53,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 342
+    },
+    {
+     "item_id": 185,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 302
+    },
+    {
+     "item_id": 223,
+     "qty": 13,
+     "quality": 4,
+     "rune": 0,
+     "durability": 238
+    },
+    {
+     "item_id": 46,
+     "qty": 2,
+     "quality": 2,
+     "rune": 0,
+     "durability": 371
+    },
+    {
+     "item_id": 105,
+     "qty": 1,
+     "quality": 3,
+     "rune": 9,
+     "durability": 663
+    },
+    {
+     "item_id": 115,
+     "qty": 1,
+     "quality": 3,
+     "rune": 12,
+     "durability": 927
+    },
+    {
+     "item_id": 94,
+     "qty": 23,
+     "quality": 0,
+     "rune": 0,
+     "durability": 75
+    },
+    {
+     "item_id": 105,
+     "qty": 1,
+     "quality": 0,
+     "rune": 12,
+     "durability": 993
+    },
+    {
+     "item_id": 101,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 35
+    },
+    {
+     "item_id": 167,
+     "qty": 2,
+     "quality": 1,
+     "rune": 7,
+     "durability": 636
+    },
+    {
+     "item_id": 118,
+     "qty": 10,
+     "quality": 1,
+     "rune": 11,
+     "durability": 320
+    },
+    {
+     "item_id": 92,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 616
+    },
+    {
+     "item_id": 31,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 200
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 97,
+    "height": 69
+   }
+  },
+  "train/046.cind": {
+   "name": "Elowen",
+   "class": "Tinker",
+   "level": 25,
+   "gold": 321,
+   "flags": [],
+   "inventory": [],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 93,
+    "height": 80
+   }
+  },
+  "train/047.cind": {
+   "name": "Elowen Stormhand",
+   "class": "Runecaster",
+   "level": 8,
+   "gold": 467,
+   "flags": [
+    "hardcore",
+    "ironman"
+   ],
+   "inventory": [],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 77,
+    "height": 65
+   }
+  },
+  "train/048.cind": {
+   "name": "Tamsin ",
+   "class": "Sentinel",
+   "level": 44,
+   "gold": 318,
+   "flags": [],
+   "inventory": [],
+   "quests": [],
+   "skills": [
+    {
+     "skill_id": 71,
+     "rank": 5
+    }
+   ],
+   "map": {
+    "width": 57,
+    "height": 81
+   }
+  },
+  "train/049.cind": {
+   "name": "Hesper",
+   "class": "Tinker",
+   "level": 36,
+   "gold": 0,
+   "flags": [
+    "ironman"
+   ],
+   "inventory": [
+    {
+     "item_id": 222,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 546
+    },
+    {
+     "item_id": 131,
+     "qty": 26,
+     "quality": 0,
+     "rune": 1,
+     "durability": 791
+    },
+    {
+     "item_id": 78,
+     "qty": 2,
+     "quality": 3,
+     "rune": 8,
+     "durability": 593
+    },
+    {
+     "item_id": 1,
+     "qty": 2,
+     "quality": 4,
+     "rune": 0,
+     "durability": 814
+    },
+    {
+     "item_id": 40,
+     "qty": 32,
+     "quality": 3,
+     "rune": 0,
+     "durability": 550
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 320,
+     "state": 2,
+     "progress": 83,
+     "flags": 4
+    },
+    {
+     "quest_id": 344,
+     "state": 2,
+     "progress": 56,
+     "flags": 4
+    },
+    {
+     "quest_id": 31,
+     "state": 2,
+     "progress": 99,
+     "flags": 4
+    },
+    {
+     "quest_id": 167,
+     "state": 2,
+     "progress": 0,
+     "flags": 2
+    },
+    {
+     "quest_id": 282,
+     "state": 3,
+     "progress": 78,
+     "flags": 6
+    }
+   ],
+   "skills": [],
+   "map": {
+    "width": 75,
+    "height": 68
+   }
+  },
+  "train/050.cind": {
+   "name": "Hesper",
+   "class": "Shade",
+   "level": 1,
+   "gold": 32636,
+   "flags": [
+    "hardcore"
+   ],
+   "inventory": [
+    {
+     "item_id": 201,
+     "qty": 2,
+     "quality": 1,
+     "rune": 0,
+     "durability": 889
+    },
+    {
+     "item_id": 72,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 368
+    },
+    {
+     "item_id": 184,
+     "qty": 1,
+     "quality": 1,
+     "rune": 3,
+     "durability": 158
+    },
+    {
+     "item_id": 144,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 6
+    },
+    {
+     "item_id": 8,
+     "qty": 2,
+     "quality": 4,
+     "rune": 1,
+     "durability": 259
+    },
+    {
+     "item_id": 55,
+     "qty": 10,
+     "quality": 4,
+     "rune": 0,
+     "durability": 402
+    },
+    {
+     "item_id": 234,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 259
+    },
+    {
+     "item_id": 178,
+     "qty": 2,
+     "quality": 1,
+     "rune": 0,
+     "durability": 209
+    },
+    {
+     "item_id": 58,
+     "qty": 1,
+     "quality": 4,
+     "rune": 10,
+     "durability": 863
+    },
+    {
+     "item_id": 185,
+     "qty": 12,
+     "quality": 2,
+     "rune": 11,
+     "durability": 826
+    },
+    {
+     "item_id": 194,
+     "qty": 1,
+     "quality": 3,
+     "rune": 4,
+     "durability": 279
+    },
+    {
+     "item_id": 23,
+     "qty": 1,
+     "quality": 0,
+     "rune": 12,
+     "durability": 534
+    },
+    {
+     "item_id": 17,
+     "qty": 2,
+     "quality": 1,
+     "rune": 0,
+     "durability": 543
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 81,
+     "state": 3,
+     "progress": 88,
+     "flags": 0
+    },
+    {
+     "quest_id": 57,
+     "state": 3,
+     "progress": 0,
+     "flags": 2
+    },
+    {
+     "quest_id": 377,
+     "state": 1,
+     "progress": 20,
+     "flags": 0
+    },
+    {
+     "quest_id": 280,
+     "state": 3,
+     "progress": 65,
+     "flags": 0
+    },
+    {
+     "quest_id": 262,
+     "state": 2,
+     "progress": 64,
+     "flags": 0
+    },
+    {
+     "quest_id": 238,
+     "state": 3,
+     "progress": 6,
+     "flags": 4
+    },
+    {
+     "quest_id": 11,
+     "state": 1,
+     "progress": 62,
+     "flags": 1
+    }
+   ],
+   "skills": [],
+   "map": {
+    "width": 67,
+    "height": 59
+   }
+  },
+  "train/051.cind": {
+   "name": "Zephyr",
+   "class": "Duelist",
+   "level": 50,
+   "gold": 45074,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 1,
+     "qty": 2,
+     "quality": 2,
+     "rune": 12,
+     "durability": 924
+    },
+    {
+     "item_id": 123,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 317
+    },
+    {
+     "item_id": 78,
+     "qty": 1,
+     "quality": 2,
+     "rune": 2,
+     "durability": 168
+    },
+    {
+     "item_id": 81,
+     "qty": 19,
+     "quality": 1,
+     "rune": 0,
+     "durability": 828
+    },
+    {
+     "item_id": 60,
+     "qty": 8,
+     "quality": 1,
+     "rune": 11,
+     "durability": 132
+    },
+    {
+     "item_id": 229,
+     "qty": 2,
+     "quality": 0,
+     "rune": 1,
+     "durability": 86
+    },
+    {
+     "item_id": 114,
+     "qty": 1,
+     "quality": 4,
+     "rune": 6,
+     "durability": 318
+    },
+    {
+     "item_id": 171,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 167
+    },
+    {
+     "item_id": 202,
+     "qty": 22,
+     "quality": 1,
+     "rune": 0,
+     "durability": 657
+    },
+    {
+     "item_id": 12,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 413
+    },
+    {
+     "item_id": 27,
+     "qty": 2,
+     "quality": 0,
+     "rune": 11,
+     "durability": 362
+    },
+    {
+     "item_id": 43,
+     "qty": 32,
+     "quality": 2,
+     "rune": 4,
+     "durability": 752
+    },
+    {
+     "item_id": 98,
+     "qty": 2,
+     "quality": 2,
+     "rune": 4,
+     "durability": 355
+    },
+    {
+     "item_id": 131,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 397
+    },
+    {
+     "item_id": 129,
+     "qty": 18,
+     "quality": 4,
+     "rune": 0,
+     "durability": 413
+    },
+    {
+     "item_id": 50,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 122
+    },
+    {
+     "item_id": 214,
+     "qty": 1,
+     "quality": 1,
+     "rune": 12,
+     "durability": 749
+    }
+   ],
+   "quests": [],
+   "skills": [
+    {
+     "skill_id": 22,
+     "rank": 3
+    },
+    {
+     "skill_id": 48,
+     "rank": 10
+    },
+    {
+     "skill_id": 57,
+     "rank": 5
+    }
+   ],
+   "map": {
+    "width": 70,
+    "height": 78
+   }
+  },
+  "train/052.cind": {
+   "name": "Ember",
+   "class": "Lorekeeper",
+   "level": 50,
+   "gold": 0,
+   "flags": [
+    "hardcore"
+   ],
+   "inventory": [
+    {
+     "item_id": 94,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 66
+    },
+    {
+     "item_id": 224,
+     "qty": 1,
+     "quality": 1,
+     "rune": 5,
+     "durability": 506
+    },
+    {
+     "item_id": 165,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 660
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 91,
+    "height": 67
+   }
+  },
+  "train/053.cind": {
+   "name": "Nyx ",
+   "class": "Duelist",
+   "level": 53,
+   "gold": 0,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 205,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 633
+    },
+    {
+     "item_id": 108,
+     "qty": 2,
+     "quality": 1,
+     "rune": 0,
+     "durability": 550
+    },
+    {
+     "item_id": 22,
+     "qty": 1,
+     "quality": 0,
+     "rune": 2,
+     "durability": 433
+    },
+    {
+     "item_id": 127,
+     "qty": 1,
+     "quality": 2,
+     "rune": 10,
+     "durability": 281
+    },
+    {
+     "item_id": 194,
+     "qty": 7,
+     "quality": 2,
+     "rune": 6,
+     "durability": 707
+    },
+    {
+     "item_id": 203,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 293
+    },
+    {
+     "item_id": 222,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 962
+    },
+    {
+     "item_id": 2,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 338
+    },
+    {
+     "item_id": 145,
+     "qty": 2,
+     "quality": 1,
+     "rune": 0,
+     "durability": 153
+    },
+    {
+     "item_id": 117,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 950
+    },
+    {
+     "item_id": 28,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 31
+    },
+    {
+     "item_id": 47,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 701
+    },
+    {
+     "item_id": 146,
+     "qty": 30,
+     "quality": 3,
+     "rune": 0,
+     "durability": 983
+    },
+    {
+     "item_id": 218,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 714
+    },
+    {
+     "item_id": 123,
+     "qty": 38,
+     "quality": 3,
+     "rune": 0,
+     "durability": 883
+    },
+    {
+     "item_id": 146,
+     "qty": 3,
+     "quality": 0,
+     "rune": 0,
+     "durability": 68
+    }
+   ],
+   "quests": [],
+   "skills": [
+    {
+     "skill_id": 12,
+     "rank": 7
+    },
+    {
+     "skill_id": 68,
+     "rank": 6
+    },
+    {
+     "skill_id": 73,
+     "rank": 11
+    }
+   ],
+   "map": {
+    "width": 78,
+    "height": 56
+   }
+  },
+  "train/054.cind": {
+   "name": "Ember",
+   "class": "Monk",
+   "level": 4,
+   "gold": 899,
+   "flags": [
+    "hardcore"
+   ],
+   "inventory": [
+    {
+     "item_id": 162,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 490
+    },
+    {
+     "item_id": 113,
+     "qty": 2,
+     "quality": 4,
+     "rune": 12,
+     "durability": 890
+    },
+    {
+     "item_id": 230,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 331
+    },
+    {
+     "item_id": 100,
+     "qty": 2,
+     "quality": 1,
+     "rune": 9,
+     "durability": 265
+    },
+    {
+     "item_id": 118,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 751
+    },
+    {
+     "item_id": 209,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 488
+    },
+    {
+     "item_id": 154,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 496
+    },
+    {
+     "item_id": 33,
+     "qty": 40,
+     "quality": 2,
+     "rune": 0,
+     "durability": 417
+    },
+    {
+     "item_id": 99,
+     "qty": 2,
+     "quality": 2,
+     "rune": 0,
+     "durability": 444
+    },
+    {
+     "item_id": 43,
+     "qty": 2,
+     "quality": 0,
+     "rune": 1,
+     "durability": 464
+    },
+    {
+     "item_id": 206,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 415
+    },
+    {
+     "item_id": 235,
+     "qty": 21,
+     "quality": 4,
+     "rune": 0,
+     "durability": 788
+    },
+    {
+     "item_id": 190,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 697
+    },
+    {
+     "item_id": 72,
+     "qty": 2,
+     "quality": 4,
+     "rune": 0,
+     "durability": 75
+    },
+    {
+     "item_id": 108,
+     "qty": 35,
+     "quality": 1,
+     "rune": 0,
+     "durability": 831
+    },
+    {
+     "item_id": 67,
+     "qty": 1,
+     "quality": 0,
+     "rune": 4,
+     "durability": 446
+    },
+    {
+     "item_id": 232,
+     "qty": 39,
+     "quality": 2,
+     "rune": 0,
+     "durability": 687
+    },
+    {
+     "item_id": 84,
+     "qty": 1,
+     "quality": 4,
+     "rune": 4,
+     "durability": 683
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 80,
+    "height": 90
+   }
+  },
+  "train/055.cind": {
+   "name": "Ulric the Elder",
+   "class": "Tinker",
+   "level": 30,
+   "gold": 84255,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 238,
+     "qty": 2,
+     "quality": 4,
+     "rune": 1,
+     "durability": 342
+    },
+    {
+     "item_id": 3,
+     "qty": 2,
+     "quality": 2,
+     "rune": 0,
+     "durability": 759
+    },
+    {
+     "item_id": 209,
+     "qty": 39,
+     "quality": 2,
+     "rune": 10,
+     "durability": 798
+    },
+    {
+     "item_id": 179,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 283
+    },
+    {
+     "item_id": 93,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 55
+    },
+    {
+     "item_id": 228,
+     "qty": 2,
+     "quality": 1,
+     "rune": 4,
+     "durability": 290
+    },
+    {
+     "item_id": 234,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 759
+    },
+    {
+     "item_id": 163,
+     "qty": 24,
+     "quality": 2,
+     "rune": 0,
+     "durability": 943
+    },
+    {
+     "item_id": 84,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 646
+    },
+    {
+     "item_id": 221,
+     "qty": 1,
+     "quality": 3,
+     "rune": 4,
+     "durability": 159
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 90,
+    "height": 94
+   }
+  },
+  "train/056.cind": {
+   "name": "Dax Hollowmark",
+   "class": "Witch",
+   "level": 58,
+   "gold": 0,
+   "flags": [],
+   "inventory": [],
+   "quests": [],
+   "skills": [
+    {
+     "skill_id": 74,
+     "rank": 11
+    },
+    {
+     "skill_id": 48,
+     "rank": 5
+    },
+    {
+     "skill_id": 33,
+     "rank": 10
+    }
+   ],
+   "map": {
+    "width": 70,
+    "height": 103
+   }
+  },
+  "train/057.cind": {
+   "name": "Perrin the Elder",
+   "class": "Warden",
+   "level": 15,
+   "gold": 664,
+   "flags": [
+    "modded"
+   ],
+   "inventory": [
+    {
+     "item_id": 225,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 34
+    },
+    {
+     "item_id": 134,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 921
+    },
+    {
+     "item_id": 1,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 204
+    },
+    {
+     "item_id": 231,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 912
+    },
+    {
+     "item_id": 230,
+     "qty": 2,
+     "quality": 4,
+     "rune": 0,
+     "durability": 494
+    },
+    {
+     "item_id": 122,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 804
+    },
+    {
+     "item_id": 178,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 216
+    },
+    {
+     "item_id": 64,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 799
+    },
+    {
+     "item_id": 110,
+     "qty": 2,
+     "quality": 2,
+     "rune": 4,
+     "durability": 467
+    },
+    {
+     "item_id": 110,
+     "qty": 1,
+     "quality": 1,
+     "rune": 7,
+     "durability": 638
+    },
+    {
+     "item_id": 167,
+     "qty": 1,
+     "quality": 4,
+     "rune": 10,
+     "durability": 463
+    },
+    {
+     "item_id": 239,
+     "qty": 2,
+     "quality": 1,
+     "rune": 0,
+     "durability": 57
+    }
+   ],
+   "quests": [],
+   "skills": [
+    {
+     "skill_id": 2,
+     "rank": 10
+    },
+    {
+     "skill_id": 77,
+     "rank": 6
+    },
+    {
+     "skill_id": 22,
+     "rank": 5
+    },
+    {
+     "skill_id": 13,
+     "rank": 9
+    },
+    {
+     "skill_id": 7,
+     "rank": 1
+    }
+   ],
+   "map": {
+    "width": 96,
+    "height": 61
+   }
+  },
+  "train/058.cind": {
+   "name": "Nyx",
+   "class": "Lorekeeper",
+   "level": 41,
+   "gold": 0,
+   "flags": [
+    "permadeath"
+   ],
+   "inventory": [
+    {
+     "item_id": 76,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 900
+    },
+    {
+     "item_id": 11,
+     "qty": 2,
+     "quality": 1,
+     "rune": 6,
+     "durability": 47
+    },
+    {
+     "item_id": 153,
+     "qty": 6,
+     "quality": 4,
+     "rune": 6,
+     "durability": 309
+    },
+    {
+     "item_id": 177,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 945
+    },
+    {
+     "item_id": 101,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 150
+    }
+   ],
+   "quests": [],
+   "skills": [
+    {
+     "skill_id": 49,
+     "rank": 3
+    },
+    {
+     "skill_id": 63,
+     "rank": 9
+    },
+    {
+     "skill_id": 36,
+     "rank": 2
+    }
+   ],
+   "map": {
+    "width": 69,
+    "height": 58
+   }
+  },
+  "train/059.cind": {
+   "name": "Briar the Quiet",
+   "class": "Warden",
+   "level": 1,
+   "gold": 0,
+   "flags": [
+    "permadeath",
+    "modded"
+   ],
+   "inventory": [],
+   "quests": [
+    {
+     "quest_id": 277,
+     "state": 0,
+     "progress": 95,
+     "flags": 1
+    }
+   ],
+   "skills": [],
+   "map": {
+    "width": 75,
+    "height": 72
+   }
+  },
+  "train/060.cind": {
+   "name": "Morrow the Quiet",
+   "class": "Runecaster",
+   "level": 8,
+   "gold": 0,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 122,
+     "qty": 36,
+     "quality": 2,
+     "rune": 0,
+     "durability": 503
+    },
+    {
+     "item_id": 180,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 119
+    },
+    {
+     "item_id": 170,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 689
+    },
+    {
+     "item_id": 183,
+     "qty": 2,
+     "quality": 1,
+     "rune": 0,
+     "durability": 990
+    },
+    {
+     "item_id": 103,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 69
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 64,
+    "height": 71
+   }
+  },
+  "train/061.cind": {
+   "name": "Hesper",
+   "class": "Ranger",
+   "level": 38,
+   "gold": 30278,
+   "flags": [
+    "modded"
+   ],
+   "inventory": [
+    {
+     "item_id": 83,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 900
+    },
+    {
+     "item_id": 22,
+     "qty": 23,
+     "quality": 0,
+     "rune": 0,
+     "durability": 94
+    },
+    {
+     "item_id": 177,
+     "qty": 5,
+     "quality": 1,
+     "rune": 0,
+     "durability": 355
+    },
+    {
+     "item_id": 38,
+     "qty": 21,
+     "quality": 3,
+     "rune": 0,
+     "durability": 362
+    },
+    {
+     "item_id": 113,
+     "qty": 2,
+     "quality": 3,
+     "rune": 6,
+     "durability": 159
+    },
+    {
+     "item_id": 162,
+     "qty": 2,
+     "quality": 1,
+     "rune": 12,
+     "durability": 225
+    },
+    {
+     "item_id": 72,
+     "qty": 2,
+     "quality": 1,
+     "rune": 10,
+     "durability": 370
+    },
+    {
+     "item_id": 184,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 942
+    },
+    {
+     "item_id": 192,
+     "qty": 2,
+     "quality": 2,
+     "rune": 0,
+     "durability": 400
+    },
+    {
+     "item_id": 122,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 393
+    },
+    {
+     "item_id": 151,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 328
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 237,
+     "state": 3,
+     "progress": 61,
+     "flags": 0
+    },
+    {
+     "quest_id": 295,
+     "state": 0,
+     "progress": 36,
+     "flags": 1
+    },
+    {
+     "quest_id": 209,
+     "state": 1,
+     "progress": 11,
+     "flags": 4
+    },
+    {
+     "quest_id": 277,
+     "state": 1,
+     "progress": 35,
+     "flags": 2
+    }
+   ],
+   "skills": [],
+   "map": {
+    "width": 59,
+    "height": 88
+   }
+  },
+  "train/062.cind": {
+   "name": "Briar",
+   "class": "Sentinel",
+   "level": 24,
+   "gold": 54249,
+   "flags": [],
+   "inventory": [],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 96,
+    "height": 98
+   }
+  },
+  "train/063.cind": {
+   "name": "Nyx",
+   "class": "Cartographer",
+   "level": 22,
+   "gold": 602,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 5,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 218
+    },
+    {
+     "item_id": 59,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 229
+    },
+    {
+     "item_id": 172,
+     "qty": 1,
+     "quality": 3,
+     "rune": 12,
+     "durability": 485
+    },
+    {
+     "item_id": 187,
+     "qty": 1,
+     "quality": 3,
+     "rune": 4,
+     "durability": 584
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 75,
+    "height": 79
+   }
+  },
+  "train/064.cind": {
+   "name": "Xander of the Vale",
+   "class": "Ranger",
+   "level": 9,
+   "gold": 0,
+   "flags": [],
+   "inventory": [],
+   "quests": [
+    {
+     "quest_id": 233,
+     "state": 3,
+     "progress": 39,
+     "flags": 1
+    },
+    {
+     "quest_id": 181,
+     "state": 0,
+     "progress": 80,
+     "flags": 0
+    },
+    {
+     "quest_id": 95,
+     "state": 0,
+     "progress": 79,
+     "flags": 0
+    },
+    {
+     "quest_id": 72,
+     "state": 0,
+     "progress": 4,
+     "flags": 0
+    },
+    {
+     "quest_id": 26,
+     "state": 1,
+     "progress": 81,
+     "flags": 0
+    },
+    {
+     "quest_id": 187,
+     "state": 1,
+     "progress": 60,
+     "flags": 0
+    },
+    {
+     "quest_id": 97,
+     "state": 2,
+     "progress": 10,
+     "flags": 4
+    },
+    {
+     "quest_id": 191,
+     "state": 1,
+     "progress": 12,
+     "flags": 2
+    },
+    {
+     "quest_id": 370,
+     "state": 0,
+     "progress": 42,
+     "flags": 1
+    }
+   ],
+   "skills": [],
+   "map": {
+    "width": 64,
+    "height": 103
+   }
+  },
+  "train/065.cind": {
+   "name": "Corin the Quiet",
+   "class": "Monk",
+   "level": 6,
+   "gold": 53732,
+   "flags": [
+    "hardcore"
+   ],
+   "inventory": [],
+   "quests": [],
+   "skills": [
+    {
+     "skill_id": 17,
+     "rank": 9
+    },
+    {
+     "skill_id": 13,
+     "rank": 12
+    }
+   ],
+   "map": {
+    "width": 87,
+    "height": 83
+   }
+  },
+  "train/066.cind": {
+   "name": "Aria of the Vale",
+   "class": "Shade",
+   "level": 35,
+   "gold": 384,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 174,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 460
+    },
+    {
+     "item_id": 228,
+     "qty": 11,
+     "quality": 0,
+     "rune": 1,
+     "durability": 973
+    },
+    {
+     "item_id": 69,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 527
+    },
+    {
+     "item_id": 133,
+     "qty": 1,
+     "quality": 4,
+     "rune": 10,
+     "durability": 342
+    },
+    {
+     "item_id": 93,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 420
+    },
+    {
+     "item_id": 46,
+     "qty": 2,
+     "quality": 2,
+     "rune": 0,
+     "durability": 535
+    },
+    {
+     "item_id": 123,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 958
+    },
+    {
+     "item_id": 17,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 553
+    },
+    {
+     "item_id": 121,
+     "qty": 3,
+     "quality": 4,
+     "rune": 0,
+     "durability": 373
+    },
+    {
+     "item_id": 32,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 355
+    },
+    {
+     "item_id": 11,
+     "qty": 23,
+     "quality": 2,
+     "rune": 0,
+     "durability": 885
+    },
+    {
+     "item_id": 164,
+     "qty": 37,
+     "quality": 3,
+     "rune": 0,
+     "durability": 534
+    },
+    {
+     "item_id": 134,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 45
+    },
+    {
+     "item_id": 136,
+     "qty": 2,
+     "quality": 3,
+     "rune": 10,
+     "durability": 867
+    },
+    {
+     "item_id": 177,
+     "qty": 1,
+     "quality": 2,
+     "rune": 1,
+     "durability": 194
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 89,
+    "height": 78
+   }
+  },
+  "train/067.cind": {
+   "name": "Briar ",
+   "class": "Shade",
+   "level": 56,
+   "gold": 0,
+   "flags": [
+    "permadeath"
+   ],
+   "inventory": [
+    {
+     "item_id": 106,
+     "qty": 1,
+     "quality": 3,
+     "rune": 6,
+     "durability": 966
+    },
+    {
+     "item_id": 23,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 623
+    },
+    {
+     "item_id": 177,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 23
+    },
+    {
+     "item_id": 142,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 459
+    },
+    {
+     "item_id": 238,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 545
+    },
+    {
+     "item_id": 227,
+     "qty": 1,
+     "quality": 2,
+     "rune": 4,
+     "durability": 587
+    },
+    {
+     "item_id": 51,
+     "qty": 1,
+     "quality": 4,
+     "rune": 11,
+     "durability": 415
+    },
+    {
+     "item_id": 128,
+     "qty": 2,
+     "quality": 3,
+     "rune": 10,
+     "durability": 387
+    },
+    {
+     "item_id": 20,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 370
+    },
+    {
+     "item_id": 34,
+     "qty": 32,
+     "quality": 1,
+     "rune": 0,
+     "durability": 646
+    },
+    {
+     "item_id": 220,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 773
+    },
+    {
+     "item_id": 49,
+     "qty": 28,
+     "quality": 4,
+     "rune": 5,
+     "durability": 743
+    },
+    {
+     "item_id": 172,
+     "qty": 1,
+     "quality": 0,
+     "rune": 3,
+     "durability": 796
+    },
+    {
+     "item_id": 139,
+     "qty": 22,
+     "quality": 3,
+     "rune": 0,
+     "durability": 975
+    },
+    {
+     "item_id": 70,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 675
+    },
+    {
+     "item_id": 207,
+     "qty": 1,
+     "quality": 0,
+     "rune": 4,
+     "durability": 831
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 60,
+    "height": 87
+   }
+  },
+  "train/068.cind": {
+   "name": "Xander Duskwalker",
+   "class": "Ranger",
+   "level": 45,
+   "gold": 6515,
+   "flags": [
+    "hardcore"
+   ],
+   "inventory": [
+    {
+     "item_id": 174,
+     "qty": 2,
+     "quality": 2,
+     "rune": 0,
+     "durability": 445
+    },
+    {
+     "item_id": 88,
+     "qty": 1,
+     "quality": 3,
+     "rune": 1,
+     "durability": 195
+    },
+    {
+     "item_id": 157,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 559
+    },
+    {
+     "item_id": 31,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 186
+    },
+    {
+     "item_id": 161,
+     "qty": 1,
+     "quality": 3,
+     "rune": 1,
+     "durability": 63
+    },
+    {
+     "item_id": 208,
+     "qty": 1,
+     "quality": 0,
+     "rune": 11,
+     "durability": 709
+    },
+    {
+     "item_id": 104,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 971
+    },
+    {
+     "item_id": 23,
+     "qty": 1,
+     "quality": 4,
+     "rune": 4,
+     "durability": 460
+    },
+    {
+     "item_id": 116,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 594
+    },
+    {
+     "item_id": 65,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 116
+    },
+    {
+     "item_id": 6,
+     "qty": 5,
+     "quality": 0,
+     "rune": 0,
+     "durability": 210
+    },
+    {
+     "item_id": 62,
+     "qty": 1,
+     "quality": 2,
+     "rune": 12,
+     "durability": 152
+    },
+    {
+     "item_id": 33,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 338
+    },
+    {
+     "item_id": 119,
+     "qty": 2,
+     "quality": 1,
+     "rune": 0,
+     "durability": 962
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 79,
+    "height": 87
+   }
+  },
+  "train/069.cind": {
+   "name": "Elowen",
+   "class": "Cartographer",
+   "level": 45,
+   "gold": 250,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 195,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 434
+    },
+    {
+     "item_id": 125,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 53
+    },
+    {
+     "item_id": 176,
+     "qty": 2,
+     "quality": 1,
+     "rune": 7,
+     "durability": 656
+    },
+    {
+     "item_id": 166,
+     "qty": 2,
+     "quality": 4,
+     "rune": 6,
+     "durability": 667
+    },
+    {
+     "item_id": 70,
+     "qty": 2,
+     "quality": 1,
+     "rune": 2,
+     "durability": 525
+    },
+    {
+     "item_id": 148,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 913
+    },
+    {
+     "item_id": 239,
+     "qty": 1,
+     "quality": 4,
+     "rune": 4,
+     "durability": 521
+    },
+    {
+     "item_id": 134,
+     "qty": 2,
+     "quality": 2,
+     "rune": 0,
+     "durability": 120
+    },
+    {
+     "item_id": 73,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 923
+    },
+    {
+     "item_id": 15,
+     "qty": 2,
+     "quality": 3,
+     "rune": 3,
+     "durability": 102
+    },
+    {
+     "item_id": 49,
+     "qty": 1,
+     "quality": 1,
+     "rune": 3,
+     "durability": 84
+    },
+    {
+     "item_id": 70,
+     "qty": 3,
+     "quality": 2,
+     "rune": 0,
+     "durability": 267
+    },
+    {
+     "item_id": 221,
+     "qty": 30,
+     "quality": 2,
+     "rune": 0,
+     "durability": 362
+    },
+    {
+     "item_id": 108,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 263
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 214,
+     "state": 2,
+     "progress": 14,
+     "flags": 4
+    },
+    {
+     "quest_id": 68,
+     "state": 0,
+     "progress": 82,
+     "flags": 4
+    },
+    {
+     "quest_id": 37,
+     "state": 1,
+     "progress": 53,
+     "flags": 0
+    },
+    {
+     "quest_id": 312,
+     "state": 2,
+     "progress": 42,
+     "flags": 4
+    },
+    {
+     "quest_id": 243,
+     "state": 3,
+     "progress": 8,
+     "flags": 0
+    },
+    {
+     "quest_id": 263,
+     "state": 3,
+     "progress": 29,
+     "flags": 1
+    },
+    {
+     "quest_id": 354,
+     "state": 1,
+     "progress": 68,
+     "flags": 0
+    },
+    {
+     "quest_id": 97,
+     "state": 3,
+     "progress": 63,
+     "flags": 1
+    }
+   ],
+   "skills": [
+    {
+     "skill_id": 41,
+     "rank": 9
+    },
+    {
+     "skill_id": 68,
+     "rank": 8
+    }
+   ],
+   "map": {
+    "width": 90,
+    "height": 84
+   }
+  },
+  "train/070.cind": {
+   "name": "Rook",
+   "class": "Sentinel",
+   "level": 23,
+   "gold": 81546,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 194,
+     "qty": 1,
+     "quality": 3,
+     "rune": 2,
+     "durability": 775
+    },
+    {
+     "item_id": 112,
+     "qty": 10,
+     "quality": 0,
+     "rune": 0,
+     "durability": 553
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 92,
+    "height": 90
+   }
+  },
+  "train/071.cind": {
+   "name": "Dax of the Vale",
+   "class": "Lorekeeper",
+   "level": 59,
+   "gold": 96,
+   "flags": [],
+   "inventory": [],
+   "quests": [
+    {
+     "quest_id": 16,
+     "state": 3,
+     "progress": 87,
+     "flags": 1
+    },
+    {
+     "quest_id": 78,
+     "state": 0,
+     "progress": 64,
+     "flags": 0
+    },
+    {
+     "quest_id": 253,
+     "state": 2,
+     "progress": 53,
+     "flags": 0
+    },
+    {
+     "quest_id": 151,
+     "state": 2,
+     "progress": 34,
+     "flags": 1
+    },
+    {
+     "quest_id": 184,
+     "state": 0,
+     "progress": 91,
+     "flags": 1
+    },
+    {
+     "quest_id": 361,
+     "state": 0,
+     "progress": 17,
+     "flags": 4
+    },
+    {
+     "quest_id": 306,
+     "state": 1,
+     "progress": 53,
+     "flags": 0
+    }
+   ],
+   "skills": [],
+   "map": {
+    "width": 95,
+    "height": 80
+   }
+  },
+  "train/072.cind": {
+   "name": "Galen",
+   "class": "Alchemist",
+   "level": 23,
+   "gold": 68629,
+   "flags": [],
+   "inventory": [],
+   "quests": [
+    {
+     "quest_id": 295,
+     "state": 2,
+     "progress": 94,
+     "flags": 0
+    },
+    {
+     "quest_id": 312,
+     "state": 1,
+     "progress": 27,
+     "flags": 0
+    },
+    {
+     "quest_id": 322,
+     "state": 3,
+     "progress": 36,
+     "flags": 0
+    }
+   ],
+   "skills": [
+    {
+     "skill_id": 57,
+     "rank": 6
+    },
+    {
+     "skill_id": 32,
+     "rank": 3
+    }
+   ],
+   "map": {
+    "width": 99,
+    "height": 96
+   }
+  },
+  "train/073.cind": {
+   "name": "Nyx the Elder",
+   "class": "Alchemist",
+   "level": 16,
+   "gold": 52509,
+   "flags": [
+    "permadeath"
+   ],
+   "inventory": [],
+   "quests": [],
+   "skills": [
+    {
+     "skill_id": 61,
+     "rank": 11
+    },
+    {
+     "skill_id": 72,
+     "rank": 9
+    },
+    {
+     "skill_id": 50,
+     "rank": 3
+    }
+   ],
+   "map": {
+    "width": 104,
+    "height": 57
+   }
+  },
+  "train/074.cind": {
+   "name": "Galen",
+   "class": "Cartographer",
+   "level": 46,
+   "gold": 0,
+   "flags": [
+    "hardcore"
+   ],
+   "inventory": [
+    {
+     "item_id": 167,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 271
+    },
+    {
+     "item_id": 88,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 338
+    },
+    {
+     "item_id": 174,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 591
+    },
+    {
+     "item_id": 58,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 279
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 57,
+    "height": 58
+   }
+  },
+  "train/075.cind": {
+   "name": "Zephyr the Younger",
+   "class": "Alchemist",
+   "level": 3,
+   "gold": 8093,
+   "flags": [
+    "ironman"
+   ],
+   "inventory": [],
+   "quests": [],
+   "skills": [
+    {
+     "skill_id": 37,
+     "rank": 10
+    },
+    {
+     "skill_id": 73,
+     "rank": 11
+    },
+    {
+     "skill_id": 28,
+     "rank": 2
+    },
+    {
+     "skill_id": 73,
+     "rank": 12
+    },
+    {
+     "skill_id": 11,
+     "rank": 12
+    }
+   ],
+   "map": {
+    "width": 101,
+    "height": 97
+   }
+  },
+  "train/076.cind": {
+   "name": "Liora the Bold",
+   "class": "Sentinel",
+   "level": 60,
+   "gold": 449,
+   "flags": [
+    "permadeath"
+   ],
+   "inventory": [
+    {
+     "item_id": 158,
+     "qty": 1,
+     "quality": 3,
+     "rune": 12,
+     "durability": 671
+    },
+    {
+     "item_id": 19,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 356
+    },
+    {
+     "item_id": 197,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 375
+    },
+    {
+     "item_id": 144,
+     "qty": 2,
+     "quality": 2,
+     "rune": 0,
+     "durability": 928
+    },
+    {
+     "item_id": 124,
+     "qty": 23,
+     "quality": 3,
+     "rune": 4,
+     "durability": 625
+    },
+    {
+     "item_id": 6,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 620
+    },
+    {
+     "item_id": 54,
+     "qty": 5,
+     "quality": 2,
+     "rune": 0,
+     "durability": 831
+    },
+    {
+     "item_id": 177,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 272
+    },
+    {
+     "item_id": 80,
+     "qty": 27,
+     "quality": 4,
+     "rune": 0,
+     "durability": 869
+    },
+    {
+     "item_id": 54,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 549
+    },
+    {
+     "item_id": 142,
+     "qty": 1,
+     "quality": 3,
+     "rune": 3,
+     "durability": 263
+    },
+    {
+     "item_id": 59,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 711
+    },
+    {
+     "item_id": 167,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 498
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 98,
+    "height": 70
+   }
+  },
+  "train/077.cind": {
+   "name": "Yara ",
+   "class": "Ranger",
+   "level": 45,
+   "gold": 0,
+   "flags": [
+    "modded"
+   ],
+   "inventory": [],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 83,
+    "height": 64
+   }
+  },
+  "train/078.cind": {
+   "name": "Rook",
+   "class": "Alchemist",
+   "level": 15,
+   "gold": 0,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 27,
+     "qty": 1,
+     "quality": 2,
+     "rune": 5,
+     "durability": 776
+    },
+    {
+     "item_id": 39,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 661
+    },
+    {
+     "item_id": 122,
+     "qty": 32,
+     "quality": 4,
+     "rune": 0,
+     "durability": 318
+    },
+    {
+     "item_id": 217,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 628
+    },
+    {
+     "item_id": 191,
+     "qty": 2,
+     "quality": 2,
+     "rune": 5,
+     "durability": 664
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 61,
+    "height": 99
+   }
+  },
+  "train/079.cind": {
+   "name": "Xander Duskwalker",
+   "class": "Lorekeeper",
+   "level": 44,
+   "gold": 70980,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 172,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 110
+    },
+    {
+     "item_id": 115,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 10
+    },
+    {
+     "item_id": 200,
+     "qty": 2,
+     "quality": 0,
+     "rune": 7,
+     "durability": 520
+    },
+    {
+     "item_id": 114,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 540
+    },
+    {
+     "item_id": 11,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 91
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 104,
+    "height": 79
+   }
+  },
+  "train/080.cind": {
+   "name": "Kael",
+   "class": "Ranger",
+   "level": 56,
+   "gold": 19,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 146,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 4
+    },
+    {
+     "item_id": 195,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 652
+    },
+    {
+     "item_id": 70,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 213
+    },
+    {
+     "item_id": 210,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 952
+    },
+    {
+     "item_id": 128,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 710
+    },
+    {
+     "item_id": 122,
+     "qty": 1,
+     "quality": 2,
+     "rune": 11,
+     "durability": 319
+    },
+    {
+     "item_id": 26,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 564
+    },
+    {
+     "item_id": 184,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 787
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 70,
+    "height": 72
+   }
+  },
+  "train/081.cind": {
+   "name": "Briar",
+   "class": "Cartographer",
+   "level": 48,
+   "gold": 194,
+   "flags": [],
+   "inventory": [],
+   "quests": [
+    {
+     "quest_id": 38,
+     "state": 0,
+     "progress": 21,
+     "flags": 0
+    },
+    {
+     "quest_id": 332,
+     "state": 3,
+     "progress": 22,
+     "flags": 0
+    },
+    {
+     "quest_id": 194,
+     "state": 0,
+     "progress": 84,
+     "flags": 2
+    },
+    {
+     "quest_id": 20,
+     "state": 1,
+     "progress": 65,
+     "flags": 10
+    },
+    {
+     "quest_id": 386,
+     "state": 1,
+     "progress": 85,
+     "flags": 2
+    },
+    {
+     "quest_id": 132,
+     "state": 1,
+     "progress": 51,
+     "flags": 1
+    },
+    {
+     "quest_id": 61,
+     "state": 0,
+     "progress": 32,
+     "flags": 0
+    },
+    {
+     "quest_id": 101,
+     "state": 0,
+     "progress": 60,
+     "flags": 0
+    },
+    {
+     "quest_id": 304,
+     "state": 1,
+     "progress": 81,
+     "flags": 4
+    },
+    {
+     "quest_id": 233,
+     "state": 3,
+     "progress": 91,
+     "flags": 0
+    }
+   ],
+   "skills": [],
+   "map": {
+    "width": 74,
+    "height": 82
+   }
+  },
+  "train/082.cind": {
+   "name": "Corin the Elder",
+   "class": "Lorekeeper",
+   "level": 55,
+   "gold": 397,
+   "flags": [
+    "permadeath"
+   ],
+   "inventory": [
+    {
+     "item_id": 47,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 853
+    },
+    {
+     "item_id": 138,
+     "qty": 22,
+     "quality": 3,
+     "rune": 0,
+     "durability": 662
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 174,
+     "state": 3,
+     "progress": 51,
+     "flags": 4
+    },
+    {
+     "quest_id": 342,
+     "state": 3,
+     "progress": 22,
+     "flags": 4
+    },
+    {
+     "quest_id": 75,
+     "state": 0,
+     "progress": 58,
+     "flags": 0
+    },
+    {
+     "quest_id": 233,
+     "state": 1,
+     "progress": 43,
+     "flags": 0
+    }
+   ],
+   "skills": [],
+   "map": {
+    "width": 78,
+    "height": 73
+   }
+  },
+  "train/083.cind": {
+   "name": "Corin",
+   "class": "Lorekeeper",
+   "level": 57,
+   "gold": 232,
+   "flags": [],
+   "inventory": [],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 101,
+    "height": 63
+   }
+  },
+  "train/084.cind": {
+   "name": "Morrow Stormhand",
+   "class": "Warden",
+   "level": 41,
+   "gold": 85736,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 122,
+     "qty": 32,
+     "quality": 1,
+     "rune": 0,
+     "durability": 691
+    },
+    {
+     "item_id": 233,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 401
+    },
+    {
+     "item_id": 156,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 99
+    },
+    {
+     "item_id": 154,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 889
+    },
+    {
+     "item_id": 197,
+     "qty": 39,
+     "quality": 2,
+     "rune": 3,
+     "durability": 319
+    },
+    {
+     "item_id": 181,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 545
+    },
+    {
+     "item_id": 215,
+     "qty": 2,
+     "quality": 4,
+     "rune": 0,
+     "durability": 830
+    },
+    {
+     "item_id": 214,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 727
+    },
+    {
+     "item_id": 50,
+     "qty": 2,
+     "quality": 4,
+     "rune": 0,
+     "durability": 121
+    },
+    {
+     "item_id": 16,
+     "qty": 13,
+     "quality": 0,
+     "rune": 0,
+     "durability": 436
+    },
+    {
+     "item_id": 176,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 244
+    },
+    {
+     "item_id": 117,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 559
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 400,
+     "state": 1,
+     "progress": 5,
+     "flags": 0
+    },
+    {
+     "quest_id": 156,
+     "state": 3,
+     "progress": 17,
+     "flags": 1
+    }
+   ],
+   "skills": [
+    {
+     "skill_id": 11,
+     "rank": 10
+    },
+    {
+     "skill_id": 71,
+     "rank": 8
+    },
+    {
+     "skill_id": 65,
+     "rank": 10
+    },
+    {
+     "skill_id": 12,
+     "rank": 10
+    },
+    {
+     "skill_id": 55,
+     "rank": 6
+    }
+   ],
+   "map": {
+    "width": 72,
+    "height": 69
+   }
+  },
+  "train/085.cind": {
+   "name": "Bram Hollowmark",
+   "class": "Tinker",
+   "level": 43,
+   "gold": 19994,
+   "flags": [],
+   "inventory": [],
+   "quests": [],
+   "skills": [
+    {
+     "skill_id": 71,
+     "rank": 2
+    },
+    {
+     "skill_id": 63,
+     "rank": 5
+    },
+    {
+     "skill_id": 53,
+     "rank": 10
+    },
+    {
+     "skill_id": 61,
+     "rank": 7
+    }
+   ],
+   "map": {
+    "width": 91,
+    "height": 71
+   }
+  },
+  "train/086.cind": {
+   "name": "Briar",
+   "class": "Shade",
+   "level": 28,
+   "gold": 43461,
+   "flags": [
+    "hardcore"
+   ],
+   "inventory": [
+    {
+     "item_id": 183,
+     "qty": 30,
+     "quality": 3,
+     "rune": 10,
+     "durability": 924
+    },
+    {
+     "item_id": 152,
+     "qty": 13,
+     "quality": 0,
+     "rune": 0,
+     "durability": 747
+    },
+    {
+     "item_id": 91,
+     "qty": 26,
+     "quality": 4,
+     "rune": 0,
+     "durability": 977
+    },
+    {
+     "item_id": 73,
+     "qty": 2,
+     "quality": 2,
+     "rune": 0,
+     "durability": 470
+    },
+    {
+     "item_id": 156,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 131
+    },
+    {
+     "item_id": 71,
+     "qty": 1,
+     "quality": 2,
+     "rune": 9,
+     "durability": 263
+    },
+    {
+     "item_id": 194,
+     "qty": 3,
+     "quality": 2,
+     "rune": 0,
+     "durability": 17
+    },
+    {
+     "item_id": 23,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 147
+    },
+    {
+     "item_id": 80,
+     "qty": 36,
+     "quality": 4,
+     "rune": 0,
+     "durability": 738
+    },
+    {
+     "item_id": 44,
+     "qty": 1,
+     "quality": 0,
+     "rune": 1,
+     "durability": 867
+    },
+    {
+     "item_id": 135,
+     "qty": 2,
+     "quality": 1,
+     "rune": 5,
+     "durability": 320
+    },
+    {
+     "item_id": 189,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 773
+    },
+    {
+     "item_id": 44,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 399
+    },
+    {
+     "item_id": 110,
+     "qty": 36,
+     "quality": 3,
+     "rune": 0,
+     "durability": 837
+    },
+    {
+     "item_id": 75,
+     "qty": 2,
+     "quality": 1,
+     "rune": 0,
+     "durability": 467
+    },
+    {
+     "item_id": 130,
+     "qty": 3,
+     "quality": 3,
+     "rune": 2,
+     "durability": 165
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 84,
+    "height": 101
+   }
+  },
+  "train/087.cind": {
+   "name": "Corin Stormhand",
+   "class": "Tinker",
+   "level": 44,
+   "gold": 0,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 155,
+     "qty": 23,
+     "quality": 3,
+     "rune": 0,
+     "durability": 630
+    },
+    {
+     "item_id": 59,
+     "qty": 1,
+     "quality": 3,
+     "rune": 10,
+     "durability": 308
+    },
+    {
+     "item_id": 4,
+     "qty": 18,
+     "quality": 3,
+     "rune": 0,
+     "durability": 6
+    },
+    {
+     "item_id": 3,
+     "qty": 2,
+     "quality": 4,
+     "rune": 5,
+     "durability": 178
+    },
+    {
+     "item_id": 157,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 494
+    },
+    {
+     "item_id": 42,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 784
+    },
+    {
+     "item_id": 204,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 538
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 93,
+    "height": 84
+   }
+  },
+  "train/088.cind": {
+   "name": "Tamsin",
+   "class": "Ranger",
+   "level": 6,
+   "gold": 270,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 36,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 553
+    },
+    {
+     "item_id": 53,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 621
+    },
+    {
+     "item_id": 231,
+     "qty": 15,
+     "quality": 2,
+     "rune": 0,
+     "durability": 484
+    },
+    {
+     "item_id": 160,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 225
+    },
+    {
+     "item_id": 220,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 358
+    }
+   ],
+   "quests": [],
+   "skills": [
+    {
+     "skill_id": 60,
+     "rank": 7
+    },
+    {
+     "skill_id": 34,
+     "rank": 2
+    },
+    {
+     "skill_id": 60,
+     "rank": 0
+    },
+    {
+     "skill_id": 51,
+     "rank": 9
+    },
+    {
+     "skill_id": 37,
+     "rank": 10
+    },
+    {
+     "skill_id": 39,
+     "rank": 3
+    }
+   ],
+   "map": {
+    "width": 70,
+    "height": 69
+   }
+  },
+  "train/089.cind": {
+   "name": "Nyx",
+   "class": "Warden",
+   "level": 49,
+   "gold": 78748,
+   "flags": [
+    "hardcore"
+   ],
+   "inventory": [
+    {
+     "item_id": 46,
+     "qty": 2,
+     "quality": 0,
+     "rune": 6,
+     "durability": 990
+    },
+    {
+     "item_id": 235,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 29
+    },
+    {
+     "item_id": 36,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 567
+    },
+    {
+     "item_id": 222,
+     "qty": 8,
+     "quality": 4,
+     "rune": 5,
+     "durability": 197
+    },
+    {
+     "item_id": 34,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 873
+    },
+    {
+     "item_id": 116,
+     "qty": 37,
+     "quality": 1,
+     "rune": 9,
+     "durability": 355
+    },
+    {
+     "item_id": 215,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 509
+    },
+    {
+     "item_id": 163,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 971
+    },
+    {
+     "item_id": 215,
+     "qty": 1,
+     "quality": 2,
+     "rune": 5,
+     "durability": 698
+    },
+    {
+     "item_id": 3,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 203
+    },
+    {
+     "item_id": 78,
+     "qty": 2,
+     "quality": 4,
+     "rune": 6,
+     "durability": 294
+    },
+    {
+     "item_id": 41,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 349
+    }
+   ],
+   "quests": [],
+   "skills": [
+    {
+     "skill_id": 65,
+     "rank": 3
+    },
+    {
+     "skill_id": 48,
+     "rank": 11
+    },
+    {
+     "skill_id": 15,
+     "rank": 7
+    },
+    {
+     "skill_id": 35,
+     "rank": 12
+    },
+    {
+     "skill_id": 4,
+     "rank": 11
+    },
+    {
+     "skill_id": 70,
+     "rank": 10
+    }
+   ],
+   "map": {
+    "width": 76,
+    "height": 76
+   }
+  },
+  "train/090.cind": {
+   "name": "Aria",
+   "class": "Duelist",
+   "level": 28,
+   "gold": 821,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 90,
+     "qty": 39,
+     "quality": 2,
+     "rune": 0,
+     "durability": 11
+    },
+    {
+     "item_id": 195,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 498
+    },
+    {
+     "item_id": 128,
+     "qty": 2,
+     "quality": 1,
+     "rune": 0,
+     "durability": 145
+    },
+    {
+     "item_id": 22,
+     "qty": 1,
+     "quality": 0,
+     "rune": 11,
+     "durability": 602
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 309,
+     "state": 0,
+     "progress": 6,
+     "flags": 0
+    },
+    {
+     "quest_id": 321,
+     "state": 1,
+     "progress": 64,
+     "flags": 4
+    },
+    {
+     "quest_id": 106,
+     "state": 3,
+     "progress": 60,
+     "flags": 2
+    },
+    {
+     "quest_id": 191,
+     "state": 3,
+     "progress": 40,
+     "flags": 2
+    },
+    {
+     "quest_id": 211,
+     "state": 3,
+     "progress": 21,
+     "flags": 4
+    },
+    {
+     "quest_id": 224,
+     "state": 3,
+     "progress": 71,
+     "flags": 1
+    },
+    {
+     "quest_id": 114,
+     "state": 3,
+     "progress": 93,
+     "flags": 4
+    }
+   ],
+   "skills": [
+    {
+     "skill_id": 43,
+     "rank": 11
+    },
+    {
+     "skill_id": 23,
+     "rank": 7
+    },
+    {
+     "skill_id": 46,
+     "rank": 9
+    }
+   ],
+   "map": {
+    "width": 102,
+    "height": 74
+   }
+  },
+  "train/091.cind": {
+   "name": "Bram",
+   "class": "Tinker",
+   "level": 21,
+   "gold": 388,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 28,
+     "qty": 21,
+     "quality": 0,
+     "rune": 6,
+     "durability": 968
+    },
+    {
+     "item_id": 183,
+     "qty": 18,
+     "quality": 4,
+     "rune": 8,
+     "durability": 950
+    },
+    {
+     "item_id": 227,
+     "qty": 2,
+     "quality": 1,
+     "rune": 0,
+     "durability": 528
+    },
+    {
+     "item_id": 145,
+     "qty": 36,
+     "quality": 2,
+     "rune": 0,
+     "durability": 107
+    },
+    {
+     "item_id": 116,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 820
+    },
+    {
+     "item_id": 175,
+     "qty": 2,
+     "quality": 4,
+     "rune": 0,
+     "durability": 870
+    },
+    {
+     "item_id": 21,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 962
+    },
+    {
+     "item_id": 137,
+     "qty": 2,
+     "quality": 0,
+     "rune": 4,
+     "durability": 464
+    },
+    {
+     "item_id": 89,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 605
+    },
+    {
+     "item_id": 2,
+     "qty": 2,
+     "quality": 1,
+     "rune": 9,
+     "durability": 325
+    },
+    {
+     "item_id": 196,
+     "qty": 5,
+     "quality": 3,
+     "rune": 0,
+     "durability": 768
+    },
+    {
+     "item_id": 1,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 959
+    },
+    {
+     "item_id": 208,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 76
+    },
+    {
+     "item_id": 139,
+     "qty": 33,
+     "quality": 1,
+     "rune": 0,
+     "durability": 895
+    },
+    {
+     "item_id": 200,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 34
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 96,
+    "height": 78
+   }
+  },
+  "train/092.cind": {
+   "name": "Ilya",
+   "class": "Witch",
+   "level": 44,
+   "gold": 31025,
+   "flags": [
+    "hardcore",
+    "modded"
+   ],
+   "inventory": [
+    {
+     "item_id": 203,
+     "qty": 2,
+     "quality": 4,
+     "rune": 1,
+     "durability": 363
+    },
+    {
+     "item_id": 168,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 175
+    },
+    {
+     "item_id": 63,
+     "qty": 1,
+     "quality": 4,
+     "rune": 2,
+     "durability": 7
+    },
+    {
+     "item_id": 190,
+     "qty": 5,
+     "quality": 3,
+     "rune": 4,
+     "durability": 310
+    },
+    {
+     "item_id": 221,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 953
+    },
+    {
+     "item_id": 176,
+     "qty": 1,
+     "quality": 2,
+     "rune": 4,
+     "durability": 674
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 83,
+    "height": 58
+   }
+  },
+  "train/093.cind": {
+   "name": "Ember ",
+   "class": "Warden",
+   "level": 60,
+   "gold": 0,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 239,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 120
+    },
+    {
+     "item_id": 211,
+     "qty": 6,
+     "quality": 0,
+     "rune": 7,
+     "durability": 484
+    },
+    {
+     "item_id": 85,
+     "qty": 15,
+     "quality": 1,
+     "rune": 11,
+     "durability": 539
+    },
+    {
+     "item_id": 171,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 281
+    },
+    {
+     "item_id": 106,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 112
+    },
+    {
+     "item_id": 205,
+     "qty": 1,
+     "quality": 0,
+     "rune": 11,
+     "durability": 883
+    },
+    {
+     "item_id": 130,
+     "qty": 24,
+     "quality": 3,
+     "rune": 0,
+     "durability": 870
+    },
+    {
+     "item_id": 222,
+     "qty": 2,
+     "quality": 4,
+     "rune": 8,
+     "durability": 312
+    },
+    {
+     "item_id": 70,
+     "qty": 2,
+     "quality": 4,
+     "rune": 0,
+     "durability": 542
+    },
+    {
+     "item_id": 121,
+     "qty": 22,
+     "quality": 4,
+     "rune": 0,
+     "durability": 554
+    },
+    {
+     "item_id": 1,
+     "qty": 25,
+     "quality": 1,
+     "rune": 8,
+     "durability": 110
+    },
+    {
+     "item_id": 233,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 846
+    },
+    {
+     "item_id": 6,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 933
+    },
+    {
+     "item_id": 181,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 21
+    },
+    {
+     "item_id": 24,
+     "qty": 36,
+     "quality": 1,
+     "rune": 9,
+     "durability": 118
+    }
+   ],
+   "quests": [],
+   "skills": [
+    {
+     "skill_id": 35,
+     "rank": 8
+    }
+   ],
+   "map": {
+    "width": 56,
+    "height": 74
+   }
+  },
+  "train/094.cind": {
+   "name": "Fenn ",
+   "class": "Witch",
+   "level": 29,
+   "gold": 175,
+   "flags": [
+    "hardcore"
+   ],
+   "inventory": [
+    {
+     "item_id": 217,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 702
+    },
+    {
+     "item_id": 129,
+     "qty": 2,
+     "quality": 4,
+     "rune": 0,
+     "durability": 941
+    },
+    {
+     "item_id": 132,
+     "qty": 1,
+     "quality": 1,
+     "rune": 9,
+     "durability": 381
+    },
+    {
+     "item_id": 148,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 148
+    },
+    {
+     "item_id": 208,
+     "qty": 2,
+     "quality": 4,
+     "rune": 0,
+     "durability": 537
+    },
+    {
+     "item_id": 123,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 761
+    },
+    {
+     "item_id": 87,
+     "qty": 21,
+     "quality": 0,
+     "rune": 0,
+     "durability": 959
+    },
+    {
+     "item_id": 142,
+     "qty": 2,
+     "quality": 2,
+     "rune": 0,
+     "durability": 849
+    },
+    {
+     "item_id": 1,
+     "qty": 3,
+     "quality": 4,
+     "rune": 0,
+     "durability": 356
+    },
+    {
+     "item_id": 168,
+     "qty": 1,
+     "quality": 1,
+     "rune": 4,
+     "durability": 305
+    },
+    {
+     "item_id": 18,
+     "qty": 1,
+     "quality": 1,
+     "rune": 7,
+     "durability": 488
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 400,
+     "state": 2,
+     "progress": 30,
+     "flags": 11
+    },
+    {
+     "quest_id": 287,
+     "state": 2,
+     "progress": 100,
+     "flags": 2
+    },
+    {
+     "quest_id": 277,
+     "state": 3,
+     "progress": 0,
+     "flags": 1
+    },
+    {
+     "quest_id": 384,
+     "state": 0,
+     "progress": 47,
+     "flags": 0
+    }
+   ],
+   "skills": [
+    {
+     "skill_id": 70,
+     "rank": 3
+    },
+    {
+     "skill_id": 8,
+     "rank": 4
+    },
+    {
+     "skill_id": 60,
+     "rank": 0
+    }
+   ],
+   "map": {
+    "width": 78,
+    "height": 98
+   }
+  },
+  "train/095.cind": {
+   "name": "Kael",
+   "class": "Monk",
+   "level": 5,
+   "gold": 0,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 228,
+     "qty": 2,
+     "quality": 1,
+     "rune": 0,
+     "durability": 124
+    },
+    {
+     "item_id": 223,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 283
+    },
+    {
+     "item_id": 59,
+     "qty": 2,
+     "quality": 4,
+     "rune": 0,
+     "durability": 391
+    },
+    {
+     "item_id": 83,
+     "qty": 8,
+     "quality": 1,
+     "rune": 0,
+     "durability": 949
+    },
+    {
+     "item_id": 44,
+     "qty": 1,
+     "quality": 3,
+     "rune": 9,
+     "durability": 976
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 303,
+     "state": 3,
+     "progress": 80,
+     "flags": 0
+    },
+    {
+     "quest_id": 3,
+     "state": 1,
+     "progress": 30,
+     "flags": 1
+    },
+    {
+     "quest_id": 270,
+     "state": 0,
+     "progress": 92,
+     "flags": 2
+    },
+    {
+     "quest_id": 335,
+     "state": 1,
+     "progress": 87,
+     "flags": 5
+    },
+    {
+     "quest_id": 36,
+     "state": 3,
+     "progress": 65,
+     "flags": 1
+    },
+    {
+     "quest_id": 257,
+     "state": 2,
+     "progress": 50,
+     "flags": 0
+    },
+    {
+     "quest_id": 390,
+     "state": 2,
+     "progress": 32,
+     "flags": 2
+    }
+   ],
+   "skills": [],
+   "map": {
+    "width": 95,
+    "height": 58
+   }
+  },
+  "train/096.cind": {
+   "name": "Fenn of the Vale",
+   "class": "Ranger",
+   "level": 9,
+   "gold": 121,
+   "flags": [
+    "permadeath"
+   ],
+   "inventory": [],
+   "quests": [
+    {
+     "quest_id": 68,
+     "state": 3,
+     "progress": 34,
+     "flags": 1
+    },
+    {
+     "quest_id": 242,
+     "state": 3,
+     "progress": 35,
+     "flags": 4
+    },
+    {
+     "quest_id": 325,
+     "state": 2,
+     "progress": 58,
+     "flags": 4
+    },
+    {
+     "quest_id": 144,
+     "state": 0,
+     "progress": 44,
+     "flags": 4
+    },
+    {
+     "quest_id": 388,
+     "state": 1,
+     "progress": 29,
+     "flags": 0
+    },
+    {
+     "quest_id": 203,
+     "state": 0,
+     "progress": 49,
+     "flags": 1
+    }
+   ],
+   "skills": [
+    {
+     "skill_id": 22,
+     "rank": 4
+    },
+    {
+     "skill_id": 19,
+     "rank": 11
+    },
+    {
+     "skill_id": 44,
+     "rank": 3
+    },
+    {
+     "skill_id": 45,
+     "rank": 3
+    },
+    {
+     "skill_id": 53,
+     "rank": 5
+    },
+    {
+     "skill_id": 6,
+     "rank": 0
+    }
+   ],
+   "map": {
+    "width": 79,
+    "height": 60
+   }
+  },
+  "train/097.cind": {
+   "name": "Cinder the Elder",
+   "class": "Cartographer",
+   "level": 20,
+   "gold": 16990,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 103,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 868
+    },
+    {
+     "item_id": 127,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 31
+    },
+    {
+     "item_id": 174,
+     "qty": 2,
+     "quality": 2,
+     "rune": 0,
+     "durability": 407
+    },
+    {
+     "item_id": 70,
+     "qty": 2,
+     "quality": 0,
+     "rune": 2,
+     "durability": 1
+    },
+    {
+     "item_id": 112,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 802
+    },
+    {
+     "item_id": 164,
+     "qty": 1,
+     "quality": 2,
+     "rune": 2,
+     "durability": 537
+    },
+    {
+     "item_id": 83,
+     "qty": 2,
+     "quality": 4,
+     "rune": 0,
+     "durability": 448
+    },
+    {
+     "item_id": 186,
+     "qty": 23,
+     "quality": 0,
+     "rune": 6,
+     "durability": 595
+    },
+    {
+     "item_id": 94,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 845
+    },
+    {
+     "item_id": 209,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 990
+    },
+    {
+     "item_id": 153,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 787
+    },
+    {
+     "item_id": 148,
+     "qty": 2,
+     "quality": 2,
+     "rune": 0,
+     "durability": 942
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 305,
+     "state": 2,
+     "progress": 32,
+     "flags": 0
+    },
+    {
+     "quest_id": 380,
+     "state": 1,
+     "progress": 40,
+     "flags": 0
+    },
+    {
+     "quest_id": 7,
+     "state": 1,
+     "progress": 46,
+     "flags": 0
+    },
+    {
+     "quest_id": 83,
+     "state": 0,
+     "progress": 26,
+     "flags": 0
+    },
+    {
+     "quest_id": 89,
+     "state": 2,
+     "progress": 40,
+     "flags": 1
+    }
+   ],
+   "skills": [],
+   "map": {
+    "width": 92,
+    "height": 96
+   }
+  },
+  "train/098.cind": {
+   "name": "Yara of the Vale",
+   "class": "Shade",
+   "level": 5,
+   "gold": 472,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 16,
+     "qty": 1,
+     "quality": 0,
+     "rune": 10,
+     "durability": 154
+    },
+    {
+     "item_id": 25,
+     "qty": 1,
+     "quality": 0,
+     "rune": 11,
+     "durability": 259
+    },
+    {
+     "item_id": 166,
+     "qty": 31,
+     "quality": 3,
+     "rune": 0,
+     "durability": 806
+    },
+    {
+     "item_id": 198,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 781
+    },
+    {
+     "item_id": 89,
+     "qty": 2,
+     "quality": 0,
+     "rune": 1,
+     "durability": 398
+    },
+    {
+     "item_id": 5,
+     "qty": 1,
+     "quality": 4,
+     "rune": 2,
+     "durability": 213
+    },
+    {
+     "item_id": 107,
+     "qty": 22,
+     "quality": 1,
+     "rune": 0,
+     "durability": 824
+    },
+    {
+     "item_id": 138,
+     "qty": 2,
+     "quality": 2,
+     "rune": 4,
+     "durability": 906
+    },
+    {
+     "item_id": 216,
+     "qty": 1,
+     "quality": 2,
+     "rune": 9,
+     "durability": 579
+    },
+    {
+     "item_id": 96,
+     "qty": 2,
+     "quality": 0,
+     "rune": 6,
+     "durability": 458
+    },
+    {
+     "item_id": 55,
+     "qty": 7,
+     "quality": 2,
+     "rune": 0,
+     "durability": 164
+    },
+    {
+     "item_id": 218,
+     "qty": 17,
+     "quality": 2,
+     "rune": 1,
+     "durability": 587
+    },
+    {
+     "item_id": 20,
+     "qty": 8,
+     "quality": 0,
+     "rune": 0,
+     "durability": 462
+    },
+    {
+     "item_id": 128,
+     "qty": 8,
+     "quality": 1,
+     "rune": 0,
+     "durability": 222
+    },
+    {
+     "item_id": 198,
+     "qty": 2,
+     "quality": 1,
+     "rune": 0,
+     "durability": 124
+    },
+    {
+     "item_id": 15,
+     "qty": 2,
+     "quality": 4,
+     "rune": 12,
+     "durability": 625
+    },
+    {
+     "item_id": 218,
+     "qty": 38,
+     "quality": 3,
+     "rune": 0,
+     "durability": 632
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 50,
+     "state": 0,
+     "progress": 3,
+     "flags": 1
+    },
+    {
+     "quest_id": 271,
+     "state": 2,
+     "progress": 34,
+     "flags": 0
+    },
+    {
+     "quest_id": 81,
+     "state": 2,
+     "progress": 28,
+     "flags": 0
+    },
+    {
+     "quest_id": 30,
+     "state": 0,
+     "progress": 15,
+     "flags": 2
+    },
+    {
+     "quest_id": 84,
+     "state": 0,
+     "progress": 23,
+     "flags": 2
+    },
+    {
+     "quest_id": 206,
+     "state": 3,
+     "progress": 25,
+     "flags": 1
+    },
+    {
+     "quest_id": 346,
+     "state": 3,
+     "progress": 76,
+     "flags": 4
+    }
+   ],
+   "skills": [
+    {
+     "skill_id": 64,
+     "rank": 1
+    },
+    {
+     "skill_id": 75,
+     "rank": 5
+    },
+    {
+     "skill_id": 31,
+     "rank": 2
+    },
+    {
+     "skill_id": 73,
+     "rank": 0
+    }
+   ],
+   "map": {
+    "width": 72,
+    "height": 72
+   }
+  },
+  "train/099.cind": {
+   "name": "Perrin",
+   "class": "Sentinel",
+   "level": 2,
+   "gold": 0,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 36,
+     "qty": 1,
+     "quality": 4,
+     "rune": 11,
+     "durability": 989
+    },
+    {
+     "item_id": 71,
+     "qty": 39,
+     "quality": 3,
+     "rune": 0,
+     "durability": 530
+    },
+    {
+     "item_id": 174,
+     "qty": 19,
+     "quality": 4,
+     "rune": 5,
+     "durability": 8
+    },
+    {
+     "item_id": 86,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 754
+    },
+    {
+     "item_id": 147,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 605
+    },
+    {
+     "item_id": 174,
+     "qty": 1,
+     "quality": 0,
+     "rune": 5,
+     "durability": 62
+    },
+    {
+     "item_id": 175,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 193
+    },
+    {
+     "item_id": 194,
+     "qty": 2,
+     "quality": 4,
+     "rune": 12,
+     "durability": 694
+    },
+    {
+     "item_id": 11,
+     "qty": 34,
+     "quality": 1,
+     "rune": 0,
+     "durability": 881
+    },
+    {
+     "item_id": 53,
+     "qty": 2,
+     "quality": 4,
+     "rune": 0,
+     "durability": 889
+    },
+    {
+     "item_id": 145,
+     "qty": 2,
+     "quality": 4,
+     "rune": 2,
+     "durability": 507
+    },
+    {
+     "item_id": 222,
+     "qty": 1,
+     "quality": 1,
+     "rune": 2,
+     "durability": 944
+    },
+    {
+     "item_id": 148,
+     "qty": 39,
+     "quality": 3,
+     "rune": 10,
+     "durability": 979
+    },
+    {
+     "item_id": 221,
+     "qty": 5,
+     "quality": 0,
+     "rune": 0,
+     "durability": 112
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 61,
+    "height": 78
+   }
+  },
+  "train/100.cind": {
+   "name": "Hesper the Younger",
+   "class": "Witch",
+   "level": 31,
+   "gold": 36284,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 55,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 461
+    },
+    {
+     "item_id": 133,
+     "qty": 35,
+     "quality": 0,
+     "rune": 8,
+     "durability": 254
+    },
+    {
+     "item_id": 201,
+     "qty": 2,
+     "quality": 2,
+     "rune": 0,
+     "durability": 455
+    },
+    {
+     "item_id": 191,
+     "qty": 1,
+     "quality": 0,
+     "rune": 1,
+     "durability": 88
+    },
+    {
+     "item_id": 91,
+     "qty": 2,
+     "quality": 4,
+     "rune": 0,
+     "durability": 785
+    },
+    {
+     "item_id": 78,
+     "qty": 21,
+     "quality": 4,
+     "rune": 0,
+     "durability": 258
+    },
+    {
+     "item_id": 211,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 835
+    },
+    {
+     "item_id": 53,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 808
+    },
+    {
+     "item_id": 121,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 567
+    },
+    {
+     "item_id": 233,
+     "qty": 2,
+     "quality": 0,
+     "rune": 6,
+     "durability": 221
+    },
+    {
+     "item_id": 78,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 580
+    }
+   ],
+   "quests": [],
+   "skills": [
+    {
+     "skill_id": 56,
+     "rank": 7
+    },
+    {
+     "skill_id": 48,
+     "rank": 6
+    }
+   ],
+   "map": {
+    "width": 72,
+    "height": 69
+   }
+  },
+  "train/101.cind": {
+   "name": "Quill",
+   "class": "Warden",
+   "level": 11,
+   "gold": 0,
+   "flags": [],
+   "inventory": [],
+   "quests": [
+    {
+     "quest_id": 160,
+     "state": 3,
+     "progress": 75,
+     "flags": 1
+    }
+   ],
+   "skills": [
+    {
+     "skill_id": 4,
+     "rank": 12
+    },
+    {
+     "skill_id": 6,
+     "rank": 9
+    },
+    {
+     "skill_id": 25,
+     "rank": 9
+    },
+    {
+     "skill_id": 35,
+     "rank": 10
+    },
+    {
+     "skill_id": 78,
+     "rank": 11
+    },
+    {
+     "skill_id": 46,
+     "rank": 8
+    }
+   ],
+   "map": {
+    "width": 66,
+    "height": 78
+   }
+  },
+  "train/102.cind": {
+   "name": "Ember",
+   "class": "Witch",
+   "level": 14,
+   "gold": 89120,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 156,
+     "qty": 1,
+     "quality": 0,
+     "rune": 10,
+     "durability": 12
+    },
+    {
+     "item_id": 236,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 674
+    },
+    {
+     "item_id": 88,
+     "qty": 2,
+     "quality": 2,
+     "rune": 0,
+     "durability": 332
+    },
+    {
+     "item_id": 207,
+     "qty": 36,
+     "quality": 4,
+     "rune": 2,
+     "durability": 763
+    },
+    {
+     "item_id": 206,
+     "qty": 18,
+     "quality": 4,
+     "rune": 0,
+     "durability": 903
+    },
+    {
+     "item_id": 177,
+     "qty": 1,
+     "quality": 0,
+     "rune": 8,
+     "durability": 393
+    },
+    {
+     "item_id": 235,
+     "qty": 25,
+     "quality": 1,
+     "rune": 0,
+     "durability": 94
+    },
+    {
+     "item_id": 144,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 676
+    },
+    {
+     "item_id": 82,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 691
+    },
+    {
+     "item_id": 220,
+     "qty": 2,
+     "quality": 4,
+     "rune": 0,
+     "durability": 636
+    },
+    {
+     "item_id": 236,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 456
+    },
+    {
+     "item_id": 149,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 675
+    },
+    {
+     "item_id": 60,
+     "qty": 30,
+     "quality": 0,
+     "rune": 0,
+     "durability": 688
+    },
+    {
+     "item_id": 107,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 784
+    },
+    {
+     "item_id": 57,
+     "qty": 1,
+     "quality": 0,
+     "rune": 12,
+     "durability": 359
+    },
+    {
+     "item_id": 71,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 524
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 82,
+    "height": 100
+   }
+  },
+  "train/103.cind": {
+   "name": "Morrow",
+   "class": "Warden",
+   "level": 3,
+   "gold": 735,
+   "flags": [
+    "permadeath"
+   ],
+   "inventory": [
+    {
+     "item_id": 69,
+     "qty": 36,
+     "quality": 4,
+     "rune": 0,
+     "durability": 958
+    },
+    {
+     "item_id": 197,
+     "qty": 1,
+     "quality": 4,
+     "rune": 12,
+     "durability": 675
+    },
+    {
+     "item_id": 69,
+     "qty": 1,
+     "quality": 2,
+     "rune": 11,
+     "durability": 932
+    },
+    {
+     "item_id": 87,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 835
+    },
+    {
+     "item_id": 138,
+     "qty": 15,
+     "quality": 0,
+     "rune": 0,
+     "durability": 949
+    },
+    {
+     "item_id": 189,
+     "qty": 23,
+     "quality": 4,
+     "rune": 0,
+     "durability": 407
+    },
+    {
+     "item_id": 238,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 479
+    },
+    {
+     "item_id": 146,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 545
+    },
+    {
+     "item_id": 104,
+     "qty": 6,
+     "quality": 1,
+     "rune": 0,
+     "durability": 256
+    },
+    {
+     "item_id": 111,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 852
+    },
+    {
+     "item_id": 124,
+     "qty": 24,
+     "quality": 2,
+     "rune": 0,
+     "durability": 880
+    },
+    {
+     "item_id": 220,
+     "qty": 2,
+     "quality": 1,
+     "rune": 0,
+     "durability": 101
+    },
+    {
+     "item_id": 188,
+     "qty": 1,
+     "quality": 1,
+     "rune": 11,
+     "durability": 28
+    },
+    {
+     "item_id": 227,
+     "qty": 36,
+     "quality": 1,
+     "rune": 0,
+     "durability": 155
+    }
+   ],
+   "quests": [],
+   "skills": [
+    {
+     "skill_id": 72,
+     "rank": 4
+    },
+    {
+     "skill_id": 50,
+     "rank": 9
+    },
+    {
+     "skill_id": 16,
+     "rank": 4
+    },
+    {
+     "skill_id": 23,
+     "rank": 2
+    },
+    {
+     "skill_id": 72,
+     "rank": 3
+    }
+   ],
+   "map": {
+    "width": 82,
+    "height": 96
+   }
+  },
+  "train/104.cind": {
+   "name": "Dax",
+   "class": "Duelist",
+   "level": 34,
+   "gold": 71751,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 9,
+     "qty": 23,
+     "quality": 3,
+     "rune": 0,
+     "durability": 482
+    },
+    {
+     "item_id": 11,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 958
+    },
+    {
+     "item_id": 56,
+     "qty": 2,
+     "quality": 1,
+     "rune": 0,
+     "durability": 514
+    },
+    {
+     "item_id": 221,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 362
+    },
+    {
+     "item_id": 26,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 550
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 176,
+     "state": 1,
+     "progress": 58,
+     "flags": 0
+    },
+    {
+     "quest_id": 70,
+     "state": 1,
+     "progress": 70,
+     "flags": 1
+    }
+   ],
+   "skills": [
+    {
+     "skill_id": 27,
+     "rank": 11
+    },
+    {
+     "skill_id": 6,
+     "rank": 1
+    }
+   ],
+   "map": {
+    "width": 61,
+    "height": 89
+   }
+  },
+  "train/105.cind": {
+   "name": "Ember",
+   "class": "Lorekeeper",
+   "level": 53,
+   "gold": 0,
+   "flags": [
+    "hardcore",
+    "ironman"
+   ],
+   "inventory": [
+    {
+     "item_id": 187,
+     "qty": 2,
+     "quality": 2,
+     "rune": 11,
+     "durability": 902
+    },
+    {
+     "item_id": 144,
+     "qty": 1,
+     "quality": 0,
+     "rune": 4,
+     "durability": 273
+    },
+    {
+     "item_id": 56,
+     "qty": 2,
+     "quality": 2,
+     "rune": 0,
+     "durability": 2
+    },
+    {
+     "item_id": 216,
+     "qty": 5,
+     "quality": 3,
+     "rune": 0,
+     "durability": 404
+    },
+    {
+     "item_id": 50,
+     "qty": 19,
+     "quality": 1,
+     "rune": 0,
+     "durability": 902
+    },
+    {
+     "item_id": 216,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 386
+    },
+    {
+     "item_id": 89,
+     "qty": 2,
+     "quality": 2,
+     "rune": 0,
+     "durability": 778
+    },
+    {
+     "item_id": 76,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 368
+    },
+    {
+     "item_id": 32,
+     "qty": 24,
+     "quality": 4,
+     "rune": 0,
+     "durability": 239
+    },
+    {
+     "item_id": 16,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 768
+    },
+    {
+     "item_id": 97,
+     "qty": 1,
+     "quality": 3,
+     "rune": 6,
+     "durability": 514
+    },
+    {
+     "item_id": 230,
+     "qty": 23,
+     "quality": 3,
+     "rune": 0,
+     "durability": 679
+    },
+    {
+     "item_id": 141,
+     "qty": 36,
+     "quality": 2,
+     "rune": 0,
+     "durability": 107
+    },
+    {
+     "item_id": 175,
+     "qty": 1,
+     "quality": 4,
+     "rune": 6,
+     "durability": 108
+    },
+    {
+     "item_id": 13,
+     "qty": 40,
+     "quality": 1,
+     "rune": 0,
+     "durability": 193
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 90,
+    "height": 62
+   }
+  },
+  "train/106.cind": {
+   "name": "Hesper ",
+   "class": "Duelist",
+   "level": 3,
+   "gold": 118,
+   "flags": [
+    "permadeath"
+   ],
+   "inventory": [],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 104,
+    "height": 104
+   }
+  },
+  "train/107.cind": {
+   "name": "Rook of the Vale",
+   "class": "Witch",
+   "level": 60,
+   "gold": 0,
+   "flags": [],
+   "inventory": [],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 72,
+    "height": 66
+   }
+  },
+  "train/108.cind": {
+   "name": "Dax the Quiet",
+   "class": "Duelist",
+   "level": 48,
+   "gold": 0,
+   "flags": [],
+   "inventory": [],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 56,
+    "height": 81
+   }
+  },
+  "train/109.cind": {
+   "name": "Kael the Grey",
+   "class": "Shade",
+   "level": 5,
+   "gold": 0,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 207,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 366
+    },
+    {
+     "item_id": 89,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 318
+    },
+    {
+     "item_id": 222,
+     "qty": 25,
+     "quality": 3,
+     "rune": 0,
+     "durability": 107
+    },
+    {
+     "item_id": 100,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 14
+    },
+    {
+     "item_id": 148,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 255
+    },
+    {
+     "item_id": 220,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 30
+    },
+    {
+     "item_id": 84,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 917
+    },
+    {
+     "item_id": 146,
+     "qty": 1,
+     "quality": 4,
+     "rune": 9,
+     "durability": 788
+    },
+    {
+     "item_id": 216,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 225
+    },
+    {
+     "item_id": 97,
+     "qty": 1,
+     "quality": 3,
+     "rune": 9,
+     "durability": 516
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 329,
+     "state": 1,
+     "progress": 95,
+     "flags": 0
+    }
+   ],
+   "skills": [],
+   "map": {
+    "width": 59,
+    "height": 63
+   }
+  }
+ },
+ "heldout": {
+  "heldout/000.cind": {
+   "name": "Elowen",
+   "class": "Alchemist",
+   "level": 18,
+   "gold": 2973,
+   "flags": [
+    "ironman"
+   ],
+   "inventory": [
+    {
+     "item_id": 67,
+     "qty": 2,
+     "quality": 4,
+     "rune": 0,
+     "durability": 809
+    },
+    {
+     "item_id": 50,
+     "qty": 2,
+     "quality": 4,
+     "rune": 0,
+     "durability": 103
+    },
+    {
+     "item_id": 91,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 493
+    },
+    {
+     "item_id": 153,
+     "qty": 28,
+     "quality": 1,
+     "rune": 0,
+     "durability": 768
+    },
+    {
+     "item_id": 218,
+     "qty": 32,
+     "quality": 3,
+     "rune": 0,
+     "durability": 251
+    },
+    {
+     "item_id": 180,
+     "qty": 11,
+     "quality": 2,
+     "rune": 0,
+     "durability": 528
+    },
+    {
+     "item_id": 132,
+     "qty": 1,
+     "quality": 3,
+     "rune": 3,
+     "durability": 498
+    },
+    {
+     "item_id": 148,
+     "qty": 2,
+     "quality": 0,
+     "rune": 12,
+     "durability": 676
+    },
+    {
+     "item_id": 65,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 121
+    },
+    {
+     "item_id": 227,
+     "qty": 34,
+     "quality": 2,
+     "rune": 0,
+     "durability": 470
+    },
+    {
+     "item_id": 78,
+     "qty": 2,
+     "quality": 2,
+     "rune": 0,
+     "durability": 208
+    },
+    {
+     "item_id": 231,
+     "qty": 1,
+     "quality": 3,
+     "rune": 2,
+     "durability": 272
+    },
+    {
+     "item_id": 133,
+     "qty": 2,
+     "quality": 2,
+     "rune": 0,
+     "durability": 932
+    },
+    {
+     "item_id": 115,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 489
+    },
+    {
+     "item_id": 117,
+     "qty": 40,
+     "quality": 4,
+     "rune": 0,
+     "durability": 943
+    },
+    {
+     "item_id": 84,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 222
+    },
+    {
+     "item_id": 70,
+     "qty": 1,
+     "quality": 2,
+     "rune": 4,
+     "durability": 561
+    },
+    {
+     "item_id": 56,
+     "qty": 28,
+     "quality": 1,
+     "rune": 0,
+     "durability": 572
+    },
+    {
+     "item_id": 87,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 870
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 323,
+     "state": 3,
+     "progress": 94,
+     "flags": 1
+    },
+    {
+     "quest_id": 357,
+     "state": 1,
+     "progress": 17,
+     "flags": 2
+    },
+    {
+     "quest_id": 321,
+     "state": 3,
+     "progress": 90,
+     "flags": 1
+    },
+    {
+     "quest_id": 113,
+     "state": 3,
+     "progress": 7,
+     "flags": 0
+    },
+    {
+     "quest_id": 12,
+     "state": 3,
+     "progress": 49,
+     "flags": 2
+    },
+    {
+     "quest_id": 116,
+     "state": 2,
+     "progress": 48,
+     "flags": 5
+    },
+    {
+     "quest_id": 59,
+     "state": 1,
+     "progress": 43,
+     "flags": 0
+    },
+    {
+     "quest_id": 17,
+     "state": 2,
+     "progress": 82,
+     "flags": 2
+    }
+   ],
+   "skills": [],
+   "map": {
+    "width": 58,
+    "height": 70
+   }
+  },
+  "heldout/001.cind": {
+   "name": "Liora",
+   "class": "Cartographer",
+   "level": 23,
+   "gold": 32908,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 105,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 891
+    },
+    {
+     "item_id": 86,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 124
+    },
+    {
+     "item_id": 237,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 64
+    },
+    {
+     "item_id": 5,
+     "qty": 36,
+     "quality": 1,
+     "rune": 9,
+     "durability": 80
+    },
+    {
+     "item_id": 79,
+     "qty": 2,
+     "quality": 4,
+     "rune": 0,
+     "durability": 886
+    },
+    {
+     "item_id": 135,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 529
+    },
+    {
+     "item_id": 128,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 592
+    },
+    {
+     "item_id": 181,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 335
+    },
+    {
+     "item_id": 2,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 602
+    },
+    {
+     "item_id": 64,
+     "qty": 25,
+     "quality": 4,
+     "rune": 0,
+     "durability": 666
+    },
+    {
+     "item_id": 158,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 174
+    },
+    {
+     "item_id": 218,
+     "qty": 17,
+     "quality": 0,
+     "rune": 0,
+     "durability": 969
+    },
+    {
+     "item_id": 192,
+     "qty": 38,
+     "quality": 2,
+     "rune": 3,
+     "durability": 794
+    },
+    {
+     "item_id": 114,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 128
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 71,
+    "height": 69
+   }
+  },
+  "heldout/002.cind": {
+   "name": "Dax",
+   "class": "Alchemist",
+   "level": 24,
+   "gold": 4908,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 178,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 166
+    },
+    {
+     "item_id": 39,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 313
+    },
+    {
+     "item_id": 211,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 374
+    },
+    {
+     "item_id": 31,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 360
+    },
+    {
+     "item_id": 117,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 485
+    },
+    {
+     "item_id": 174,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 585
+    },
+    {
+     "item_id": 148,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 405
+    },
+    {
+     "item_id": 48,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 224
+    },
+    {
+     "item_id": 134,
+     "qty": 1,
+     "quality": 0,
+     "rune": 6,
+     "durability": 827
+    },
+    {
+     "item_id": 53,
+     "qty": 2,
+     "quality": 3,
+     "rune": 0,
+     "durability": 600
+    },
+    {
+     "item_id": 190,
+     "qty": 2,
+     "quality": 4,
+     "rune": 0,
+     "durability": 164
+    },
+    {
+     "item_id": 17,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 393
+    },
+    {
+     "item_id": 175,
+     "qty": 1,
+     "quality": 4,
+     "rune": 8,
+     "durability": 101
+    },
+    {
+     "item_id": 24,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 444
+    },
+    {
+     "item_id": 179,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 827
+    },
+    {
+     "item_id": 101,
+     "qty": 1,
+     "quality": 0,
+     "rune": 8,
+     "durability": 491
+    },
+    {
+     "item_id": 176,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 276
+    },
+    {
+     "item_id": 125,
+     "qty": 1,
+     "quality": 3,
+     "rune": 12,
+     "durability": 59
+    },
+    {
+     "item_id": 66,
+     "qty": 2,
+     "quality": 1,
+     "rune": 2,
+     "durability": 7
+    },
+    {
+     "item_id": 196,
+     "qty": 20,
+     "quality": 3,
+     "rune": 0,
+     "durability": 91
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 138,
+    "height": 96
+   }
+  },
+  "heldout/003.cind": {
+   "name": "Cinder",
+   "class": "Sentinel",
+   "level": 55,
+   "gold": 803,
+   "flags": [
+    "modded"
+   ],
+   "inventory": [],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 99,
+    "height": 60
+   }
+  },
+  "heldout/004.cind": {
+   "name": "Rook the Younger",
+   "class": "Cartographer",
+   "level": 5,
+   "gold": 357,
+   "flags": [
+    "hardcore"
+   ],
+   "inventory": [
+    {
+     "item_id": 122,
+     "qty": 36,
+     "quality": 4,
+     "rune": 0,
+     "durability": 600
+    },
+    {
+     "item_id": 201,
+     "qty": 1,
+     "quality": 4,
+     "rune": 0,
+     "durability": 146
+    },
+    {
+     "item_id": 77,
+     "qty": 19,
+     "quality": 1,
+     "rune": 0,
+     "durability": 218
+    },
+    {
+     "item_id": 31,
+     "qty": 1,
+     "quality": 0,
+     "rune": 0,
+     "durability": 778
+    },
+    {
+     "item_id": 119,
+     "qty": 2,
+     "quality": 2,
+     "rune": 11,
+     "durability": 53
+    },
+    {
+     "item_id": 152,
+     "qty": 2,
+     "quality": 3,
+     "rune": 12,
+     "durability": 698
+    },
+    {
+     "item_id": 84,
+     "qty": 2,
+     "quality": 1,
+     "rune": 10,
+     "durability": 290
+    },
+    {
+     "item_id": 93,
+     "qty": 2,
+     "quality": 2,
+     "rune": 1,
+     "durability": 766
+    },
+    {
+     "item_id": 198,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 460
+    }
+   ],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 87,
+    "height": 69
+   }
+  },
+  "heldout/005.cind": {
+   "name": "Aria",
+   "class": "Shade",
+   "level": 10,
+   "gold": 29959,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 29,
+     "qty": 1,
+     "quality": 4,
+     "rune": 10,
+     "durability": 59
+    },
+    {
+     "item_id": 75,
+     "qty": 29,
+     "quality": 3,
+     "rune": 0,
+     "durability": 257
+    },
+    {
+     "item_id": 143,
+     "qty": 1,
+     "quality": 1,
+     "rune": 4,
+     "durability": 257
+    },
+    {
+     "item_id": 39,
+     "qty": 1,
+     "quality": 3,
+     "rune": 0,
+     "durability": 614
+    },
+    {
+     "item_id": 64,
+     "qty": 2,
+     "quality": 4,
+     "rune": 0,
+     "durability": 574
+    },
+    {
+     "item_id": 66,
+     "qty": 1,
+     "quality": 4,
+     "rune": 4,
+     "durability": 272
+    },
+    {
+     "item_id": 17,
+     "qty": 1,
+     "quality": 1,
+     "rune": 0,
+     "durability": 224
+    },
+    {
+     "item_id": 56,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 342
+    },
+    {
+     "item_id": 109,
+     "qty": 2,
+     "quality": 4,
+     "rune": 9,
+     "durability": 116
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 102,
+     "state": 3,
+     "progress": 30,
+     "flags": 1
+    },
+    {
+     "quest_id": 384,
+     "state": 1,
+     "progress": 24,
+     "flags": 2
+    },
+    {
+     "quest_id": 258,
+     "state": 1,
+     "progress": 2,
+     "flags": 0
+    },
+    {
+     "quest_id": 20,
+     "state": 1,
+     "progress": 75,
+     "flags": 0
+    },
+    {
+     "quest_id": 323,
+     "state": 2,
+     "progress": 87,
+     "flags": 1
+    },
+    {
+     "quest_id": 109,
+     "state": 0,
+     "progress": 91,
+     "flags": 1
+    },
+    {
+     "quest_id": 46,
+     "state": 1,
+     "progress": 64,
+     "flags": 1
+    },
+    {
+     "quest_id": 51,
+     "state": 2,
+     "progress": 36,
+     "flags": 2
+    },
+    {
+     "quest_id": 143,
+     "state": 0,
+     "progress": 6,
+     "flags": 1
+    }
+   ],
+   "skills": [],
+   "map": {
+    "width": 134,
+    "height": 108
+   }
+  },
+  "heldout/006.cind": {
+   "name": "Kael of the Vale",
+   "class": "Cartographer",
+   "level": 2,
+   "gold": 58363,
+   "flags": [
+    "permadeath"
+   ],
+   "inventory": [],
+   "quests": [],
+   "skills": [],
+   "map": {
+    "width": 74,
+    "height": 97
+   }
+  },
+  "heldout/007.cind": {
+   "name": "Ilya",
+   "class": "Runecaster",
+   "level": 39,
+   "gold": 70745,
+   "flags": [],
+   "inventory": [
+    {
+     "item_id": 135,
+     "qty": 1,
+     "quality": 4,
+     "rune": 9,
+     "durability": 497
+    },
+    {
+     "item_id": 47,
+     "qty": 34,
+     "quality": 3,
+     "rune": 0,
+     "durability": 870
+    },
+    {
+     "item_id": 65,
+     "qty": 2,
+     "quality": 2,
+     "rune": 0,
+     "durability": 955
+    },
+    {
+     "item_id": 40,
+     "qty": 1,
+     "quality": 2,
+     "rune": 0,
+     "durability": 701
+    },
+    {
+     "item_id": 86,
+     "qty": 14,
+     "quality": 0,
+     "rune": 12,
+     "durability": 305
+    },
+    {
+     "item_id": 171,
+     "qty": 1,
+     "quality": 1,
+     "rune": 5,
+     "durability": 918
+    },
+    {
+     "item_id": 187,
+     "qty": 2,
+     "quality": 0,
+     "rune": 0,
+     "durability": 606
+    },
+    {
+     "item_id": 200,
+     "qty": 2,
+     "quality": 1,
+     "rune": 0,
+     "durability": 146
+    },
+    {
+     "item_id": 30,
+     "qty": 2,
+     "quality": 4,
+     "rune": 11,
+     "durability": 306
+    }
+   ],
+   "quests": [
+    {
+     "quest_id": 287,
+     "state": 3,
+     "progress": 23,
+     "flags": 0
+    }
+   ],
+   "skills": [],
+   "map": {
+    "width": 73,
+    "height": 61
+   }
+  }
+ }
+}

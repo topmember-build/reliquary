@@ -1,0 +1,64 @@
+{
+  "checkedAt": "2026-12-17T23:20:09.203Z",
+  "codecPath": "cases\\cinder\\out\\codec.mjs",
+  "codecSha256": "0df155f7095005c144ee541635b4ecc2d70ff565b989d9d78655d03d5887e409",
+  "codecChars": 13005,
+  "ok": true,
+  "train": {
+    "total": 110,
+    "passed": 110
+  },
+  "heldout": {
+    "total": 8,
+    "passed": 8
+  },
+  "oracle": {
+    "total": 118,
+    "passed": 118
+  },
+  "schemaFields": 13,
+  "errors": [],
+  "diffs": [],
+  "staticProblems": [],
+  "mutationProof": {
+    "checkedAt": "2026-12-17T23:20:39.838Z",
+    "ok": true,
+    "checks": [
+      {
+        "file": "train/000.cind",
+        "ok": true,
+        "edits": {
+          "meta.name": "Wren the Bold",
+          "meta.gold": 777777,
+          "quests[]": "+1 row (6 -> 7)"
+        },
+        "changedBytes": 8161,
+        "rebuiltBytes": 9277,
+        "oracleValid": true,
+        "oracleError": null,
+        "oracleReadout": {
+          "name": "Wren the Bold",
+          "gold": 777777
+        }
+      },
+      {
+        "file": "heldout/000.cind",
+        "ok": true,
+        "edits": {
+          "meta.name": "Wren the Bold",
+          "meta.gold": 777777,
+          "inventory[]": "+1 row (19 -> 20)"
+        },
+        "changedBytes": 3760,
+        "rebuiltBytes": 4398,
+        "oracleValid": true,
+        "oracleError": null,
+        "oracleReadout": {
+          "name": "Wren the Bold",
+          "gold": 777777
+        }
+      }
+    ],
+    "errors": []
+  }
+}

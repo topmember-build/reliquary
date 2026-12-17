@@ -1,0 +1,360 @@
+{
+  "lens": "container",
+  "summary": "CIND is a little-endian chunked container with a fixed 28-byte header followed by sequential tag/length/payload chunks and no footer. Observed tags are META, STAT, INVT, QEST, SKIL and MAPS.",
+  "findings": [
+    {
+      "file": "file",
+      "start": 0,
+      "end": 4,
+      "kind": "magic",
+      "claim": "Every file starts with the 4-byte ASCII magic CIND.",
+      "evidence": "train/000.cind bytes 0-3 are 43 49 4e 44 (\"CIND\"); the same 4 bytes appear at offset 0 in all indexed .cind files.",
+      "confidence": 0.99
+    },
+    {
+      "file": "file",
+      "start": 4,
+      "end": 6,
+      "kind": "version",
+      "claim": "A little-endian u16 version field follows the magic and is 3 in every shown file.",
+      "evidence": "train/000.cind bytes 4-5 are 03 00; train/004.cind bytes 4-5 are also 03 00. No other version value was observed.",
+      "confidence": 0.98
+    },
+    {
+      "file": "file",
+      "start": 6,
+      "end": 8,
+      "kind": "flags",
+      "claim": "A little-endian u16 flags/bitfield follows the version. Observed values include 0, 1, 2, 3, 4, 8, 9 and 12; the bit meanings are not proven.",
+      "evidence": "train/000.cind has 00 00; train/008.cind has 08 00; train/014.cind has 01 00; train/059.cind has 0c 00; train/016.cind has 09 00.",
+      "confidence": 0.85
+    },
+    {
+      "file": "file",
+      "start": 20,
+      "end": 24,
+      "kind": "length",
+      "claim": "The header stores a little-endian u32 body length at offset 20. File size equals this value plus 28 across the corpus.",
+      "evidence": "train/000.cind: 1b 24 00 00 = 9243; 9243 + 28 = 9271, the file size. train/001.cind: 39 1b 00 00 = 6969; 6969 + 28 = 6997.",
+      "confidence": 0.99
+    },
+    {
+      "file": "file",
+      "start": 16,
+      "end": 20,
+      "kind": "reserved",
+      "claim": "The u32 at header offset 16 is zero in the shown files.",
+      "evidence": "train/000.cind bytes 16-19 are 00 00 00 00; train/002.cind bytes 16-19 are also 00 00 00 00.",
+      "confidence": 0.9
+    },
+    {
+      "file": "file",
+      "start": 12,
+      "end": 16,
+      "kind": "timestamp_candidate",
+      "claim": "The u32 at header offset 12 clusters in the 0x65xxxxxx-0x69xxxxxx range and is consistent with a Unix timestamp, but that semantics is not proven.",
+      "evidence": "train/000.cind: be e5 e6 67; train/004.cind: d5 32 b0 68; train/005.cind: 6a 90 22 69. All high bytes are 0x65-0x69.",
+      "confidence": 0.7
+    },
+    {
+      "file": "file",
+      "start": 24,
+      "end": 28,
+      "kind": "checksum_candidate",
+      "claim": "The u32 at header offset 24 varies per file and is a checksum/digest candidate. Its algorithm and covered byte range are unconfirmed.",
+      "evidence": "train/000.cind: 8d a5 e8 29; train/001.cind: fc de cf 38; train/002.cind: f8 b1 3d 52. Values change independently of the body length.",
+      "confidence": 0.6
+    },
+    {
+      "file": "file",
+      "start": 8,
+      "end": 12,
+      "kind": "opaque_id",
+      "claim": "The u32 at header offset 8 is not the file size. It is 120000 in the first file and is monotonically larger across the indexed corpus, but its meaning is unresolved.",
+      "evidence": "train/000.cind: c0 d4 01 00 = 120000; train/001.cind: e0 d4 01 00 = 120032; train/109.cind: 07 dd 01 00 = 121607.",
+      "confidence": 0.65
+    },
+    {
+      "file": "file",
+      "start": 28,
+      "end": null,
+      "kind": "chunk_directory",
+      "claim": "There is no central directory. Chunks begin immediately at offset 28 and are concatenated until EOF.",
+      "evidence": "train/000.cind: the first chunk tag META is at 28. The last chunk MAPS starts at 169 and its payload ends exactly at 9271.",
+      "confidence": 0.98
+    },
+    {
+      "file": "file",
+      "start": 28,
+      "end": null,
+      "kind": "chunk_framing",
+      "claim": "Each chunk is: 4-byte ASCII tag, little-endian u32 payload length, then that many payload bytes. Total chunk size is 8 + length. There is no padding or alignment.",
+      "evidence": "train/000.cind: META at 28, length 42 at 32, next STAT tag at 78 (28+8+42). MAPS at 169, length 9094 at 173, file ends at 9271 (169+8+9094). Chunk starts can be odd, so no 2/4-byte alignment.",
+      "confidence": 0.99
+    },
+    {
+      "file": "file",
+      "start": 28,
+      "end": null,
+      "kind": "chunk_order",
+      "claim": "Observed chunk order is META, STAT, INVT, QEST, optional SKIL, then MAPS. MAPS is terminal and no footer follows it.",
+      "evidence": "train/000.cind tags at 28 META, 78 STAT, 98 INVT, 108 QEST, 154 SKIL, 169 MAPS. train/002.cind goes QEST directly to MAPS with no SKIL. No bytes follow the final MAPS payload.",
+      "confidence": 0.97
+    },
+    {
+      "file": "file",
+      "start": 28,
+      "end": 78,
+      "kind": "chunk:META",
+      "claim": "META is the first chunk and has a fixed payload length of 42 bytes in every shown file.",
+      "evidence": "train/000.cind: META tag at 28, length bytes 2a 00 00 00 = 42, payload 36-77, next chunk at 78. train/004.cind also has META length 42.",
+      "confidence": 0.98
+    },
+    {
+      "file": "file",
+      "start": 78,
+      "end": 98,
+      "kind": "chunk:STAT",
+      "claim": "STAT follows META and has a fixed payload length of 12 bytes: six little-endian u16 values.",
+      "evidence": "train/000.cind: STAT tag at 78, length 12, payload at 86: 0f 00 25 00 04 00 0a 00 0c 00 15 00.",
+      "confidence": 0.9
+    },
+    {
+      "file": "file",
+      "start": 98,
+      "end": null,
+      "kind": "chunk:INVT",
+      "claim": "INVT has a u16 count at payload start followed by that many 8-byte entries; payload length is 2 + 8*count. Count may be zero.",
+      "evidence": "train/001.cind: INVT length 74, payload at 106 starts 09 00, then 9 entries of 8 bytes (2+9*8=74). train/000.cind: INVT length 2 and payload 00 00 (count 0).",
+      "confidence": 0.9
+    },
+    {
+      "file": "file",
+      "start": 108,
+      "end": null,
+      "kind": "chunk:QEST",
+      "claim": "QEST has a u16 count at payload start followed by that many 6-byte entries; payload length is 2 + 6*count. Count may be zero.",
+      "evidence": "train/000.cind: QEST length 38, payload at 116 starts 06 00, then 6 entries of 6 bytes (2+6*6=38). train/010.cind: payload starts 08 00 and length is 50 (2+8*6=50).",
+      "confidence": 0.92
+    },
+    {
+      "file": "file",
+      "start": 154,
+      "end": null,
+      "kind": "chunk:SKIL",
+      "claim": "SKIL is optional and variable-length. Its payload layout is unresolved; odd payload lengths occur, so it is not a simple u16 count plus fixed-width records.",
+      "evidence": "train/000.cind: SKIL tag at 154, length 7. train/003.cind: SKIL length 19. train/002.cind has no SKIL chunk.",
+      "confidence": 0.8
+    },
+    {
+      "file": "file",
+      "start": 169,
+      "end": null,
+      "kind": "chunk:MAPS",
+      "claim": "MAPS payload is two little-endian u16 dimensions (width, height) followed by width*height single-byte cells. Payload length is 4 + width*height.",
+      "evidence": "train/000.cind: MAPS at 169, length 9094, payload at 177 starts 65 00 5a 00 = 101,90; 101*90 = 9090, and 9094 = 4+9090. train/001.cind: 49 00 5d 00 = 73,93; 73*93 = 6789 and length is 6793.",
+      "confidence": 0.98
+    },
+    {
+      "file": "file",
+      "start": null,
+      "end": null,
+      "kind": "optionality",
+      "claim": "META, STAT, INVT, QEST and MAPS were present in all shown files; INVT and QEST are often empty. SKIL is the only clearly optional chunk. MAPS is always last.",
+      "evidence": "Across the corpus every file shows META and STAT; INVT/QEST appear with length 2 when empty (e.g. train/000.cind INVT, train/004.cind QEST); SKIL is absent in train/002.cind and train/016.cind but present in train/000.cind.",
+      "confidence": 0.9
+    }
+  ],
+  "field_hypotheses": [
+    {
+      "name": "magic",
+      "scope": "header",
+      "offset": 0,
+      "size": 4,
+      "type": "ascii",
+      "description": "ASCII magic CIND.",
+      "evidence": "43 49 4e 44 at offset 0 in every .cind file.",
+      "confidence": 0.99
+    },
+    {
+      "name": "version",
+      "scope": "header",
+      "offset": 4,
+      "size": 2,
+      "type": "u16",
+      "description": "Format version, observed value 3.",
+      "evidence": "03 00 at offset 4 in train/000.cind and train/004.cind.",
+      "confidence": 0.98
+    },
+    {
+      "name": "flags",
+      "scope": "header",
+      "offset": 6,
+      "size": 2,
+      "type": "u16_bitfield",
+      "description": "Flags bitfield; observed values 0,1,2,3,4,8,9,12.",
+      "evidence": "00 00 in train/000.cind, 08 00 in train/008.cind, 0c 00 in train/059.cind.",
+      "confidence": 0.85
+    },
+    {
+      "name": "opaque_id_8",
+      "scope": "header",
+      "offset": 8,
+      "size": 4,
+      "type": "u32",
+      "description": "Opaque monotonic identifier; value 120000 in train/000.cind.",
+      "evidence": "c0 d4 01 00 at offset 8 in train/000.cind.",
+      "confidence": 0.6
+    },
+    {
+      "name": "timestamp_candidate",
+      "scope": "header",
+      "offset": 12,
+      "size": 4,
+      "type": "u32",
+      "description": "Likely Unix timestamp; high bytes cluster 0x65-0x69.",
+      "evidence": "be e5 e6 67 in train/000.cind; d5 32 b0 68 in train/004.cind.",
+      "confidence": 0.7
+    },
+    {
+      "name": "reserved_zero",
+      "scope": "header",
+      "offset": 16,
+      "size": 4,
+      "type": "u32",
+      "description": "Reserved, observed zero.",
+      "evidence": "00 00 00 00 at offset 16 in train/000.cind and train/002.cind.",
+      "confidence": 0.9
+    },
+    {
+      "name": "body_length",
+      "scope": "header",
+      "offset": 20,
+      "size": 4,
+      "type": "u32",
+      "description": "Number of bytes from offset 28 to EOF; file_size = body_length + 28.",
+      "evidence": "1b 24 00 00 = 9243 in train/000.cind, whose file size is 9271.",
+      "confidence": 0.99
+    },
+    {
+      "name": "checksum_candidate",
+      "scope": "header",
+      "offset": 24,
+      "size": 4,
+      "type": "u32",
+      "description": "Per-file checksum/digest candidate; algorithm unconfirmed.",
+      "evidence": "8d a5 e8 29 in train/000.cind; fc de cf 38 in train/001.cind.",
+      "confidence": 0.55
+    },
+    {
+      "name": "character_name",
+      "scope": "chunk:META",
+      "offset": 36,
+      "size": 16,
+      "type": "ascii_nul_padded",
+      "description": "Fixed 16-byte character name string.",
+      "evidence": "train/000.cind payload starts 5a 65 70 68 79 72 (Zephyr) followed by NUL padding to 16 bytes; train/001.cind has Wren Stormhand plus two NULs.",
+      "confidence": 0.95
+    },
+    {
+      "name": "character_class",
+      "scope": "chunk:META",
+      "offset": 52,
+      "size": 12,
+      "type": "ascii_nul_padded",
+      "description": "Fixed 12-byte class string.",
+      "evidence": "train/000.cind has 52 75 6e 65 63 61 73 74 65 72 00 00 (Runecaster); train/002.cind has Cartographer exactly filling 12 bytes.",
+      "confidence": 0.9
+    },
+    {
+      "name": "stat_values",
+      "scope": "array:STAT",
+      "offset": 86,
+      "size": 2,
+      "type": "u16",
+      "description": "Six little-endian u16 values; entry stride 2. Offsets are 86,88,90,92,94,96 in train/000.cind.",
+      "evidence": "train/000.cind STAT payload: 0f 00 25 00 04 00 0a 00 0c 00 15 00. STAT length is always 12.",
+      "confidence": 0.85
+    },
+    {
+      "name": "inventory_count",
+      "scope": "chunk:INVT",
+      "offset": 106,
+      "size": 2,
+      "type": "u16",
+      "description": "Number of 8-byte INVT entries.",
+      "evidence": "train/001.cind INVT payload starts 09 00 and length is 74 = 2 + 9*8; train/000.cind starts 00 00 with length 2.",
+      "confidence": 0.9
+    },
+    {
+      "name": "inventory_entry",
+      "scope": "array:INVT",
+      "offset": 108,
+      "size": 8,
+      "type": "record",
+      "description": "8-byte entry; entry stride 8. Internal fields unresolved. Offsets in train/001.cind are 108,116,124,...",
+      "evidence": "train/001.cind count 9 at 106, entries begin at 108: 04 00 01 00 03 00 50 03, then 41 00 01 00 04 00 a7 01, etc.",
+      "confidence": 0.85
+    },
+    {
+      "name": "quest_count",
+      "scope": "chunk:QEST",
+      "offset": 116,
+      "size": 2,
+      "type": "u16",
+      "description": "Number of 6-byte QEST entries.",
+      "evidence": "train/000.cind QEST payload starts 06 00 and length is 38 = 2 + 6*6; train/010.cind starts 08 00 with length 50.",
+      "confidence": 0.92
+    },
+    {
+      "name": "quest_entry",
+      "scope": "array:QEST",
+      "offset": 118,
+      "size": 6,
+      "type": "record",
+      "description": "6-byte entry; entry stride 6. Internal fields unresolved. Offsets in train/000.cind are 118,124,130,...",
+      "evidence": "train/000.cind count 6 at 116, first entry at 118: 3b 00 01 4c 04 00, then 76 00 00 4c 00 00, etc.",
+      "confidence": 0.85
+    },
+    {
+      "name": "maps_width",
+      "scope": "chunk:MAPS",
+      "offset": 177,
+      "size": 2,
+      "type": "u16",
+      "description": "Map width in cells.",
+      "evidence": "train/000.cind MAPS payload starts 65 00 5a 00 = width 101, height 90.",
+      "confidence": 0.98
+    },
+    {
+      "name": "maps_height",
+      "scope": "chunk:MAPS",
+      "offset": 179,
+      "size": 2,
+      "type": "u16",
+      "description": "Map height in cells.",
+      "evidence": "train/000.cind height bytes 5a 00 = 90; 101*90 equals the remaining payload length 9090.",
+      "confidence": 0.98
+    },
+    {
+      "name": "maps_cells",
+      "scope": "array:MAPS",
+      "offset": 181,
+      "size": 1,
+      "type": "u8",
+      "description": "width*height cell bytes, stride 1. Values observed 0-9. Row-major order is likely but not proven.",
+      "evidence": "train/000.cind cells run from 181 to 9270; MAPS length 9094 = 4 + 101*90. train/001.cind has 73*93 cell bytes after its dimensions.",
+      "confidence": 0.95
+    }
+  ],
+  "open_questions": [
+    "What do the individual bits in the header flags u16 at offset 6 mean?",
+    "Is the u32 at header offset 12 really a Unix timestamp, and what is the opaque monotonic u32 at offset 8?",
+    "What checksum/digest algorithm produces the header u32 at offset 24, and over which byte range is it computed?",
+    "What are the remaining 14 bytes of the fixed 42-byte META payload after the 16-byte name and 12-byte class?",
+    "What are the four u16 fields inside each 8-byte INVT entry?",
+    "What are the three u16 fields inside each 6-byte QEST entry?",
+    "What is the payload layout of SKIL, and why do odd payload lengths occur?",
+    "Are MAPS cell bytes stored row-major or column-major?"
+  ]
+}

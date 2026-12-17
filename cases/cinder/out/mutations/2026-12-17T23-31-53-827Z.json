@@ -1,0 +1,260 @@
+{
+  "checkedAt": "2026-12-17T23:31:53.823Z",
+  "caseDir": "cases/cinder",
+  "base": "heldout/000.cind",
+  "target": "cases/cinder/out/mutated-heldout-000.cind",
+  "baseSha256": "13df5047c006757d47f9b082bd9ed8fea60a304925fb09fa1e88ab10416916e9",
+  "editedSha256": "b0ee4568ddb7c0d53323db8e2cc50088488e5548f3ae71aeb2314ef0e86c04ee",
+  "baseBytes": 4390,
+  "editedBytes": 4390,
+  "changedOffsets": 21,
+  "firstDiff": 24,
+  "changes": [
+    {
+      "path": "meta.name",
+      "before": "Elowen",
+      "after": "Wren the Bold"
+    },
+    {
+      "path": "meta.gold",
+      "before": 2973,
+      "after": 777777
+    },
+    {
+      "path": "inventory[0].qty",
+      "before": 2,
+      "after": 7
+    }
+  ],
+  "oracleValid": true,
+  "oracleError": null,
+  "oracle": {
+    "format": "CIND",
+    "version": 3,
+    "flags": [
+      "ironman"
+    ],
+    "save_id": 122135,
+    "created_at": 1726515033,
+    "body_len": 4362,
+    "body_crc32": "156399c3",
+    "chunk_order": [
+      "META",
+      "STAT",
+      "INVT",
+      "QEST",
+      "MAPS"
+    ],
+    "meta": {
+      "name": "Wren the Bold",
+      "class": "Alchemist",
+      "level": 18,
+      "gold": 777777,
+      "playtime_s": 406353,
+      "difficulty": 0,
+      "alignment": "chaos",
+      "deaths": 0
+    },
+    "stats": {
+      "str": 29,
+      "dex": 3,
+      "int": 24,
+      "vit": 26,
+      "luk": 4,
+      "arc": 30
+    },
+    "inventory": [
+      {
+        "item_id": 67,
+        "qty": 7,
+        "quality": 4,
+        "rune": 0,
+        "durability": 809
+      },
+      {
+        "item_id": 50,
+        "qty": 2,
+        "quality": 4,
+        "rune": 0,
+        "durability": 103
+      },
+      {
+        "item_id": 91,
+        "qty": 1,
+        "quality": 2,
+        "rune": 0,
+        "durability": 493
+      },
+      {
+        "item_id": 153,
+        "qty": 28,
+        "quality": 1,
+        "rune": 0,
+        "durability": 768
+      },
+      {
+        "item_id": 218,
+        "qty": 32,
+        "quality": 3,
+        "rune": 0,
+        "durability": 251
+      },
+      {
+        "item_id": 180,
+        "qty": 11,
+        "quality": 2,
+        "rune": 0,
+        "durability": 528
+      },
+      {
+        "item_id": 132,
+        "qty": 1,
+        "quality": 3,
+        "rune": 3,
+        "durability": 498
+      },
+      {
+        "item_id": 148,
+        "qty": 2,
+        "quality": 0,
+        "rune": 12,
+        "durability": 676
+      },
+      {
+        "item_id": 65,
+        "qty": 2,
+        "quality": 0,
+        "rune": 0,
+        "durability": 121
+      },
+      {
+        "item_id": 227,
+        "qty": 34,
+        "quality": 2,
+        "rune": 0,
+        "durability": 470
+      },
+      {
+        "item_id": 78,
+        "qty": 2,
+        "quality": 2,
+        "rune": 0,
+        "durability": 208
+      },
+      {
+        "item_id": 231,
+        "qty": 1,
+        "quality": 3,
+        "rune": 2,
+        "durability": 272
+      },
+      {
+        "item_id": 133,
+        "qty": 2,
+        "quality": 2,
+        "rune": 0,
+        "durability": 932
+      },
+      {
+        "item_id": 115,
+        "qty": 1,
+        "quality": 3,
+        "rune": 0,
+        "durability": 489
+      },
+      {
+        "item_id": 117,
+        "qty": 40,
+        "quality": 4,
+        "rune": 0,
+        "durability": 943
+      },
+      {
+        "item_id": 84,
+        "qty": 1,
+        "quality": 1,
+        "rune": 0,
+        "durability": 222
+      },
+      {
+        "item_id": 70,
+        "qty": 1,
+        "quality": 2,
+        "rune": 4,
+        "durability": 561
+      },
+      {
+        "item_id": 56,
+        "qty": 28,
+        "quality": 1,
+        "rune": 0,
+        "durability": 572
+      },
+      {
+        "item_id": 87,
+        "qty": 1,
+        "quality": 4,
+        "rune": 0,
+        "durability": 870
+      }
+    ],
+    "quests": [
+      {
+        "quest_id": 323,
+        "state": 3,
+        "progress": 94,
+        "flags": 1
+      },
+      {
+        "quest_id": 357,
+        "state": 1,
+        "progress": 17,
+        "flags": 2
+      },
+      {
+        "quest_id": 321,
+        "state": 3,
+        "progress": 90,
+        "flags": 1
+      },
+      {
+        "quest_id": 113,
+        "state": 3,
+        "progress": 7,
+        "flags": 0
+      },
+      {
+        "quest_id": 12,
+        "state": 3,
+        "progress": 49,
+        "flags": 2
+      },
+      {
+        "quest_id": 116,
+        "state": 2,
+        "progress": 48,
+        "flags": 5
+      },
+      {
+        "quest_id": 59,
+        "state": 1,
+        "progress": 43,
+        "flags": 0
+      },
+      {
+        "quest_id": 17,
+        "state": 2,
+        "progress": 82,
+        "flags": 2
+      }
+    ],
+    "skills": [],
+    "map": {
+      "width": 58,
+      "height": 70,
+      "tile_count": 4060,
+      "tile_sum": 17453,
+      "tile_sha256_8": "3b9b1b10"
+    }
+  }
+}

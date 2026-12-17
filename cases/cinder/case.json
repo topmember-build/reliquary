@@ -1,0 +1,9 @@
+{
+  "label": "Cinder",
+  "slug": "cinder",
+  "oracle": {
+    "python": "python",
+    "script": "cases/cinder/source/cinder_oracle.py"
+  },
+  "notes": "Bundled demo case. Cinder is a small stand-in for a dead app. Its source is never included in prompts."
+}

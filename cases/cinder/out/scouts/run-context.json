@@ -1,0 +1,8 @@
+{
+  "case": "cinder",
+  "packSha256": "9da22fa858d68edf3bb8e45d166fffa53e6c8f6091b0af690ae65093d10f88ce",
+  "packChars": 3490489,
+  "packEstTokens": 1745245,
+  "corpusTrainFiles": 110,
+  "startedAt": "2026-12-17T22:25:37.197Z"
+}
