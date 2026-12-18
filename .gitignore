@@ -4,6 +4,7 @@ node_modules/
 # Runtime scratch, logs and raw model output. Receipts, reports, attempts and
 # verification artifacts are kept.
 **/out/tmp/
+media/tmp-demo/
 cases/*/out/*.log
 cases/*/out/scouts/*.raw.txt
 cases/*/out/runs/*.raw.txt

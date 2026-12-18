@@ -1,44 +1,37 @@
-# Reliquary demo film: 52-second cut
+# Reliquary demo film
 
-Format: 1920x1080 or 1280x720, 25 fps, burned-in captions. Record only the running app and terminal. No mockups, no stock footage. The numbers below are the actual committed values from `out/cinder/verification.json`, `out/cinder/build-summary.json`, the receipts and `media/inspector-edit-evidence.json`.
+31.4 seconds, 1440x900, 30 fps, captions only, no audio. Recorded from the live inspector with `tools/record-demo.mjs`; captions and end card added with FFmpeg. The result is `media/reliquary-demo.mp4`.
+
+The film uses `heldout/000.cind`, a file that never entered any prompt. The edit values and the final readout match `media/inspector-edit-evidence.json` and `cases/cinder/out/verification.json`.
 
 ## Cues
 
-| # | In | Out | Visual | On-screen caption | Voiceover |
-|---|---:|---:|---|---|---|
-| 1 | 0:00.0 | 0:04.5 | File explorer / slideshow of `.cind` samples and the dead Cinder case label | A dead app left 118 save files behind. No source. No docs. | A dead app left these behind. No source. No docs. |
-| 2 | 0:04.5 | 0:11.0 | Terminal: pack stats, then the five scout labels | 110 files. 1.78M input tokens per scout. One request each. No retrieval. | We gave Savant all 110 files in one request per scout. |
-| 3 | 0:11.0 | 0:16.5 | Five scout cards, one lens each: container, differential, semantic, codec, red team | Five lenses. The whole corpus in every call. | Five lenses. Container. Difference. Meaning. Codec. Red team. |
-| 4 | 0:16.5 | 0:25.0 | Inspector opens `heldout/000.cind`; recovered format fills the right panel; terminal verify line flashes | 13 fields recovered. 110/110 train, 8/8 held out. Byte-exact. | The foreman wrote a parser, a writer and a schema. One repair fixed the gold offset. It round-trips every training file, and all eight held-out files it never saw. |
-| 5 | 0:25.0 | 0:30.0 | Inspector edit: `meta.name` becomes Wren the Bold, `meta.gold` becomes 777777; amber changed bytes light up in the hex view | Edit the hero's name and gold. Watch the bytes move. | Now edit a file from the held-out set. Change the hero's name and gold. |
-| 6 | 0:30.0 | 0:39.0 | Oracle dock turns green: ORIGINAL APP ACCEPTS; oracle readout shows Wren the Bold, gold 777,777, level 18, items 19 | 20 bytes changed. Header CRC recomputed. | The builder recomputes the checksum and counts, and writes the file. The original app opens it. No source, no spec, no patch to the app. |
-| 7 | 0:39.0 | 0:46.0 | Terminal: `verify` PASS line and the oracle `validate` output for `mutated-heldout-000.cind` | Train 110/110. Held out 8/8. Original app accepts 118/118. 12.6M tokens, 7 calls. | Round-trip proof, held-out proof, and an accepted edit. Twelve and a half million tokens for the whole run. |
-| 8 | 0:46.0 | 0:52.0 | End card: RELIQUARY wordmark, repo URL, "Point it at a folder. Get the format back." | github.com/topmember-build/reliquary · #BuiltWithSavant #contest | Reliquary. Point it at a folder. Get the format back. |
+| # | In | Out | Visual | Caption |
+|---|---:|---:|---|---|
+| 1 | 0.0 | 3.5 | Inspector opens on a training save, then the held-out save is selected | A dead app left 118 save files behind. No source. No docs. |
+| 2 | 3.5 | 7.7 | Held-out save loads; cursor points at the round-trip and token badges | 5 Savant scouts. 110 files each. 1.78M input tokens per call. |
+| 3 | 7.7 | 13.2 | `meta.name` is replaced with `Wren the Bold`; amber bytes appear | Recovered: 13 editable fields. Change the hero's name. |
+| 4 | 13.2 | 19.7 | `meta.gold` changes from `2973` to `777777`; header CRC bytes change | Change gold to 777,777. Counts and CRC32 are recomputed. |
+| 5 | 19.7 | 25.2 | Oracle dock stays green: `ORIGINAL APP ACCEPTS`, name and gold read back | The untouched original app accepts the edited held-out file. |
+| 6 | 25.4 | 31.4 | End card: RELIQUARY, result line, repo URL, contest tags, fixture note | 110/110 train · 8/8 held out · 118/118 accepted by the original app |
 
-## Pre-roll checklist
+## Record it
 
-1. Run `node src/cli.mjs verify cases/cinder` and confirm `PASS`.
-2. Start `node src/cli.mjs inspector cases/cinder`; load `heldout/000.cind` in the browser.
-3. Edit `meta.name` to `Wren the Bold` and `meta.gold` to `777777`. Do not add a row in the live shot: adding a row changes the length, and the index-wise diff highlights the shifted tail. Use the CLI mutation for the appended-row proof instead.
-4. Confirm the amber changed-byte highlight is visible and the oracle badge reads ORIGINAL APP ACCEPTS. The expected changed offsets are 24-27 (header CRC32), 36-48 (name), 66-68 (gold): 20 bytes.
-5. Run `python cases/cinder/source/cinder_oracle.py validate cases/cinder/out/mutated-heldout-000.cind` and `inspect` on it to show the edited name, gold and inventory quantity.
-6. Hide notifications, browser bookmarks bar and unrelated tabs. Use a 1440x900 browser viewport; the layout is built for it.
-7. Keep the terminal font large enough to read at 720p.
+```bash
+node src/cli.mjs verify cases/cinder
+node src/cli.mjs inspector cases/cinder --port 4180
 
-## Edits to perform
+# In another shell. Playwright is optional and is not a dependency.
+PLAYWRIGHT_MODULE=/path/to/node_modules/playwright \
+  node tools/record-demo.mjs http://127.0.0.1:4180/ media/tmp-demo
+```
 
-| Field path | Original on `heldout/000.cind` | Edited |
-|---|---|---|
-| `meta.name` | `Elowen` | `Wren the Bold` |
-| `meta.gold` | `2973` | `777777` |
-
-If a later codec renames these fields, use the actual paths from `cases/cinder/out/codec.mjs` and `out/foreman.json`.
+The recorder writes a WebM at 1440x900. The committed MP4 was produced with the caption filter kept in the local scratch directory, then the scratch directory was removed. The source recording is reproducible from the command above. To change captions, add a drawtext layer for each time range and extend the last frame with `tpad`.
 
 ## Truth rules
 
-- Do not say "human-reviewed", "hand-checked" or "lying".
-- Say Cinder is a bundled fixture if the target is discussed; do not imply it is third-party abandonware.
-- Do not claim formats outside the corpus are supported.
-- Do not claim a retrieval-baseline loss unless the saved baseline run shows it. If no baseline run is shown, say only that the entire corpus goes into one request with no retrieval.
-- Say "the original app accepts the rebuilt file" only when the oracle command returned success in that run.
-- Do not claim difficulty and alignment are decoded as separate fields. The codec keeps those bytes as one u16.
+- The on-screen file is `heldout/000.cind`, which is not in the prompt pack.
+- The edit values are `Wren the Bold` and `777777`; the final oracle readout is generated by the untouched Cinder validator.
+- The end card says Cinder is a bundled fixture. Do not present it as third-party abandonware or a real commercial save format.
+- Do not claim a retrieval or small-window baseline loss. The claim is the actual prompt size per call, not an ablation.
+- Do not claim every field is semantically decoded. The verified semantic edits are the name, gold and appended array rows.

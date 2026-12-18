@@ -13,6 +13,8 @@ On the bundled Cinder case, the committed run passed:
 
 ![Reliquary inspector after editing a held-out save](media/inspector-02-heldout-edited.png)
 
+[Watch the 31-second demo](media/reliquary-demo.mp4) (captions, no audio).
+
 ## The Cinder result
 
 | Check | Result | Evidence |
@@ -189,7 +191,7 @@ The tests check the hexdump, prove that the pack contains no fixture source, gro
 ```text
 src/                 pack, Savant client, swarm, build/repair, verifier, mutation, inspector, CLI
 web/                 inspector UI (no framework, no build step)
-tools/               optional Playwright screenshot tool for the inspector
+tools/               optional Playwright screenshot and demo-recording tools
 cases/cinder/        demo case: samples, oracle, generator, ground truth
   out/scouts/        five scout reports, API receipts and index
   out/runs/          Foreman and repair receipts with usage
@@ -204,7 +206,7 @@ cases/cinder/        demo case: samples, oracle, generator, ground truth
   out/pack.txt       the exact 3,490,489-character corpus sent to Savant
   out/mutations/     CLI mutation records
   out/mutated-heldout-000.cind
-media/               inspector screenshots and edit evidence
+media/               inspector screenshots, edit evidence and the 31-second demo film
 docs/                design notes, build prompts, demo script
 test/                Node test suite
 ```

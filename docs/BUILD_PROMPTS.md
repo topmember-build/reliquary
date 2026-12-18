@@ -154,7 +154,7 @@ Do not claim success unless verification.json shows ok true, train and heldout a
 ## Prompt 7: README, receipts, film and entry
 
 ```text
-Write README.md with: one-line pitch, 40-second demo link, the exact result numbers from build-summary and verification, how the swarm works, how Savant is used (model id, one request per scout over the whole corpus, no retrieval, concurrency, token counts and cost from receipts), proof table, how to reproduce on Cinder, how to point at your own case, limits (fixture target, held-out from same generator) and ethics/rules.
+Write README.md with: one-line pitch, demo film link, the exact result numbers from build-summary and verification, how the swarm works, how Savant is used (model id, one request per scout over the whole corpus, no retrieval, concurrency, token counts and cost from receipts), proof table, how to reproduce on Cinder, how to point at your own case, limits (fixture target, held-out from same generator) and ethics/rules.
 
 Include screenshots: inspector with ORIGINAL APP ACCEPTS, byte diff highlight, scout/foreman receipts, terminal verification. Keep the repo public. Make sure no API key, temp path or source leak is in git history.
 
