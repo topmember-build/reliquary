@@ -1,6 +1,6 @@
 # Reliquary demo film
 
-31.4 seconds, 1440x900, 30 fps, captions only, no audio. Recorded from the live inspector with `tools/record-demo.mjs`; captions and end card added with FFmpeg. The result is `media/reliquary-demo.mp4`.
+31.4 seconds, 1440x900, 30 fps, captions and an original synthesized music bed (no voiceover). Recorded from the live inspector with `tools/record-demo.mjs`; captions and the end card were added with FFmpeg in a scratch directory, then the video stream was copied into the final MP4 with the music bed muxed as AAC. The bed is generated locally by `tools/make-music-bed.mjs` from sine waves and deterministic noise, with no samples and no third-party tracks. The result is `media/reliquary-demo.mp4`.
 
 The film uses `heldout/000.cind`, a file that never entered any prompt. The edit values and the final readout match `media/inspector-edit-evidence.json` and `cases/cinder/out/verification.json`.
 
@@ -29,6 +29,17 @@ PLAYWRIGHT_MODULE=/path/to/node_modules/playwright \
 ```
 
 The recorder writes a WebM at 1440x900. The committed MP4 was produced with the caption filter kept in the local scratch directory, then the scratch directory was removed. The source recording is reproducible from the command above. To change captions, add a drawtext layer for each time range and extend the last frame with `tpad`.
+
+To rebuild the music bed and mux it without touching the video stream:
+
+```bash
+node tools/make-music-bed.mjs media/tmp-demo/reliquary-music.wav
+ffmpeg -i captioned.mp4 -i media/tmp-demo/reliquary-music.wav \
+  -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -ar 48000 -ac 2 \
+  -t 31.4 -movflags +faststart media/reliquary-demo.mp4
+```
+
+The WAV in `media/tmp-demo/` is scratch and ignored by git. The committed bed is 48 kHz stereo AAC at 192 kb/s, measuring -16.9 LUFS integrated and -5.2 dBFS true peak. The video stream is copied, not re-encoded: 942 frames at 1440x900, 30 fps.
 
 ## Truth rules
 
