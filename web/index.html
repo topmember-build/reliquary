@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Reliquary · Cinder case</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2.5 29.5 16 16 29.5 2.5 16 16 2.5Z' fill='%23e8b25a'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
@@ -18,7 +19,7 @@
       </div>
       <div class="top-meta">
         <span class="top-case" id="topCase">CASE 001 · CINDER</span>
-        <span class="live-pill"><i></i> DECODED</span>
+        <span class="live-pill" id="livePill"><i></i> DECODED</span>
       </div>
     </header>
 
@@ -58,7 +59,7 @@
                 <span class="byte-stats" id="byteStats"></span>
               </div>
             </header>
-            <div class="hex-wrap" id="hexWrap">
+            <div class="hex-wrap" id="hexWrap" tabindex="0" role="region" aria-label="Hex dump of the current file">
               <div class="hex" id="hexView" aria-label="Hex dump"></div>
             </div>
           </article>

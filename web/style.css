@@ -180,6 +180,15 @@ table.arr td.del { width: 24px; }
 .oracle-raw summary { cursor: pointer; color: var(--dim); font-family: var(--mono); font-size: 9.5px; letter-spacing: .08em; text-transform: uppercase; }
 .oracle-raw pre { margin: 7px 0 0; padding: 8px; background: #0a0d0b; border: 1px solid var(--line-soft); border-radius: 5px; max-height: 170px; overflow: auto; font-family: var(--mono); font-size: 10px; line-height: 1.45; color: #a4b0a6; }
 
+.live-pill.stale { border-color: #5a4524; background: #221a0e; color: var(--amber); }
+.live-pill.stale i { background: var(--amber); box-shadow: 0 0 8px rgba(232, 178, 90, .6); }
+.live-pill.bad { border-color: #5a2a24; background: var(--red-soft); color: var(--red); }
+.live-pill.bad i { background: var(--red); box-shadow: 0 0 8px rgba(224, 118, 100, .6); }
+.cell-input.field-invalid, input.field-invalid, textarea.field-invalid {
+  border-color: var(--red) !important; background: rgba(224, 118, 100, .08) !important; outline: 1px solid var(--red);
+}
+.hex-wrap:focus-visible { outline: 1px solid var(--amber); outline-offset: -2px; }
+
 ::-webkit-scrollbar { width: 9px; height: 9px; }
 ::-webkit-scrollbar-track { background: transparent; }
 ::-webkit-scrollbar-thumb { background: #2a352d; border-radius: 8px; border: 2px solid transparent; background-clip: padding-box; }

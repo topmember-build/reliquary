@@ -1,11 +1,22 @@
 {
   "name": "reliquary",
   "version": "0.1.0",
+  "private": true,
   "description": "Recover the missing format from files a dead program left behind. A swarm of SubQ Savant scouts reads the whole corpus, writes a parser and writer, and proves it by handing a new file back to the original software.",
   "type": "module",
   "bin": {
     "relic": "src/cli.mjs"
   },
+  "files": [
+    "src",
+    "web",
+    "tools",
+    "cases",
+    "docs",
+    "media",
+    "test",
+    "README.md"
+  ],
   "scripts": {
     "pack": "node src/cli.mjs pack cases/cinder",
     "swarm": "node src/cli.mjs swarm cases/cinder",

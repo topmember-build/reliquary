@@ -1,12 +1,28 @@
 node_modules/
 .DS_Store
 
+# Local secrets; never commit an API key.
+.env
+.env.*
+subq-api-key
+*.pem
+*.key
+
 # Runtime scratch, logs and raw model output. Receipts, reports, attempts and
 # verification artifacts are kept.
 **/out/tmp/
+**/out/mutated/
+cases/*/out/mutated/
 media/tmp-demo/
+*.log
+*.webm
 cases/*/out/*.log
 cases/*/out/scouts/*.raw.txt
 cases/*/out/runs/*.raw.txt
 cases/*/out/foreman.raw.txt
 cases/*/out/repair-*.raw.txt
+
+# Optional Playwright artifacts from local inspection/tests.
+playwright-report/
+test-results/
+.playwright/

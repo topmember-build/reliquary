@@ -51,8 +51,8 @@ Implement src/util.mjs and src/pack.mjs.
 
 packCase(caseDir) must:
 - read only samples/train files into a canonical byte-accurate hexdump (16 bytes per row, offset, hex, ASCII), with a header, file index and total; mention that held-out files exist but never include their bytes or hashes in the pack.
-- write out/<case>/pack.txt and corpus.json with trainFiles, heldoutFiles, totalBytes, chars, estTokens, file list with sha256.
-- use a conservative estimator (chars / 2) for dense hex+ASCII rows; measure actual prompt tokens from API receipts. Cinder packs to about 1.75M estimated tokens (1,776,886 actual prompt tokens per scout), which excludes short-context models.
+- write cases/<case>/out/pack.txt and corpus.json with trainFiles, heldoutFiles, totalBytes, chars, estTokens, file list with sha256.
+- use a conservative estimator (chars / 2) for dense hex+ASCII rows; measure actual prompt tokens from API receipts. Cinder packs to about 1.75M estimated tokens (1,776,867 to 1,776,963 actual prompt tokens per scout), which excludes short-context models.
 - concurrency defaults to 1: one request is about 1.78M input tokens, and a retry can overlap a still-running server request, so sequential calls stay under the 5M concurrent-input-token limit. (Concurrency 2 hit 429s when retries overlapped.)
 - never read cases/<case>/source.
 
@@ -77,7 +77,7 @@ Run five scout calls, each with the entire pack in one user message, concurrency
 
 Strict scout schema: lens, summary, findings[file,start,end,kind,claim,evidence,confidence], field_hypotheses[name,scope,offset,size,type,description,evidence,confidence], open_questions. Offsets are DECIMAL absolute file offsets. Cap findings and hypotheses to keep output under the token cap.
 
-Save out/<case>/scouts/<id>.json and <id>.receipt.json with prompt hashes, prompt chars, usage and raw content. Write index.json. Support --resume, --only and --concurrency. Never print the API key.
+Save cases/<case>/out/scouts/<id>.json and <id>.receipt.json with prompt hashes, prompt chars, usage and raw content. Write index.json. Support --resume, --only and --concurrency. Never print the API key.
 ```
 
 ---
@@ -88,11 +88,11 @@ Save out/<case>/scouts/<id>.json and <id>.receipt.json with prompt hashes, promp
 Implement src/verify.mjs and src/build.mjs.
 
 Verifier (no model):
-- dynamic-import codec.mjs with a cache-busting query
+- run static checks first and fail closed; load codec.mjs in a separate child process with a scratch cwd, stripped environment, heap cap and per-request timeout
 - for every train and heldout sample: parse -> JSON stringify/parse -> build -> Buffer compare; record first diff offsets and byte contexts
 - write rebuilt files to a temp path and run the original app's validate command; count oracle passes
-- require exports parse, build, schema; reject codecs with sample names, sample hashes, >120k chars, huge base64 literals, eval/Function or dynamic import
-- after round-trip and oracle checks, run an edit probe on train/000 and heldout/000: find name and gold string/integer fields plus an array of object records, set name to Wren the Bold, gold to 777777, append one cloned row (nudging only a qty/quantity/count field to 7, never an enum such as quest state), rebuild, and require the original app to validate and read back the new name and gold. A codec that copies checksums/counts instead of computing them fails here.
+- require exports parse, build, schema; reject codecs with sample names, sample hashes, >120k chars, huge base64 literals, long numeric lookup tables, eval/Function, dynamic import, require, import.meta, process, globalThis, fetch, WebAssembly, Worker or disallowed imports
+- after round-trip and oracle checks, run an edit probe on train/000 and heldout/000: find name and gold string/integer fields plus an array of object records, set name to Wren the Bold, gold to 777777, append one cloned row (nudging only a qty/quantity/count field to 7, never an enum such as quest state), rebuild, and require the original app to validate and read back the new name, gold and array length. A codec that copies checksums/counts instead of computing them fails here.
 - report train passed/total, heldout passed/total, oracle passed/total, edit probe and errors
 
 Foreman:
@@ -117,7 +117,7 @@ CLI commands: pack, swarm, build, verify.
 ```text
 Implement src/mutate.mjs, src/inspector.mjs, web/index.html, web/style.css, web/app.js and src/cli.mjs.
 
-Mutation: load codec, parse a sample, set dot/bracket paths from --set path=value (numbers, booleans and JSON arrays coerced), build, write out/<case>/mutated/..., run oracle validate and inspect, record changed offsets and before/after values.
+Mutation: load codec, parse a sample, accept only schema field paths from --set path=value, coerce by schema type and range, build, re-parse the built bytes and record the actual after values, reject edits that do not survive or change no bytes, write cases/<case>/out/mutated/..., run oracle validate and inspect.
 
 Inspector server on 127.0.0.1:4180 (no external packages):
 - GET /api/state: case, files, heldout, corpus stats, scouts summary, format, verification, schema

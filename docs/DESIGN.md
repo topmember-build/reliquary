@@ -2,7 +2,7 @@
 
 ## One line
 
-Drag in the last files a dead program ever wrote. A swarm recovers the missing format, lets you edit any field, and writes a new file the original unmodified program opens.
+Point Reliquary at the last files a dead program ever wrote. A swarm recovers the missing format, lets you edit typed schema fields, and writes a new file the original unmodified program opens.
 
 ## The gap
 
@@ -25,13 +25,13 @@ That is the long-context gate in the Contextmaxxing Competition. Reliquary is bu
    - **Codec Scout**: checksums, length and count invariants, endianness, bitfields, fields that must be recomputed.
    - **Red-team Scout**: rare variants, zero counts, optional sections, places a naive parser breaks.
 
-   Each returns strict JSON: findings with absolute offsets, field hypotheses with sizes and evidence, and open questions. Reports and raw API receipts are stored in `out/<case>/scouts/`.
+   Each returns strict JSON: findings with absolute offsets, field hypotheses with sizes and evidence, and open questions. Reports and raw API receipts are stored in `cases/<case>/out/scouts/`.
 
 3. **Foreman** (`src/build.mjs`)
    A sixth Savant call sees all five reports **and the complete corpus** and writes:
    - a human-readable format description,
    - an editable field schema,
-   - `out/<case>/codec.mjs`, an ESM module exporting `parse(buffer)`, `build(fields)` and `schema`.
+   - `cases/<case>/out/codec.mjs`, an ESM module exporting `parse(buffer)`, `build(fields)` and `schema`.
 
 4. **Deterministic verifier** (`src/verify.mjs`)
    No model involved. For every training and held-out file:
@@ -41,7 +41,7 @@ That is the long-context gate in the Contextmaxxing Competition. Reliquary is bu
 
    It then runs an **edit probe** on one training file and one held-out file: change the hero name and gold, append a cloned row to an array (inventory, quests or skills), rebuild, and ask the untouched original app to validate and read the new file back. A codec that copies lengths, counts or checksums instead of recomputing them passes a pure round-trip but fails here. The probe only nudges qty/quantity/count on the cloned row; enum-like fields keep their original values so the probe tests the codec rather than inventing an out-of-range enum.
 
-   Static checks reject per-file lookup tables, embedded hashes, a long embedded base64 literal, dynamic imports and sample filenames. Failures, byte diffs and oracle errors feed a repair round; the model never weakens the gate.
+   Static checks reject per-file lookup tables, embedded hashes, a long embedded base64 literal, dynamic imports, `require`, `process`, `globalThis`, `fetch`, `WebAssembly`, `Worker`, disallowed imports and sample filenames. The codec runs in a separate child process with a scratch cwd, a stripped environment and a per-request timeout, and any static finding fails closed. Failures, byte diffs and oracle errors feed a repair round; the model never weakens the gate.
 
 5. **Mutation proof** (`src/mutate.mjs`, `src/inspector.mjs`)
    A round-trip can be faked with a pass-through. An edit cannot. The inspector changes semantic fields, rebuilds the file, highlights changed bytes, and hands the result to the original app. If the app opens it and displays the new values, the recovered schema and writer are doing real work. The edit probe also runs headlessly and automatically inside `verify`.
@@ -55,7 +55,7 @@ That is the long-context gate in the Contextmaxxing Competition. Reliquary is bu
 | The writer is not a copy | Fields are mutated, checksums and counts are recomputed by `build`, changed bytes are shown |
 | The original app accepts new files | Untouched oracle reads the mutated file and prints the edited values |
 | The model did not read the source | Prompt pack contains only `.cind` samples; source and ground truth live in `cases/<case>/source/` and are excluded from every prompt; receipts record prompt hashes |
-| Long context is doing the work | The whole corpus is in every scout and Foreman request: 1,776,886 to 1,776,963 prompt tokens per scout as reported by the API on Cinder. No retrieval and no chunking. A small-window ablation was not run, so no loss number is claimed. |
+| Long context is doing the work | The whole corpus is in every scout and Foreman request: 1,776,867 to 1,776,963 prompt tokens per scout as reported by the API on Cinder. No retrieval and no chunking. A small-window ablation was not run, so no loss number is claimed. |
 
 ## Result on Cinder
 
@@ -86,7 +86,7 @@ Reliquary is designed for real files too: point `cases/<your-case>` at samples a
 - The Cinder oracle is a bundled fixture, not third-party abandonware. A real-target run is the next step.
 - No small-window or retrieval baseline was measured. The long-context claim rests on the actual prompt size per request, not on an ablation.
 - The codec is verified on observed structure. Inputs with unknown chunks or fields outside the corpus may be rejected unless the codec keeps opaque bytes.
-- The recovered codec leaves part of the META trailer approximate: the u32 at payload offset 34 is named `experience` (the fixture calls it playtime), and difficulty/alignment bytes are kept as one u16. Gold, name, chunk structure, arrays and CRC are exact and verified by edits.
+- The recovered codec leaves part of the format approximate: header bytes 12-19 are one u64 `created_at` in the oracle but two u32s in the codec, the `INVT` and `QEST` record splits do not match the fixture's field names, the u32 at META payload offset 34 is named `experience` (the fixture calls it playtime), and difficulty/alignment bytes are kept as one u16. Gold, name, chunk structure, arrays and CRC are exact and verified by edits.
 
 ## Ethics and rules
 

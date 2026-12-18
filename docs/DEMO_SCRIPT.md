@@ -15,6 +15,8 @@ The film uses `heldout/000.cind`, a file that never entered any prompt. The edit
 | 5 | 19.7 | 25.2 | Oracle dock stays green: `ORIGINAL APP ACCEPTS`, name and gold read back | The untouched original app accepts the edited held-out file. |
 | 6 | 25.4 | 31.4 | End card: RELIQUARY, result line, repo URL, contest tags, fixture note | 110/110 train · 8/8 held out · 118/118 accepted by the original app |
 
+End card URL: https://github.com/topmember-build/reliquary
+
 ## Record it
 
 ```bash

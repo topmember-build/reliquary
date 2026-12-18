@@ -19,7 +19,7 @@ function postSse(urlString, headers, bodyString, { onDelta, onStart, timeoutMs =
         path: url.pathname + url.search,
         method: 'POST',
         headers: { ...headers, accept: 'text/event-stream', 'content-length': Buffer.byteLength(bodyString) },
-        timeout: 0
+        timeout: timeoutMs > 0 ? timeoutMs : 0
       },
       (res) => {
         const status = res.statusCode ?? 0;
@@ -97,7 +97,8 @@ function postSse(urlString, headers, bodyString, { onDelta, onStart, timeoutMs =
         res.on('aborted', () => reject(new Error('response aborted by server')));
       }
     );
-    req.setTimeout(0);
+    if (timeoutMs > 0) req.setTimeout(timeoutMs, () => req.destroy(new Error(`client timeout after ${timeoutMs} ms`)));
+    else req.setTimeout(0);
     const timer = timeoutMs > 0 ? setTimeout(() => req.destroy(new Error(`client timeout after ${timeoutMs} ms`)), timeoutMs) : null;
     req.on('close', () => { if (timer) clearTimeout(timer); });
     req.on('error', reject);
@@ -149,7 +150,7 @@ export async function callSavant({
   apiKey = loadApiKey(),
   baseUrl = SUBQ_BASE_URL,
   maxAttempts = 6,
-  timeoutMs = 0,
+  timeoutMs = 2_700_000,
   onAttempt,
   onProgress,
   stream = true,
@@ -242,11 +243,11 @@ export async function callSavant({
         throw lastErr;
       }
       const json = parseJsonContent(s.content);
-      // An empty answer with finish_reason "stop" is a transient model failure, not an answer.
-      if (!String(s.content || '').trim() && !s.refusal && s.finishReason === 'stop' && attempt < maxAttempts) {
-        lastErr = new SavantError('empty content with finish_reason=stop');
+      // An empty answer is a transient model failure, not an answer.
+      if (!String(s.content || '').trim() && !s.refusal && (s.finishReason === 'stop' || s.finishReason === 'length') && attempt < maxAttempts) {
+        lastErr = new SavantError(`empty content with finish_reason=${s.finishReason}`);
         const wait = Math.min(60_000, 2000 * 2 ** (attempt - 1)) * (0.7 + Math.random() * 0.6);
-        onAttempt?.({ attempt, retryInMs: Math.round(wait), error: 'empty content (finish_reason=stop)', reasoningChars: String(s.reasoning || '').length, usage: s.usage ?? null });
+        onAttempt?.({ attempt, retryInMs: Math.round(wait), error: `empty content (finish_reason=${s.finishReason})`, reasoningChars: String(s.reasoning || '').length, usage: s.usage ?? null });
         await sleep(wait);
         continue;
       }

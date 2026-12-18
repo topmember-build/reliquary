@@ -1,8 +1,8 @@
 // Corpus packer: turns a folder of unknown binary samples into a single
 // whole-corpus text view. Every scout sees this exact text in one request.
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
-import { join } from 'node:path';
-import { ensureDir, estimateTokens, sha256, writeJson, writeText } from './util.mjs';
+import { basename, join, resolve } from 'node:path';
+import { estimateTokens, sha256, writeJson, writeText } from './util.mjs';
 
 const ASCII = Array.from({ length: 256 }, (_, i) => (i >= 32 && i <= 126 ? String.fromCharCode(i) : '.'));
 
@@ -23,7 +23,6 @@ export function packCase(caseDir, { write = true } = {}) {
   const trainDir = join(samplesDir, 'train');
   const heldDir = join(samplesDir, 'heldout');
   if (!existsSync(trainDir)) throw new Error(`No samples/train directory in ${caseDir}`);
-  ensureDir(outDir);
 
   const train = readdirSync(trainDir).filter((f) => statSync(join(trainDir, f)).isFile()).sort();
   const held = existsSync(heldDir) ? readdirSync(heldDir).filter((f) => statSync(join(heldDir, f)).isFile()).sort() : [];
@@ -35,8 +34,9 @@ export function packCase(caseDir, { write = true } = {}) {
     const rel = `train/${name}`;
     const buf = readFileSync(join(trainDir, name));
     totalBytes += buf.length;
-    files.push({ rel, bytes: buf.length, sha256: sha256(buf) });
-    blocks.push(`===== FILE ${rel} | ${buf.length} bytes | sha256 ${sha256(buf).slice(0, 12)} =====\n${hexdump(buf)}`);
+    const digest = sha256(buf);
+    files.push({ rel, bytes: buf.length, sha256: digest });
+    blocks.push(`===== FILE ${rel} | ${buf.length} bytes | sha256 ${digest.slice(0, 12)} =====\n${hexdump(buf)}`);
   }
   const heldout = held.map((name) => {
     const buf = readFileSync(join(heldDir, name));
@@ -59,7 +59,7 @@ export function packCase(caseDir, { write = true } = {}) {
 
   const text = index + '\n' + blocks.join('\n\n') + '\n';
   const corpus = {
-    case: caseDir.split(/[\\/]/).pop(),
+    case: basename(resolve(caseDir)),
     generatedAt: new Date().toISOString(),
     trainFiles: files.length,
     heldoutFiles: heldout.length,
