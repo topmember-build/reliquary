@@ -16,7 +16,7 @@ test('hexdump is byte-accurate and shows ASCII', () => {
 });
 
 test('pack contains only samples, never fixture source or held-out bytes', () => {
-  const { corpus, text } = packCase(CASE);
+  const { corpus, text } = packCase(CASE, { write: false });
   assert.equal(corpus.trainFiles, 110);
   assert.equal(corpus.heldoutFiles, 8);
   assert.ok(corpus.estTokens > 800000, 'corpus should need a large context window');

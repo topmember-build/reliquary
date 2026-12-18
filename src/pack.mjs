@@ -17,7 +17,7 @@ export function hexdump(buf, base = 0) {
   return lines.join('\n');
 }
 
-export function packCase(caseDir) {
+export function packCase(caseDir, { write = true } = {}) {
   const outDir = join(caseDir, 'out');
   const samplesDir = join(caseDir, 'samples');
   const trainDir = join(samplesDir, 'train');
@@ -69,7 +69,9 @@ export function packCase(caseDir) {
     files,
     heldout
   };
-  writeText(join(outDir, 'pack.txt'), text);
-  writeJson(join(outDir, 'corpus.json'), corpus);
+  if (write) {
+    writeText(join(outDir, 'pack.txt'), text);
+    writeJson(join(outDir, 'corpus.json'), corpus);
+  }
   return { corpus, text };
 }
