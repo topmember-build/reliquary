@@ -11,7 +11,7 @@ The film uses `heldout/000.cind`, a file that never entered any prompt. The edit
 | 1 | 0.0 | 3.5 | Inspector opens on a training save, then the held-out save is selected | A dead app left 118 save files behind. No source. No docs. |
 | 2 | 3.5 | 7.7 | Held-out save loads; cursor points at the round-trip and token badges | 5 Savant scouts. 110 files each. 1.78M input tokens per call. |
 | 3 | 7.7 | 13.2 | `meta.name` is replaced with `Wren the Bold`; amber bytes appear | Recovered: 13 editable fields. Change the hero's name. |
-| 4 | 13.2 | 19.7 | `meta.gold` changes from `2973` to `777777`; header CRC bytes change | Change gold to 777,777. Counts and CRC32 are recomputed. |
+| 4 | 13.2 | 19.7 | `meta.gold` changes from `2973` to `777777`; body CRC bytes in the header change | Change gold to 777,777. Counts and CRC32 are recomputed. |
 | 5 | 19.7 | 25.2 | Oracle dock stays green: `ORIGINAL APP ACCEPTS`, name and gold read back | The untouched original app accepts the edited held-out file. |
 | 6 | 25.4 | 31.4 | End card: RELIQUARY, result line, repo URL, contest tags, fixture note | 110/110 train · 8/8 held out · 118/118 accepted by the original app |
 

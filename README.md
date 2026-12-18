@@ -9,7 +9,7 @@ On the bundled Cinder case, the committed run passed:
 - **110/110** training files and **8/8** held-out files round-trip byte-for-byte.
 - The untouched original app accepts all **118** rebuilt files.
 - The edit probe changes the hero name and gold and appends an array row on one training and one held-out save. The original app validates both files and reads back the new values.
-- In the visual inspector, editing `heldout/000.cind` from `Elowen` / `2973` to `Wren the Bold` / `777777` changes 20 bytes, recomputes the header CRC32, and the original app still accepts the file.
+- In the visual inspector, editing `heldout/000.cind` from `Elowen` / `2973` to `Wren the Bold` / `777777` changes 20 bytes, recomputes the body CRC32 stored in the header, and the original app still accepts the file.
 
 ![Reliquary inspector after editing a held-out save](media/inspector-02-heldout-edited.png)
 
@@ -37,7 +37,7 @@ The edit probe result:
 | `train/000.cind` | `meta.name = "Wren the Bold"`, `meta.gold = 777777`, append one `quests[]` row (6 to 7) | 9,277 bytes | accepted | `name="Wren the Bold"`, `gold=777777` |
 | `heldout/000.cind` | `meta.name = "Wren the Bold"`, `meta.gold = 777777`, append one `inventory[]` row (19 to 20) | 4,398 bytes | accepted | `name="Wren the Bold"`, `gold=777777` |
 
-The probe's `changedBytes` count (8,161 and 3,760) is an index-wise comparison, so it includes every byte shifted by the longer array chunk. The live inspector edit of `heldout/000.cind` does not change the file length: it changes exactly 20 bytes (4 header CRC bytes at offsets 24-27, 13 name bytes at 36-48, 3 gold bytes at 66-68). Evidence is in `media/inspector-edit-evidence.json`.
+The probe's `changedBytes` count (8,161 and 3,760) is an index-wise comparison, so it includes every byte shifted by the longer array chunk. The live inspector edit of `heldout/000.cind` does not change the file length: it changes exactly 20 bytes (4 CRC32 bytes at offsets 24-27, 13 name bytes at 36-48, 3 gold bytes at 66-68). Evidence is in `media/inspector-edit-evidence.json`.
 
 ## Why this needs long context
 
@@ -79,7 +79,7 @@ Seven long-context calls completed and produced the committed artifacts. Token c
 | Repair round 1 (corrected META mapping) | 165.4 s | 1,781,387 | 10,600 | 1,791,987 |
 | **Total** | **1,851.3 s** | **12,464,481** | **152,775** | **12,617,256** |
 
-Completion tokens include the model's reasoning tokens. The Foreman prompt was 99.996% cached (`1,798,528` cached tokens); the scout and repair caches varied between zero and a few hundred tokens. Receipts are the source of truth: `cases/cinder/out/scouts/*.receipt.json` and `cases/cinder/out/runs/*.receipt.json`.
+Completion tokens include the model's reasoning tokens. The semantic scout and Foreman prompts were heavily cached (`1,776,768` and `1,798,528` cached tokens); the other scouts ranged from zero to `384`, and the repair cache was zero. Receipts are the source of truth: `cases/cinder/out/scouts/*.receipt.json` and `cases/cinder/out/runs/*.receipt.json`.
 
 **What is not in the table.** A few earlier calls failed and returned no usage to save, so they are not included in the totals above. Before the minimum item counts and output budget were settled, a concurrency-2 scout wave hit 429s, a red-team call ended at `finish=length` with no content, and two differential calls returned empty results (0 findings, 0 field hypotheses). One repair attempt was cut after 617 s by a network reset (`ECONNRESET` followed by DNS failures) and was retried with `--resume`; its token usage was never received. These attempts are not counted as successful calls or as evidence.
 
